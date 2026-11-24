@@ -1,0 +1,438 @@
+/**
+ * Travel Core & Elementor Addons - Admin Stylesheet
+ * Styles for Native Meta Boxes (33.33% 3-Col, 25% 4-Col, 50% 2-Col), Gallery Uploader,
+ * Itinerary Repeater, and Settings Page.
+ */
+
+.tc-metabox-wrapper,
+.tc-metabox-wrapper input,
+.tc-metabox-wrapper select,
+.tc-metabox-wrapper textarea,
+.tc-metabox-wrapper button {
+	font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.tc-metabox-wrapper {
+	padding: 10px 4px;
+}
+
+.tc-section-label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+	font-weight: 700;
+	color: #0D5CE8;
+	background: #EFF5FF;
+	border: 1px solid #DBE8FE;
+	padding: 8px 12px;
+	border-radius: 6px;
+	margin-bottom: 14px;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+}
+
+.tc-row {
+	display: grid;
+	gap: 16px;
+	margin-bottom: 14px;
+}
+
+.tc-cols-2 {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tc-cols-3 {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tc-cols-4 {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1100px) {
+	.tc-cols-4,
+	.tc-cols-3 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 782px) {
+	.tc-cols-4,
+	.tc-cols-3,
+	.tc-cols-2 {
+		grid-template-columns: 1fr;
+	}
+}
+
+.tc-label {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	font-weight: 600;
+	font-size: 13px;
+	color: #1e293b;
+	margin-bottom: 6px;
+}
+
+.tc-sublabel {
+	display: block;
+	font-weight: 600;
+	font-size: 12.5px;
+	color: #334155;
+	margin-bottom: 5px;
+}
+
+.tc-key-pill {
+	font-size: 11px;
+	background: #f1f5f9;
+	color: #475569;
+	padding: 2px 6px;
+	border-radius: 4px;
+	border: 1px solid #e2e8f0;
+	font-weight: 500;
+}
+
+.tc-input,
+.tc-textarea {
+	width: 100%;
+	padding: 7px 11px;
+	border: 1px solid #cbd5e1;
+	border-radius: 6px;
+	font-size: 13.5px;
+	color: #0f172a;
+	background: #ffffff;
+	box-sizing: border-box;
+}
+
+.tc-input:focus,
+.tc-textarea:focus {
+	border-color: #0D5CE8;
+	box-shadow: 0 0 0 2px rgba(13, 92, 232, 0.15);
+	outline: none;
+}
+
+.tc-code-textarea {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12.5px;
+}
+
+.tc-help-text {
+	margin: 4px 0 10px;
+	font-size: 12.5px;
+	color: #64748b;
+}
+
+.tc-divider {
+	border: 0;
+	border-top: 1px solid #e2e8f0;
+	margin: 22px 0;
+}
+
+.tc-mt-10 {
+	margin-top: 10px;
+}
+
+.tc-mt-20 {
+	margin-top: 20px;
+}
+
+/* Gallery Preview Grid */
+.tc-gallery-preview-grid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 12px 0;
+}
+
+.tc-gallery-item {
+	position: relative;
+	width: 104px;
+	height: 104px;
+	border-radius: 8px;
+	border: 2px solid #cbd5e1;
+	overflow: hidden;
+	background: #f8fafc;
+	cursor: move;
+}
+
+.tc-gallery-item img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.tc-gallery-remove {
+	position: absolute;
+	top: 4px;
+	right: 4px;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	border: none;
+	background: rgba(220, 38, 38, 0.9);
+	color: #ffffff;
+	font-size: 15px;
+	line-height: 1;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.tc-gallery-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+/* Dynamic Itinerary Repeater */
+.tc-repeater-header-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.tc-repeater-container {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.tc-repeater-row {
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	background: #f8fafc;
+	overflow: hidden;
+}
+
+.tc-repeater-row-head {
+	background: #f1f5f9;
+	padding: 9px 14px;
+	border-bottom: 1px solid #cbd5e1;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.tc-repeater-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: 700;
+	font-size: 13px;
+	color: #0D5CE8;
+}
+
+.tc-repeater-row-controls {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.tc-repeater-row-body {
+	padding: 14px;
+	background: #ffffff;
+}
+
+.tc-admin-badge {
+	display: inline-block;
+	padding: 3px 8px;
+	border-radius: 999px;
+	background: #fef3c7;
+	color: #92400e;
+	font-size: 11.5px;
+	font-weight: 600;
+}
+
+/* ==========================================================================
+   Term Foto Field (Tour Categories / Destinations)
+   ========================================================================== */
+.tc-term-foto-field {
+	max-width: 420px;
+}
+
+.tc-term-foto-preview {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	border-radius: 10px;
+	overflow: hidden;
+	background: #f8fafc;
+	border: 2px dashed #cbd5e1;
+	cursor: pointer;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+	margin-bottom: 12px;
+}
+
+.tc-term-foto-preview:hover,
+.tc-term-foto-preview:focus-visible {
+	border-color: #0D5CE8;
+	background: #EFF5FF;
+	outline: none;
+}
+
+.tc-term-foto-preview:focus-visible {
+	box-shadow: 0 0 0 3px rgba(13, 92, 232, 0.2);
+}
+
+.tc-term-foto-field.has-image .tc-term-foto-preview {
+	border-style: solid;
+	border-color: #e2e8f0;
+	box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+.tc-term-foto-img {
+	position: absolute;
+	inset: 0;
+	width: 100% !important;
+	height: 100% !important;
+	max-width: none !important;
+	object-fit: cover;
+	object-position: center;
+	display: none;
+	transition: transform 0.4s ease;
+}
+
+.tc-term-foto-field.has-image .tc-term-foto-img {
+	display: block;
+}
+
+.tc-term-foto-field.has-image .tc-term-foto-preview:hover .tc-term-foto-img {
+	transform: scale(1.03);
+}
+
+/* Empty placeholder */
+.tc-term-foto-empty {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	padding: 16px;
+	text-align: center;
+	color: #64748b;
+}
+
+.tc-term-foto-empty .dashicons {
+	width: 40px;
+	height: 40px;
+	font-size: 40px;
+	color: #94a3b8;
+	margin-bottom: 6px;
+}
+
+.tc-term-foto-empty strong {
+	font-size: 13.5px;
+	color: #334155;
+}
+
+.tc-term-foto-empty small {
+	font-size: 12px;
+}
+
+.tc-term-foto-field.has-image .tc-term-foto-empty {
+	display: none;
+}
+
+/* Hover "Ganti Foto" chip */
+.tc-term-foto-hover {
+	position: absolute;
+	inset: 0;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	color: #ffffff;
+	font-weight: 600;
+	font-size: 13px;
+	background: rgba(15, 23, 42, 0.45);
+	opacity: 0;
+	transition: opacity 0.2s ease;
+}
+
+.tc-term-foto-field.has-image .tc-term-foto-hover {
+	display: flex;
+}
+
+.tc-term-foto-field.has-image .tc-term-foto-preview:hover .tc-term-foto-hover,
+.tc-term-foto-field.has-image .tc-term-foto-preview:focus-visible .tc-term-foto-hover {
+	opacity: 1;
+}
+
+/* Buttons */
+.tc-term-media-buttons {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 0 0 8px;
+}
+
+.tc-term-media-buttons .button,
+.tc-term-media-buttons .button-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.tc-term-media-buttons .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+.tc-term-media-buttons .button-link-delete {
+	text-decoration: none;
+	display: none;
+}
+
+.tc-term-foto-field.has-image .button-link-delete {
+	display: inline-flex;
+}
+
+.tc-btn-label-filled,
+.tc-term-foto-field.has-image .tc-btn-label-empty {
+	display: none;
+}
+
+.tc-term-foto-field.has-image .tc-btn-label-filled {
+	display: inline;
+}
+
+.tc-term-foto-field .description {
+	margin-top: 0;
+	color: #64748b;
+}
+
+/* Admin list table thumbnail */
+.wp-list-table .column-tc_foto {
+	width: 76px;
+}
+
+.tc-term-thumb {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 64px;
+	height: 44px;
+	object-fit: cover;
+	border-radius: 6px;
+	border: 1px solid #e2e8f0;
+	background: #f8fafc;
+	vertical-align: middle;
+}
+
+.tc-term-thumb-empty .dashicons {
+	color: #cbd5e1;
+	font-size: 22px;
+	width: 22px;
+	height: 22px;
+}
+
+/* Settings page styles live in travel-core-settings.css. */

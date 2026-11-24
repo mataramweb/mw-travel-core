@@ -1,0 +1,22 @@
+# Build & Release artifacts (upload to GitHub Releases instead)
+/dist/
+/releases/
+/build/
+*.zip
+*.sha256
+*.log
+*.bak
+*.tmp
+*.map
+
+# Local environment & IDE
+.env
+.env.*
+.vscode/
+.idea/
+.antigravity/
+node_modules/
+scratch/
+.DS_Store
+Thumbs.db
+desktop.ini
