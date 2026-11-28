@@ -3,7 +3,7 @@
  * Plugin Name:       MW Travel Core
  * Plugin URI:        https://mataramweb.com
  * Description:       Core engine untuk website travel & sewa kendaraan: post type Packages, Transport, Tour Categories, mesin pencarian & filter, template katalog, serta widget Elementor khusus travel. Widget presentasi umum (About, CTA, USP, Section Heading) kini disediakan oleh tema MW Engine.
- * Version:           1.2.13
+ * Version:           1.2.14
  * Update URI:        https://github.com/mataramweb/mw-travel-core
  * Requires at least: 5.8
  * Requires PHP:      7.4
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin constants.
-define( 'TRAVEL_CORE_VERSION', '1.2.13' );
+define( 'TRAVEL_CORE_VERSION', '1.2.14' );
 define( 'TRAVEL_CORE_FILE', __FILE__ );
 define( 'TRAVEL_CORE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'TRAVEL_CORE_URL', plugin_dir_url( __FILE__ ) );

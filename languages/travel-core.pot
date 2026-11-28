@@ -1,0 +1,3393 @@
+# Copyright (C) 2026 Mataram Web
+# This file is distributed under the same license as the MW Travel Core plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: MW Travel Core 1.2.13\n"
+"Report-Msgid-Bugs-To: https://github.com/mataramweb/mw-travel-core/issues\n"
+"POT-Creation-Date: 2026-11-28 13:29+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: MW Travel Core i18n Compiler\n"
+"X-Domain: travel-core\n"
+""
+
+#: elementor/class-elementor-init.php:53
+msgid "Travel & Tour Addons"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:26
+msgid "Fastboat Specs & Comparison Table"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:42
+#: elementor/widgets/class-fastboat-grid-widget.php:46
+#: elementor/widgets/class-fastboat-grid-widget.php:441
+#: templates/archive-fastboat.php:49
+msgid "Semua Rute"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:56
+msgid "Model Perbandingan & Query"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:64
+msgid "Model Tampilan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:68
+msgid "Model 1: Tabel Perbandingan Horizontal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:69
+msgid "Model 2: Kolom Perbandingan Berdampingan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:77
+msgid "Filter Rute"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:87
+msgid "Jumlah Kapal Dibandingkan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:98
+#: elementor/widgets/class-fastboat-grid-widget.php:293
+#: elementor/widgets/class-tour-categories-widget.php:119
+msgid "Urutkan Berdasarkan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:102
+#: elementor/widgets/class-fastboat-grid-widget.php:297
+#: elementor/widgets/class-packages-grid-widget.php:321
+#: elementor/widgets/class-transport-grid-widget.php:287
+msgid "Menu Order"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:103
+#: elementor/widgets/class-fastboat-grid-widget.php:299
+msgid "Nama Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:104
+#: elementor/widgets/class-fastboat-grid-widget.php:298
+#: elementor/widgets/class-packages-grid-widget.php:319
+#: elementor/widgets/class-transport-grid-widget.php:285
+msgid "Tanggal Publikasi"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:112
+msgid "Teks Tombol Booking"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:114
+msgid "Booking"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:124
+msgid "Kolom Spesifikasi Ditampilkan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:130
+#: elementor/widgets/class-fastboat-comparison-widget.php:312
+msgid "Rute & Jadwal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:131
+#: includes/class-metabox-manager.php:910
+msgid "Kapasitas Penumpang"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:132
+#: elementor/widgets/class-fastboat-comparison-widget.php:318
+msgid "Mesin & Kecepatan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:133
+msgid "Dimensi & Material Lambung"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:134
+#: includes/class-metabox-manager.php:886
+msgid "Estimasi Waktu Tempuh"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:135
+msgid "Harga Tiket"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:156
+msgid "Warna & Gaya Tabel"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:164
+msgid "Background Header Tabel"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:175
+msgid "Warna Teks Header"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:186
+#: elementor/widgets/class-fastboat-spotlight-widget.php:196
+msgid "Warna Harga"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:197
+#: elementor/widgets/class-fastboat-grid-widget.php:386
+#: elementor/widgets/class-fastboat-spotlight-widget.php:218
+#: elementor/widgets/class-transport-grid-widget.php:374
+msgid "Warna Tombol WhatsApp"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:231
+msgid "Belum ada armada fastboat untuk dibandingkan."
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:276
+msgid "Rute"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:279
+#: elementor/widgets/class-fastboat-comparison-widget.php:315
+#: includes/class-cpt-manager.php:570
+#: includes/fastboat-renderers.php:406
+#: includes/helper-functions.php:574
+msgid "Kapasitas"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:282
+#: includes/card-renderers.php:555
+#: includes/fastboat-renderers.php:415
+#: includes/helper-functions.php:578
+msgid "Mesin"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:283
+#: includes/class-cpt-manager.php:571
+#: includes/fastboat-renderers.php:424
+#: includes/helper-functions.php:582
+msgid "Kecepatan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:286
+msgid "Dimensi / Lambung"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:289
+#: includes/helper-functions.php:586
+msgid "Waktu Tempuh"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:298
+#: elementor/widgets/class-fastboat-grid-widget.php:244
+#: elementor/widgets/class-fastboat-grid-widget.php:482
+#: includes/fastboat-renderers.php:26
+msgid "Detail Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:310
+#: templates/single-fastboat.php:83
+msgid "Armada Fastboat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:321
+msgid "Dimensi & Lambung"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:324
+#: includes/class-cpt-manager.php:462
+#: includes/fastboat-renderers.php:433
+msgid "Durasi"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:327
+#: includes/class-cpt-manager.php:572
+msgid "Harga Mulai"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:329
+msgid "Aksi"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-comparison-widget.php:402
+msgid "Detail"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:25
+msgid "Fastboat Fleet Grid & Slider"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:66
+msgid "Model Kartu & Layout"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:74
+#: elementor/widgets/class-packages-grid-widget.php:103
+#: elementor/widgets/class-transport-grid-widget.php:82
+msgid "Desain Kartu (Card Skin)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:78
+msgid "Style 1: Modern Maritime (Spec Grid + Deskripsi)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:79
+msgid "Style 2: Tabbed Showroom (Spesifikasi / Deskripsi / Fasilitas)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:80
+msgid "Style 3: Horizontal OTA List"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:81
+msgid "Style 4: Visual Overlay Showcase"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:82
+msgid "Style 5: Compact Quick-Book"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:90
+#: elementor/widgets/class-packages-grid-widget.php:117
+#: elementor/widgets/class-transport-grid-widget.php:101
+msgid "Mode Tampilan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:94
+msgid "Grid"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:95
+#: elementor/widgets/class-packages-grid-widget.php:122
+#: elementor/widgets/class-transport-grid-widget.php:106
+msgid "Slider / Carousel Horizontal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:103
+msgid "Jumlah Kolom / Slide (Desktop)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:107
+msgid "1 Kolom"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:108
+#: elementor/widgets/class-tour-categories-widget.php:98
+#: includes/class-settings-page.php:553
+msgid "2 Kolom"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:109
+#: elementor/widgets/class-tour-categories-widget.php:99
+#: includes/class-settings-page.php:554
+msgid "3 Kolom"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:110
+#: elementor/widgets/class-tour-categories-widget.php:100
+#: includes/class-settings-page.php:555
+msgid "4 Kolom"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:118
+msgid "Tampilkan Tab Filter Rute"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:131
+msgid "Panah Navigasi Slider"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:142
+msgid "Dot Navigasi Slider"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:153
+#: elementor/widgets/class-packages-grid-widget.php:171
+#: elementor/widgets/class-transport-grid-widget.php:155
+msgid "Autoplay"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:164
+#: elementor/widgets/class-packages-grid-widget.php:184
+#: elementor/widgets/class-transport-grid-widget.php:168
+msgid "Jeda Autoplay (ms)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:180
+msgid "Loop Slider"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:194
+msgid "Elemen Kartu & Tombol"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:202
+#: elementor/widgets/class-tour-categories-widget.php:182
+msgid "Tampilkan Deskripsi Singkat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:212
+msgid "Tampilkan Spesifikasi Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:222
+msgid "Tampilkan Harga Tiket"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:232
+msgid "Tampilkan Tombol Detail Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:242
+#: elementor/widgets/class-packages-grid-widget.php:251
+#: elementor/widgets/class-transport-grid-widget.php:233
+msgid "Teks Tombol Detail"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:252
+#: elementor/widgets/class-fastboat-spotlight-widget.php:145
+#: elementor/widgets/class-packages-grid-widget.php:260
+#: elementor/widgets/class-transport-grid-widget.php:212
+msgid "Teks Tombol WhatsApp"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:254
+#: elementor/widgets/class-fastboat-grid-widget.php:483
+#: elementor/widgets/class-packages-grid-widget.php:262
+#: elementor/widgets/class-packages-grid-widget.php:536
+#: includes/card-renderers.php:25
+#: includes/fastboat-renderers.php:27
+msgid "Booking WA"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:264
+msgid "Query Armada Fastboat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:272
+msgid "Filter Rute Fastboat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:282
+msgid "Jumlah Kapal Ditampilkan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:300
+#: elementor/widgets/class-packages-grid-widget.php:322
+#: elementor/widgets/class-transport-grid-widget.php:288
+msgid "Acak (Random)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:308
+#: elementor/widgets/class-tour-categories-widget.php:133
+msgid "Arah Urutan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:312
+msgid "Menaik (ASC)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:313
+msgid "Menurun (DESC)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:321
+#: elementor/widgets/class-transport-grid-widget.php:309
+msgid "Offset"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:334
+msgid "Gaya & Warna Kartu"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:342
+#: elementor/widgets/class-packages-grid-widget.php:364
+#: elementor/widgets/class-transport-grid-widget.php:330
+msgid "Warna Background Kartu"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:353
+#: elementor/widgets/class-fastboat-spotlight-widget.php:185
+msgid "Warna Judul Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:364
+msgid "Warna Harga Tiket"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:375
+msgid "Background Kotak Spesifikasi"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:462
+msgid "Slider armada fastboat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:495
+#: elementor/widgets/class-packages-grid-widget.php:549
+#: elementor/widgets/class-transport-grid-widget.php:498
+msgid "Kartu sebelumnya"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:498
+#: elementor/widgets/class-packages-grid-widget.php:552
+#: elementor/widgets/class-transport-grid-widget.php:501
+msgid "Kartu berikutnya"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:503
+#: elementor/widgets/class-packages-grid-widget.php:557
+#: elementor/widgets/class-transport-grid-widget.php:506
+msgid "Navigasi kartu"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-grid-widget.php:509
+msgid "Belum ada armada fastboat yang dipublikasikan."
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:26
+msgid "Fastboat Detail & Spec Showcase"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:48
+msgid "Otomatis (Kapal Terbaru / Post Saat Ini)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:69
+msgid "Pilih Kapal & Model Tampilan"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:77
+msgid "Pilih Armada Fastboat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:87
+msgid "Model Layout Showcase"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:91
+msgid "Model 1: Split Showcase (Foto & Galeri + Deskripsi & Spec Grid)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:92
+msgid "Model 2: Marine Spec Sheet (Tabel Spesifikasi + Tab Deskripsi/Fasilitas)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:93
+msgid "Model 3: Editorial Feature Card (Highlight Kapal + CTA)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:101
+msgid "Sumber Deskripsi"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:105
+msgid "Ringkasan + Deskripsi Utama"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:106
+msgid "Hanya Deskripsi Singkat"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:107
+msgid "Deskripsi Lengkap (Editor Utama)"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:115
+msgid "Tampilkan Galeri Mini"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:125
+msgid "Tampilkan Spesifikasi Teknis"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:135
+msgid "Tampilkan Fasilitas & Jadwal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:147
+msgid "Booking Tiket via WhatsApp"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:154
+msgid "Teks Tombol Detail Lengkap"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:156
+msgid "Lihat Halaman Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:166
+msgid "Gaya & Warna Showcase"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:174
+msgid "Warna Background Container"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:207
+msgid "Background Item Spesifikasi"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:259
+msgid "Belum ada data Fastboat. Tambahkan kapal terlebih dahulu di menu Fastboat."
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:335
+#: elementor/widgets/class-fastboat-spotlight-widget.php:495
+#: includes/fastboat-renderers.php:190
+msgid "Tiket Mulai Dari"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:338
+#: elementor/widgets/class-fastboat-spotlight-widget.php:498
+#: includes/fastboat-renderers.php:193
+msgid "PP: %s"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:377
+#: templates/single-fastboat.php:164
+msgid "Spesifikasi Teknis Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:395
+#: templates/single-fastboat.php:184
+msgid "Deskripsi Kapal"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:399
+#: includes/card-renderers.php:717
+#: includes/fastboat-renderers.php:249
+msgid "Fasilitas"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:404
+msgid "Jadwal & Tarif"
+msgstr ""
+
+#: elementor/widgets/class-fastboat-spotlight-widget.php:487
+msgid "Fasilitas Kapal"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:35
+msgid "Tour Packages Grid"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:95
+#: elementor/widgets/class-transport-grid-widget.php:74
+msgid "Gaya Kartu & Layout Grid"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:107
+msgid "Style 1: Modern Overlay Card (Cover Card)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:108
+msgid "Style 2: Clean Minimalist Card"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:109
+msgid "Style 3: Horizontal List Card"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:121
+#: elementor/widgets/class-transport-grid-widget.php:105
+msgid "Grid (default)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:130
+#: elementor/widgets/class-transport-grid-widget.php:114
+msgid "Jumlah Kolom / Slide Tampil (Desktop)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:134
+#: elementor/widgets/class-transport-grid-widget.php:118
+msgid "1 Kolom / Slide"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:135
+#: elementor/widgets/class-transport-grid-widget.php:119
+msgid "2 Kolom / Slide"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:136
+#: elementor/widgets/class-transport-grid-widget.php:120
+msgid "3 Kolom / Slide"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:137
+#: elementor/widgets/class-transport-grid-widget.php:121
+msgid "4 Kolom / Slide"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:145
+#: elementor/widgets/class-transport-grid-widget.php:129
+msgid "Tampilkan Panah Navigasi"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:158
+#: elementor/widgets/class-transport-grid-widget.php:142
+msgid "Tampilkan Dot Navigasi"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:200
+#: elementor/widgets/class-transport-grid-widget.php:184
+msgid "Loop (Kembali ke Slide Pertama)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:213
+msgid "Tampilkan Filter Tab Kategori di Atas Grid"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:215
+#: elementor/widgets/class-packages-grid-widget.php:271
+#: elementor/widgets/class-tour-categories-widget.php:148
+#: elementor/widgets/class-tour-categories-widget.php:160
+#: elementor/widgets/class-tour-categories-widget.php:184
+#: elementor/widgets/class-transport-grid-widget.php:199
+#: elementor/widgets/class-transport-grid-widget.php:223
+#: elementor/widgets/class-travel-search-widget.php:168
+#: elementor/widgets/class-travel-search-widget.php:204
+#: elementor/widgets/class-travel-search-widget.php:228
+#: elementor/widgets/class-travel-search-widget.php:252
+#: elementor/widgets/class-travel-search-widget.php:299
+#: elementor/widgets/class-travel-search-widget.php:335
+#: elementor/widgets/class-travel-search-widget.php:359
+msgid "Ya"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:216
+#: elementor/widgets/class-packages-grid-widget.php:272
+#: elementor/widgets/class-tour-categories-widget.php:149
+#: elementor/widgets/class-tour-categories-widget.php:161
+#: elementor/widgets/class-tour-categories-widget.php:185
+#: elementor/widgets/class-transport-grid-widget.php:200
+#: elementor/widgets/class-transport-grid-widget.php:224
+#: elementor/widgets/class-travel-search-widget.php:169
+#: elementor/widgets/class-travel-search-widget.php:205
+#: elementor/widgets/class-travel-search-widget.php:229
+#: elementor/widgets/class-travel-search-widget.php:253
+#: elementor/widgets/class-travel-search-widget.php:300
+#: elementor/widgets/class-travel-search-widget.php:336
+#: elementor/widgets/class-travel-search-widget.php:360
+msgid "Tidak"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:225
+msgid "Label Tab \"Semua\""
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:227
+#: elementor/widgets/class-packages-grid-widget.php:496
+msgid "Semua Paket"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:237
+msgid "Aksi Tombol Kartu"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:241
+msgid "Halaman Detail Paket (Single Page)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:242
+msgid "Booking Langsung via WhatsApp"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:243
+msgid "Tombol Detail + Ikon WhatsApp"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:253
+#: elementor/widgets/class-packages-grid-widget.php:535
+#: includes/card-renderers.php:24
+msgid "Lihat Detail"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:269
+msgid "Tampilkan Kutipan Singkat (Excerpt)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:284
+msgid "Query Paket Tour"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:292
+msgid "Jumlah Paket Ditampilkan"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:303
+msgid "Filter Kategori (tour-categories)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:308
+msgid "Kosongkan untuk menampilkan semua kategori."
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:315
+#: elementor/widgets/class-transport-grid-widget.php:281
+msgid "Urutkan Berdasarkan (Order By)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:320
+msgid "Judul Paket"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:330
+#: elementor/widgets/class-transport-grid-widget.php:296
+msgid "Arah Urutan (Order)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:334
+#: elementor/widgets/class-transport-grid-widget.php:300
+msgid "Terbaru / Menurun (DESC)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:335
+#: elementor/widgets/class-transport-grid-widget.php:301
+msgid "Terlama / Menaik (ASC)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:343
+msgid "Offset (Lewati X Post Pertama)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:356
+#: elementor/widgets/class-transport-grid-widget.php:322
+msgid "Desain & Warna Kartu"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:375
+msgid "Warna Judul Paket"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:386
+msgid "Warna Harga Utama"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:397
+msgid "Warna Tombol Utama"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:408
+#: elementor/widgets/class-tour-categories-widget.php:306
+#: elementor/widgets/class-transport-grid-widget.php:385
+#: elementor/widgets/class-travel-search-widget.php:432
+msgid "Jarak Atas Widget (px)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:426
+#: elementor/widgets/class-tour-categories-widget.php:324
+#: elementor/widgets/class-transport-grid-widget.php:403
+#: elementor/widgets/class-travel-search-widget.php:450
+msgid "Jarak Bawah Widget (px)"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:518
+msgid "Slider paket tour"
+msgstr ""
+
+#: elementor/widgets/class-packages-grid-widget.php:563
+msgid "Belum ada paket tour yang dipublikasikan."
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:35
+msgid "Tour Categories & Destinations"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:73
+msgid "Pengaturan Kategori Destinasi"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:81
+msgid "Desain Kartu Kategori"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:85
+msgid "Style 1: Destination Overlay Card"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:86
+msgid "Style 2: Clean Boxed Card"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:94
+msgid "Jumlah Kolom (Desktop)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:108
+msgid "Jumlah Maksimal Kategori"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:123
+msgid "Nama Kategori"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:124
+msgid "Jumlah Paket"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:125
+msgid "Tanggal Dibuat (ID)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:137
+msgid "Menaik (A-Z / Terkecil)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:138
+msgid "Menurun (Z-A / Terbanyak)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:146
+msgid "Sembunyikan Kategori Kosong"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:158
+msgid "Tampilkan Badge Jumlah Paket"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:170
+msgid "Label Satuan Jumlah"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:172
+#: elementor/widgets/class-tour-categories-widget.php:370
+#: elementor/widgets/class-travel-search-widget.php:116
+#: includes/class-widgets.php:212
+#: includes/class-widgets.php:277
+msgid "Paket Tour"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:194
+msgid "Teks Tautan Jelajahi"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:196
+#: elementor/widgets/class-tour-categories-widget.php:372
+msgid "Jelajahi Paket"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:197
+msgid "Kosongkan untuk menyembunyikan"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:207
+msgid "Gaya Kartu Kategori"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:215
+msgid "Tinggi Kartu (px)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:236
+msgid "Tinggi Gambar (px)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:257
+msgid "Posisi Fokus Gambar (Cover)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:261
+msgid "Tengah (Default)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:262
+msgid "Atas (Cocok untuk Potret)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:263
+msgid "Bawah"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:264
+msgid "Kiri"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:265
+msgid "Kanan"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:276
+msgid "Jarak Antar Kartu (px)"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:294
+msgid "Border Radius"
+msgstr ""
+
+#: elementor/widgets/class-tour-categories-widget.php:363
+msgid "Belum ada kategori tour (tour-categories) yang dibuat."
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:35
+msgid "Transport & Car Rental Grid"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:86
+msgid "Default (Ikuti Pengaturan Arsip Transport Travel Core)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:87
+msgid "Style 1: Akordeon Spesifikasi (Accordion)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:88
+msgid "Style 2: Tab Harga & Fasilitas (Showroom)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:89
+msgid "Style 3: Harga Langsung (Direct Pricing)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:90
+msgid "Style 4: Simple Clean + Popup Detail"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:91
+msgid "Style 5: Compact Quick-View + Popup Detail"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:92
+msgid "Style 6: Daftar Horizontal OTA + Popup Detail"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:93
+msgid "Style 7: Visual Overlay + Popup Detail"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:197
+msgid "Buka Accordion \"Harga\" Secara Default"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:214
+#: elementor/widgets/class-transport-grid-widget.php:483
+#: includes/card-renderers.php:483
+#: includes/card-renderers.php:501
+msgid "Sewa via WhatsApp"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:221
+#: includes/class-settings-page.php:599
+msgid "Tampilkan Tombol Detail Unit"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:235
+#: elementor/widgets/class-transport-grid-widget.php:485
+#: includes/card-renderers.php:502
+msgid "Detail Unit"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:245
+msgid "Aksi Klik Detail / Kartu"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:249
+msgid "Otomatis (Popup untuk Style 4–7, Halaman untuk Style 1–3)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:250
+msgid "Selalu Buka Popup Detail (Quick View)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:251
+msgid "Buka Halaman Detail Unit"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:262
+msgid "Query Unit Transport"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:270
+msgid "Jumlah Unit Ditampilkan"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:286
+#: elementor/widgets/class-travel-search-widget.php:311
+#: elementor/widgets/class-travel-search-widget.php:614
+#: includes/class-search-filter.php:340
+msgid "Nama Kendaraan"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:341
+msgid "Warna Nama Kendaraan"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:352
+msgid "Warna Harga Mulai Dari"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:363
+msgid "Background Pill Spesifikasi (Seat/CC/MTAT)"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:458
+msgid "Slider unit transport"
+msgstr ""
+
+#: elementor/widgets/class-transport-grid-widget.php:512
+msgid "Belum ada unit kendaraan yang dipublikasikan."
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:37
+msgid "Smart Tour & Transport Search"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:76
+msgid "Mode & Layout Pencarian"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:84
+msgid "Mode Pencarian"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:88
+msgid "Mode 1: Dual-Tab OTA Search Bar (Tour + Transport)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:89
+msgid "Mode 2: Tour Packages Search Only"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:90
+msgid "Mode 3: Transport / Car Rental Search Only"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:98
+msgid "Gaya Tampilan (Layout Style)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:102
+msgid "Style 1: Horizontal Floating Bar"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:103
+msgid "Style 2: Glassmorphism Hero Card"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:104
+msgid "Style 3: Vertical Sidebar Filter Box"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:112
+msgid "Tab Aktif Default"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:117
+msgid "Sewa Mobil / Transport"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:128
+msgid "Label Tab Paket Tour"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:130
+#: elementor/widgets/class-travel-search-widget.php:601
+#: includes/class-search-filter.php:325
+msgid "🏝️ Cari Paket Tour"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:140
+msgid "Label Tab Sewa Mobil"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:142
+#: elementor/widgets/class-travel-search-widget.php:602
+#: includes/class-search-filter.php:326
+msgid "🚗 Cari Sewa Mobil"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:155
+msgid "Field Pencarian Paket Tour"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:166
+msgid "Tampilkan Input Kata Kunci"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:178
+msgid "Label Kata Kunci"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:180
+#: elementor/widgets/class-travel-search-widget.php:604
+#: includes/class-search-filter.php:329
+msgid "Kata Kunci"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:190
+msgid "Placeholder Kata Kunci"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:192
+#: elementor/widgets/class-travel-search-widget.php:605
+#: includes/class-search-filter.php:330
+msgid "Mau liburan ke mana?"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:202
+msgid "Tampilkan Pilihan Kategori (tour-categories)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:214
+msgid "Label Kategori"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:216
+#: elementor/widgets/class-travel-search-widget.php:607
+#: includes/class-search-filter.php:332
+#: includes/class-settings-page.php:723
+#: includes/class-settings-page.php:746
+msgid "Kategori Tour"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:226
+msgid "Tampilkan Pilihan Lokasi (Meta: lokasi)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:238
+msgid "Label Lokasi"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:240
+#: elementor/widgets/class-travel-search-widget.php:609
+#: includes/class-search-filter.php:334
+msgid "Destinasi / Lokasi"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:250
+msgid "Tampilkan Pilihan Durasi (Meta: durasi)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:262
+msgid "Label Durasi"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:264
+#: elementor/widgets/class-travel-search-widget.php:611
+#: includes/class-metabox-manager.php:159
+#: includes/class-search-filter.php:336
+#: templates/single-packages.php:189
+msgid "Durasi Tour"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:274
+msgid "Teks Tombol Submit Tour"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:276
+#: elementor/widgets/class-travel-search-widget.php:612
+#: includes/class-search-filter.php:337
+msgid "Cari Paket"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:286
+msgid "Field Pencarian Transport / Mobil"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:297
+msgid "Tampilkan Input Nama Kendaraan"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:309
+msgid "Label Nama Kendaraan"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:321
+msgid "Placeholder Nama Kendaraan"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:323
+#: elementor/widgets/class-travel-search-widget.php:615
+#: includes/class-search-filter.php:341
+msgid "Cari nama mobil, misal: Avanza, Hiace..."
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:333
+msgid "Tampilkan Pilihan Kapasitas (Meta: seat)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:345
+msgid "Label Kapasitas Seat"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:347
+#: elementor/widgets/class-travel-search-widget.php:617
+#: includes/card-renderers.php:618
+#: includes/class-metabox-manager.php:504
+#: includes/class-search-filter.php:343
+#: templates/single-transport.php:106
+msgid "Kapasitas Seat"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:357
+msgid "Tampilkan Pilihan Transmisi (Meta: mtat)"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:369
+msgid "Label Transmisi"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:371
+#: elementor/widgets/class-travel-search-widget.php:619
+#: includes/card-renderers.php:552
+#: includes/card-renderers.php:630
+#: includes/class-cpt-manager.php:514
+#: includes/class-search-filter.php:345
+#: templates/single-transport.php:118
+msgid "Transmisi"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:381
+msgid "Teks Tombol Submit Transport"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:383
+#: elementor/widgets/class-travel-search-widget.php:620
+#: includes/class-search-filter.php:346
+msgid "Cari Mobil"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:393
+msgid "Container & Box"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:401
+msgid "Warna Background Kotak"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:412
+msgid "Border Radius Kotak"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:470
+msgid "Tab Switcher"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:481
+msgid "Background Tab Aktif"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:492
+msgid "Warna Teks Tab Aktif"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:503
+msgid "Background Tab Non-Aktif"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:514
+msgid "Warna Teks Tab Non-Aktif"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:527
+msgid "Input Fields & Tombol Cari"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:535
+msgid "Warna Label Field"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:546
+msgid "Background Input / Select"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:557
+msgid "Warna Teks Input / Select"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:568
+msgid "Warna Tombol Submit"
+msgstr ""
+
+#: elementor/widgets/class-travel-search-widget.php:579
+msgid "Warna Teks Tombol Submit"
+msgstr ""
+
+#: includes/card-renderers.php:109
+#: includes/card-renderers.php:200
+#: includes/card-renderers.php:342
+#: includes/card-renderers.php:651
+#: includes/card-renderers.php:819
+#: includes/card-renderers.php:1002
+#: includes/fastboat-renderers.php:118
+#: includes/fastboat-renderers.php:292
+#: includes/fastboat-renderers.php:444
+msgid "Mulai dari"
+msgstr ""
+
+#: includes/card-renderers.php:116
+#: includes/card-renderers.php:207
+#: includes/card-renderers.php:827
+#: includes/card-renderers.php:905
+#: includes/card-renderers.php:1010
+#: includes/fastboat-renderers.php:119
+#: includes/fastboat-renderers.php:191
+#: includes/fastboat-renderers.php:293
+#: includes/fastboat-renderers.php:353
+#: includes/fastboat-renderers.php:445
+#: templates/single-fastboat.php:242
+#: templates/single-packages.php:350
+msgid "Hubungi Kami"
+msgstr ""
+
+#: includes/card-renderers.php:126
+#: includes/card-renderers.php:217
+msgid "Booking via WhatsApp"
+msgstr ""
+
+#: includes/card-renderers.php:350
+msgid "Hubungi Admin"
+msgstr ""
+
+#: includes/card-renderers.php:356
+msgid "Unit bersih, terawat rutin & siap jalan"
+msgstr ""
+
+#: includes/card-renderers.php:357
+msgid "Konfirmasi jadwal & ketersediaan cepat via WhatsApp"
+msgstr ""
+
+#: includes/card-renderers.php:381
+msgid "Tarif & Fasilitas"
+msgstr ""
+
+#: includes/card-renderers.php:385
+msgid "Booking Cepat WA"
+msgstr ""
+
+#: includes/card-renderers.php:395
+msgid "Rincian Tarif Sewa"
+msgstr ""
+
+#: includes/card-renderers.php:404
+#: includes/card-renderers.php:696
+#: includes/class-metabox-manager.php:646
+#: templates/single-transport.php:156
+msgid "Fasilitas Unit"
+msgstr ""
+
+#: includes/card-renderers.php:412
+msgid "Hubungi tim kami untuk informasi tarif sewa terbaru, jadwal ketersediaan, serta fasilitas lengkap unit ini."
+msgstr ""
+
+#: includes/card-renderers.php:417
+msgid "Informasi & Ketentuan"
+msgstr ""
+
+#: includes/card-renderers.php:433
+#: templates/single-transport.php:198
+msgid "Nama Penyewa"
+msgstr ""
+
+#: includes/card-renderers.php:434
+#: templates/single-transport.php:199
+msgid "Masukkan nama lengkap"
+msgstr ""
+
+#: includes/card-renderers.php:438
+#: templates/single-transport.php:215
+msgid "Pilihan Layanan"
+msgstr ""
+
+#: includes/card-renderers.php:440
+#: templates/single-transport.php:217
+msgid "Dengan Sopir + BBM (All-In)"
+msgstr ""
+
+#: includes/card-renderers.php:441
+#: templates/single-transport.php:218
+msgid "Dengan Sopir (Tanpa BBM)"
+msgstr ""
+
+#: includes/card-renderers.php:442
+#: templates/single-transport.php:219
+msgid "Lepas Kunci (Self Drive)"
+msgstr ""
+
+#: includes/card-renderers.php:443
+#: templates/single-transport.php:220
+msgid "Antar / Jemput Bandara (Drop Off)"
+msgstr ""
+
+#: includes/card-renderers.php:448
+#: templates/single-transport.php:204
+msgid "Tanggal Mulai Sewa"
+msgstr ""
+
+#: includes/card-renderers.php:453
+#: templates/single-transport.php:209
+msgid "Durasi (Hari)"
+msgstr ""
+
+#: includes/card-renderers.php:458
+msgid "Lokasi Jemput / Antar"
+msgstr ""
+
+#: includes/card-renderers.php:459
+#: templates/single-transport.php:226
+msgid "Contoh: Bandara / Hotel Mataram"
+msgstr ""
+
+#: includes/card-renderers.php:463
+#: templates/single-packages.php:385
+#: templates/single-transport.php:230
+msgid "Catatan Tambahan (Opsional)"
+msgstr ""
+
+#: includes/card-renderers.php:464
+msgid "Jam tiba, rute tujuan, atau permintaan khusus..."
+msgstr ""
+
+#: includes/card-renderers.php:470
+msgid "Kirim Pesanan via WhatsApp"
+msgstr ""
+
+#: includes/card-renderers.php:478
+msgid "Halaman Detail Penuh"
+msgstr ""
+
+#: includes/card-renderers.php:549
+#: includes/class-cpt-manager.php:512
+msgid "Seat"
+msgstr ""
+
+#: includes/card-renderers.php:558
+#: includes/card-renderers.php:636
+#: templates/single-transport.php:124
+msgid "Bagasi"
+msgstr ""
+
+#: includes/card-renderers.php:561
+msgid "BBM / Layanan"
+msgstr ""
+
+#: includes/card-renderers.php:624
+#: includes/class-metabox-manager.php:519
+msgid "Kapasitas Mesin (CC)"
+msgstr ""
+
+#: includes/card-renderers.php:642
+#: templates/single-transport.php:130
+msgid "Layanan / BBM"
+msgstr ""
+
+#: includes/card-renderers.php:674
+#: includes/class-metabox-manager.php:626
+#: templates/single-transport.php:142
+msgid "Detail Harga Sewa"
+msgstr ""
+
+#: includes/card-renderers.php:714
+msgid "Harga Sewa"
+msgstr ""
+
+#: includes/card-renderers.php:725
+msgid "Hubungi kami untuk info harga terbaru."
+msgstr ""
+
+#: includes/card-renderers.php:732
+msgid "Unit bersih, AC dingin, dan terawat."
+msgstr ""
+
+#: includes/card-renderers.php:743
+msgid "Tarif Sewa:"
+msgstr ""
+
+#: includes/card-renderers.php:749
+msgid "Fasilitas:"
+msgstr ""
+
+#: includes/card-renderers.php:841
+msgid "Sewa WA"
+msgstr ""
+
+#: includes/card-renderers.php:877
+msgid "Lihat Tarif & Spesifikasi"
+msgstr ""
+
+#: includes/card-renderers.php:877
+msgid "Quick view %s"
+msgstr ""
+
+#: includes/card-renderers.php:1091
+msgid "Tanya Tarif"
+msgstr ""
+
+#: includes/class-assets-manager.php:187
+msgid "Pilih Foto Galeri Paket Tour"
+msgstr ""
+
+#: includes/class-assets-manager.php:188
+msgid "Tambahkan ke Galeri"
+msgstr ""
+
+#: includes/class-assets-manager.php:189
+msgid "Pilih Foto Kategori Tour"
+msgstr ""
+
+#: includes/class-assets-manager.php:190
+msgid "Gunakan Foto Ini"
+msgstr ""
+
+#: includes/class-assets-manager.php:191
+msgid "Jadwal #"
+msgstr ""
+
+#: includes/class-cpt-manager.php:70
+msgctxt "Post type general name"
+msgid "Packages"
+msgstr ""
+
+#: includes/class-cpt-manager.php:71
+msgctxt "Post type singular name"
+msgid "Package"
+msgstr ""
+
+#: includes/class-cpt-manager.php:72
+msgctxt "Admin Menu text"
+msgid "Packages"
+msgstr ""
+
+#: includes/class-cpt-manager.php:73
+msgctxt "Add New on Toolbar"
+msgid "Package"
+msgstr ""
+
+#: includes/class-cpt-manager.php:74
+#: includes/class-cpt-manager.php:281
+#: templates/archive-packages.php:18
+#: templates/archive-packages.php:72
+#: templates/single-packages.php:49
+msgid "Katalog Paket Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:75
+msgid "Tambah Paket Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:76
+msgid "Tambah Paket Tour Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:77
+msgid "Paket Tour Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:78
+msgid "Edit Paket Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:79
+msgid "Lihat Paket Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:80
+msgid "Semua Paket Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:81
+msgid "Cari Paket Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:82
+msgid "Paket tour tidak ditemukan."
+msgstr ""
+
+#: includes/class-cpt-manager.php:83
+msgid "Tidak ada paket tour di tong sampah."
+msgstr ""
+
+#: includes/class-cpt-manager.php:84
+msgid "Foto Utama Paket"
+msgstr ""
+
+#: includes/class-cpt-manager.php:85
+msgid "Pilih Foto Utama Paket"
+msgstr ""
+
+#: includes/class-cpt-manager.php:86
+msgid "Hapus Foto Utama"
+msgstr ""
+
+#: includes/class-cpt-manager.php:114
+msgctxt "Post type general name"
+msgid "Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:115
+msgctxt "Post type singular name"
+msgid "Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:116
+msgctxt "Admin Menu text"
+msgid "Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:117
+msgctxt "Add New on Toolbar"
+msgid "Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:118
+#: includes/class-cpt-manager.php:284
+#: templates/archive-transport.php:15
+msgid "Katalog Sewa Mobil & Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:119
+msgid "Tambah Unit Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:120
+msgid "Tambah Unit Transport Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:121
+msgid "Unit Transport Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:122
+msgid "Edit Unit Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:123
+msgid "Lihat Unit Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:124
+msgid "Semua Unit Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:125
+msgid "Cari Unit Transport"
+msgstr ""
+
+#: includes/class-cpt-manager.php:126
+msgid "Unit transport tidak ditemukan."
+msgstr ""
+
+#: includes/class-cpt-manager.php:127
+msgid "Tidak ada unit transport di tong sampah."
+msgstr ""
+
+#: includes/class-cpt-manager.php:128
+msgid "Foto Kendaraan"
+msgstr ""
+
+#: includes/class-cpt-manager.php:129
+msgid "Pilih Foto Kendaraan"
+msgstr ""
+
+#: includes/class-cpt-manager.php:130
+msgid "Hapus Foto Kendaraan"
+msgstr ""
+
+#: includes/class-cpt-manager.php:158
+msgctxt "Post type general name"
+msgid "Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:159
+msgctxt "Post type singular name"
+msgid "Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:160
+msgctxt "Admin Menu text"
+msgid "Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:161
+msgctxt "Add New on Toolbar"
+msgid "Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:162
+#: includes/class-cpt-manager.php:287
+#: templates/archive-fastboat.php:19
+msgid "Armada & Tiket Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:163
+msgid "Tambah Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:164
+msgid "Tambah Armada Fastboat Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:165
+msgid "Armada Fastboat Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:166
+msgid "Edit Armada Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:167
+msgid "Lihat Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:168
+msgid "Semua Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:169
+msgid "Cari Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:170
+msgid "Armada fastboat tidak ditemukan."
+msgstr ""
+
+#: includes/class-cpt-manager.php:171
+msgid "Tidak ada fastboat di tong sampah."
+msgstr ""
+
+#: includes/class-cpt-manager.php:172
+msgid "Foto Utama Kapal"
+msgstr ""
+
+#: includes/class-cpt-manager.php:173
+msgid "Pilih Foto Utama Kapal"
+msgstr ""
+
+#: includes/class-cpt-manager.php:174
+msgid "Hapus Foto Kapal"
+msgstr ""
+
+#: includes/class-cpt-manager.php:206
+msgctxt "taxonomy general name"
+msgid "Tour Categories"
+msgstr ""
+
+#: includes/class-cpt-manager.php:207
+msgctxt "taxonomy singular name"
+msgid "Tour Category"
+msgstr ""
+
+#: includes/class-cpt-manager.php:208
+msgid "Cari Kategori Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:209
+msgid "Semua Kategori Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:210
+msgid "Kategori Induk"
+msgstr ""
+
+#: includes/class-cpt-manager.php:211
+msgid "Kategori Induk:"
+msgstr ""
+
+#: includes/class-cpt-manager.php:212
+msgid "Edit Kategori Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:213
+msgid "Update Kategori Tour"
+msgstr ""
+
+#: includes/class-cpt-manager.php:214
+msgid "Tambah Kategori Tour Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:215
+msgid "Nama Kategori Tour Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:216
+msgid "Tour Categories"
+msgstr ""
+
+#: includes/class-cpt-manager.php:240
+msgctxt "taxonomy general name"
+msgid "Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:241
+msgctxt "taxonomy singular name"
+msgid "Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:242
+msgid "Cari Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:243
+msgid "Semua Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:244
+msgid "Rute Induk"
+msgstr ""
+
+#: includes/class-cpt-manager.php:245
+msgid "Rute Induk:"
+msgstr ""
+
+#: includes/class-cpt-manager.php:246
+msgid "Edit Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:247
+msgid "Update Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:248
+msgid "Tambah Rute Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:249
+msgid "Nama Rute Baru"
+msgstr ""
+
+#: includes/class-cpt-manager.php:250
+msgid "Rute Fastboat"
+msgstr ""
+
+#: includes/class-cpt-manager.php:302
+#: includes/class-cpt-manager.php:375
+msgid "Foto Kategori / Destinasi"
+msgstr ""
+
+#: includes/class-cpt-manager.php:320
+msgid "Pilih foto kategori"
+msgstr ""
+
+#: includes/class-cpt-manager.php:324
+msgid "Belum ada foto"
+msgstr ""
+
+#: includes/class-cpt-manager.php:325
+msgid "Klik untuk memilih dari Media Library"
+msgstr ""
+
+#: includes/class-cpt-manager.php:329
+#: includes/class-cpt-manager.php:337
+msgid "Ganti Foto"
+msgstr ""
+
+#: includes/class-cpt-manager.php:336
+msgid "Pilih / Upload Foto"
+msgstr ""
+
+#: includes/class-cpt-manager.php:341
+#: includes/class-metabox-manager.php:433
+#: includes/class-metabox-manager.php:1017
+msgid "Hapus"
+msgstr ""
+
+#: includes/class-cpt-manager.php:346
+msgid "Rekomendasi rasio landscape 3:2 / 16:10, minimal 1200×800px. Foto akan otomatis di-crop (cover) pada kartu kategori."
+msgstr ""
+
+#: includes/class-cpt-manager.php:420
+#: includes/class-cpt-manager.php:456
+#: templates/single-packages.php:174
+msgid "Foto"
+msgstr ""
+
+#: includes/class-cpt-manager.php:460
+msgid "Harga Utama"
+msgstr ""
+
+#: includes/class-cpt-manager.php:461
+msgid "Lokasi"
+msgstr ""
+
+#: includes/class-cpt-manager.php:508
+msgid "Unit"
+msgstr ""
+
+#: includes/class-cpt-manager.php:513
+#: templates/single-transport.php:112
+msgid "Mesin (CC)"
+msgstr ""
+
+#: includes/class-cpt-manager.php:515
+#: includes/class-cpt-manager.php:573
+msgid "Badge"
+msgstr ""
+
+#: includes/class-cpt-manager.php:565
+msgid "Kapal"
+msgstr ""
+
+#: includes/class-cpt-manager.php:569
+msgid "Operator"
+msgstr ""
+
+#: includes/class-github-updater.php:404
+msgid "Rilis MW Travel Core v%s dari GitHub Releases."
+msgstr ""
+
+#: includes/class-github-updater.php:565
+msgid "File sumber MU-plugin updater tidak ditemukan di dalam plugin."
+msgstr ""
+
+#: includes/class-github-updater.php:573
+msgid "Gagal membuat direktori wp-content/mu-plugins/."
+msgstr ""
+
+#: includes/class-github-updater.php:578
+msgid "Direktori wp-content/mu-plugins/ tidak dapat ditulisi."
+msgstr ""
+
+#: includes/class-github-updater.php:583
+msgid "Gagal membaca template MU-plugin updater."
+msgstr ""
+
+#: includes/class-github-updater.php:596
+msgid "Gagal menulis file MU-plugin updater."
+msgstr ""
+
+#: includes/class-github-updater.php:636
+msgid "Cek Pembaruan GitHub"
+msgstr ""
+
+#: includes/class-github-updater.php:639
+msgid "MU-Updater Aktif"
+msgstr ""
+
+#: includes/class-github-updater.php:645
+msgid "Pasang MU-Updater"
+msgstr ""
+
+#: includes/class-github-updater.php:656
+msgid "Anda tidak memiliki izin untuk memeriksa pembaruan plugin."
+msgstr ""
+
+#: includes/class-github-updater.php:695
+msgid "Anda tidak memiliki izin untuk memasang MU-plugin updater."
+msgstr ""
+
+#: includes/class-github-updater.php:729
+msgid "MW Travel Core v%s tersedia di GitHub Releases. Silakan perbarui melalui halaman Plugin."
+msgstr ""
+
+#: includes/class-github-updater.php:737
+msgid "MW Travel Core sudah menggunakan versi terbaru (v%s)."
+msgstr ""
+
+#: includes/class-github-updater.php:742
+msgid "Gagal menghubungi GitHub Releases untuk memeriksa pembaruan MW Travel Core. Coba lagi beberapa saat lagi."
+msgstr ""
+
+#: includes/class-github-updater.php:749
+msgid "MU-Plugin Auto-Updater MW Travel Core berhasil dipasang di wp-content/mu-plugins/mw-travel-core-updater.php."
+msgstr ""
+
+#: includes/class-github-updater.php:751
+msgid "Gagal memasang MU-Plugin Auto-Updater. Pastikan direktori wp-content/mu-plugins/ dapat ditulisi."
+msgstr ""
+
+#: includes/class-metabox-manager.php:53
+msgid "Informasi Utama Paket (Legacy Compatible)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:63
+msgid "Detail Paket, Galeri & Itinerary"
+msgstr ""
+
+#: includes/class-metabox-manager.php:73
+msgid "Spesifikasi & Harga Transport (Legacy + Extended)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:83
+msgid "Identitas, Rute & Spesifikasi Teknis Fastboat"
+msgstr ""
+
+#: includes/class-metabox-manager.php:93
+msgid "Deskripsi Ringkas, Galeri, Fasilitas & Jadwal Fastboat"
+msgstr ""
+
+#: includes/class-metabox-manager.php:123
+msgid "Baris 1: Informasi Utama (Legacy JetEngine Keys)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:129
+msgid "Harga Utama (Tampil di Grid)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:138
+msgid "Contoh: Rp 750.000 / Pax"
+msgstr ""
+
+#: includes/class-metabox-manager.php:144
+msgid "Lokasi Destinasi"
+msgstr ""
+
+#: includes/class-metabox-manager.php:153
+msgid "Contoh: Lombok Barat & Utara"
+msgstr ""
+
+#: includes/class-metabox-manager.php:168
+msgid "Contoh: 3 Hari 2 Malam"
+msgstr ""
+
+#: includes/class-metabox-manager.php:175
+msgid "Baris 2: Informasi Tambahan & Badge Promo (Extended Keys)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:181
+msgid "Harga Coret / Normal (Opsional)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:190
+msgid "Contoh: Rp 950.000"
+msgstr ""
+
+#: includes/class-metabox-manager.php:196
+msgid "Minimal Peserta"
+msgstr ""
+
+#: includes/class-metabox-manager.php:205
+msgid "Contoh: Min. 2 Orang"
+msgstr ""
+
+#: includes/class-metabox-manager.php:211
+msgid "Meeting Point / Penjemputan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:220
+msgid "Contoh: Bandara / Hotel"
+msgstr ""
+
+#: includes/class-metabox-manager.php:226
+msgid "Label Badge (Opsional)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:235
+msgid "Contoh: Best Seller, Private Tour"
+msgstr ""
+
+#: includes/class-metabox-manager.php:260
+msgid "Galeri Foto Paket"
+msgstr ""
+
+#: includes/class-metabox-manager.php:263
+msgid "Pilih beberapa foto sekaligus untuk Bento Photo Gallery & Lightbox di halaman detail paket. Drag foto untuk mengubah urutan."
+msgstr ""
+
+#: includes/class-metabox-manager.php:277
+msgid "Hapus foto ini"
+msgstr ""
+
+#: includes/class-metabox-manager.php:285
+msgid "Tambah / Kelola Galeri Foto"
+msgstr ""
+
+#: includes/class-metabox-manager.php:288
+#: includes/class-metabox-manager.php:1028
+msgid "Kosongkan Galeri"
+msgstr ""
+
+#: includes/class-metabox-manager.php:299
+#: templates/single-packages.php:295
+msgid "Harga Termasuk (Include)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:319
+#: templates/single-packages.php:309
+msgid "Harga Tidak Termasuk (Exclude)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:345
+msgid "Rencana Perjalanan (Itinerary Repeater)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:348
+msgid "Tambahkan jadwal perjalanan per hari atau per sesi. Ditampilkan sebagai Interactive Timeline Accordion."
+msgstr ""
+
+#: includes/class-metabox-manager.php:352
+msgid "Tambah Hari / Jadwal"
+msgstr ""
+
+#: includes/class-metabox-manager.php:396
+msgid "Google Maps Iframe / Lokasi (Opsional)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:399
+msgid "Tempelkan kode semat (Embed <iframe>) dari Google Maps untuk menampilkan peta titik kumpul atau rute wisata."
+msgstr ""
+
+#: includes/class-metabox-manager.php:428
+msgid "Jadwal #%s"
+msgstr ""
+
+#: includes/class-metabox-manager.php:431
+msgid "Geser Naik"
+msgstr ""
+
+#: includes/class-metabox-manager.php:432
+msgid "Geser Turun"
+msgstr ""
+
+#: includes/class-metabox-manager.php:439
+msgid "Judul Hari / Sesi (day_title)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:445
+msgid "Contoh: Hari 01: Penjemputan & Sasak Tour"
+msgstr ""
+
+#: includes/class-metabox-manager.php:449
+msgid "Rentang Waktu (day_time)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:455
+msgid "Contoh: 08:00 - 18:00 WITA"
+msgstr ""
+
+#: includes/class-metabox-manager.php:460
+msgid "Deskripsi Aktivitas Perjalanan (day_description)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:465
+msgid "Jelaskan rincian destinasi dan kegiatan pada hari/sesi ini..."
+msgstr ""
+
+#: includes/class-metabox-manager.php:498
+msgid "Baris 1: Spesifikasi Utama Kendaraan (Legacy JetEngine Keys)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:513
+msgid "Contoh: 7 Seat / 14 Penumpang"
+msgstr ""
+
+#: includes/class-metabox-manager.php:528
+msgid "Contoh: 1500 CC"
+msgstr ""
+
+#: includes/class-metabox-manager.php:534
+msgid "Transmisi (MT/AT)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:543
+msgid "Contoh: Manual / Automatic (AT)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:550
+msgid "Baris 2: Harga Mulai Dari, Spesifikasi Tambahan & Badge Unit (Extended Keys)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:557
+msgid "Harga Mulai Dari (Start From)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:566
+msgid "Contoh: Rp 650.000 / 12 Jam"
+msgstr ""
+
+#: includes/class-metabox-manager.php:572
+msgid "Kapasitas Bagasi (Opsional)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:581
+msgid "Contoh: 3 Koper"
+msgstr ""
+
+#: includes/class-metabox-manager.php:587
+msgid "Layanan / BBM (Opsional)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:596
+msgid "Contoh: Include Sopir + BBM"
+msgstr ""
+
+#: includes/class-metabox-manager.php:602
+msgid "Badge Unit (Opsional)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:611
+msgid "Contoh: Unit Baru, Terlaris"
+msgstr ""
+
+#: includes/class-metabox-manager.php:620
+msgid "Baris 3: Detail Harga Sewa & Fasilitas Unit (Legacy JetEngine WYSIWYG Keys)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:828
+msgid "Baris 1: Identitas Kapal & Tarif Tiket"
+msgstr ""
+
+#: includes/class-metabox-manager.php:834
+msgid "Operator / Perusahaan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:837
+msgid "Contoh: Eka Jaya Fast Boat"
+msgstr ""
+
+#: includes/class-metabox-manager.php:841
+msgid "Harga Sekali Jalan (One Way)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:844
+msgid "Contoh: Rp 350.000 / Pax"
+msgstr ""
+
+#: includes/class-metabox-manager.php:848
+msgid "Harga Pulang-Pergi (Return)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:851
+msgid "Contoh: Rp 650.000 / PP"
+msgstr ""
+
+#: includes/class-metabox-manager.php:855
+msgid "Badge Unggulan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:858
+msgid "Contoh: Best Seller, AC Cabin"
+msgstr ""
+
+#: includes/class-metabox-manager.php:866
+msgid "Baris 2: Rute, Pelabuhan & Jadwal Operasional"
+msgstr ""
+
+#: includes/class-metabox-manager.php:872
+msgid "Rute Utama"
+msgstr ""
+
+#: includes/class-metabox-manager.php:875
+msgid "Contoh: Padangbai ⇄ Gili Trawangan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:879
+msgid "Pelabuhan Keberangkatan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:882
+msgid "Contoh: Pelabuhan Padangbai, Bali"
+msgstr ""
+
+#: includes/class-metabox-manager.php:889
+msgid "Contoh: ± 1 Jam 30 Menit"
+msgstr ""
+
+#: includes/class-metabox-manager.php:893
+msgid "Jadwal Keberangkatan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:896
+msgid "Contoh: 09:00 & 13:00 WITA"
+msgstr ""
+
+#: includes/class-metabox-manager.php:904
+msgid "Baris 3: Spesifikasi Teknis Kapal (Marine Specifications)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:913
+msgid "Contoh: 210 Penumpang"
+msgstr ""
+
+#: includes/class-metabox-manager.php:917
+msgid "Mesin (Engine)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:920
+msgid "Contoh: 4 × Volvo Penta 750 HP"
+msgstr ""
+
+#: includes/class-metabox-manager.php:924
+msgid "Kecepatan Jelajah"
+msgstr ""
+
+#: includes/class-metabox-manager.php:927
+msgid "Contoh: 35 Knots"
+msgstr ""
+
+#: includes/class-metabox-manager.php:931
+#: includes/helper-functions.php:598
+msgid "Material Lambung"
+msgstr ""
+
+#: includes/class-metabox-manager.php:934
+msgid "Contoh: Aluminium Alloy"
+msgstr ""
+
+#: includes/class-metabox-manager.php:941
+msgid "Panjang Kapal (LOA)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:944
+msgid "Contoh: 34 Meter"
+msgstr ""
+
+#: includes/class-metabox-manager.php:948
+msgid "Lebar Kapal (Beam)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:951
+msgid "Contoh: 5.5 Meter"
+msgstr ""
+
+#: includes/class-metabox-manager.php:955
+#: includes/helper-functions.php:602
+msgid "Tahun Pembuatan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:958
+msgid "Contoh: 2023"
+msgstr ""
+
+#: includes/class-metabox-manager.php:962
+msgid "Perlengkapan Keselamatan"
+msgstr ""
+
+#: includes/class-metabox-manager.php:965
+msgid "Contoh: Life Jacket, Life Raft, GPS, Radar"
+msgstr ""
+
+#: includes/class-metabox-manager.php:989
+msgid "Ringkasan Deskripsi Kapal (Tampil di Kartu & Highlight Widget)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:995
+msgid "Deskripsi Singkat Kapal"
+msgstr ""
+
+#: includes/class-metabox-manager.php:998
+msgid "Tulis ringkasan keunggulan kapal (2-3 kalimat). Deskripsi lengkap dapat ditulis di editor utama di atas."
+msgstr ""
+
+#: includes/class-metabox-manager.php:1006
+msgid "Galeri Foto Kapal (Kabin, Sundeck, Eksterior)"
+msgstr ""
+
+#: includes/class-metabox-manager.php:1025
+msgid "Pilih / Tambah Foto Kapal"
+msgstr ""
+
+#: includes/class-metabox-manager.php:1037
+msgid "Fasilitas di Atas Kapal & Detail Jadwal"
+msgstr ""
+
+#: includes/class-metabox-manager.php:1043
+#: templates/single-fastboat.php:202
+msgid "Fasilitas di Atas Kapal"
+msgstr ""
+
+#: includes/class-metabox-manager.php:1062
+msgid "Detail Jadwal & Tarif Rute"
+msgstr ""
+
+#: includes/class-metabox-manager.php:1084
+msgid "Kebijakan Bagasi, Check-in & Syarat Ketentuan (Opsional)"
+msgstr ""
+
+#: includes/class-search-filter.php:462
+msgid "Semua Kategori"
+msgstr ""
+
+#: includes/class-search-filter.php:487
+msgid "Semua Lokasi"
+msgstr ""
+
+#: includes/class-search-filter.php:506
+msgid "Semua Durasi"
+msgstr ""
+
+#: includes/class-search-filter.php:521
+#: includes/class-search-filter.php:633
+msgid "Urutkan"
+msgstr ""
+
+#: includes/class-search-filter.php:525
+#: includes/class-search-filter.php:638
+msgid "Terbaru"
+msgstr ""
+
+#: includes/class-search-filter.php:526
+msgid "Nama (A - Z)"
+msgstr ""
+
+#: includes/class-search-filter.php:527
+msgid "Nama (Z - A)"
+msgstr ""
+
+#: includes/class-search-filter.php:540
+#: includes/class-search-filter.php:653
+msgid "Reset Filter"
+msgstr ""
+
+#: includes/class-search-filter.php:542
+#: includes/class-search-filter.php:655
+msgid "Reset"
+msgstr ""
+
+#: includes/class-search-filter.php:599
+msgid "Semua Kapasitas"
+msgstr ""
+
+#: includes/class-search-filter.php:618
+msgid "Semua Transmisi"
+msgstr ""
+
+#: includes/class-search-filter.php:637
+msgid "Urutan Default"
+msgstr ""
+
+#: includes/class-search-filter.php:639
+msgid "Nama Unit (A - Z)"
+msgstr ""
+
+#: includes/class-search-filter.php:640
+msgid "Nama Unit (Z - A)"
+msgstr ""
+
+#: includes/class-settings-page.php:59
+msgid "Halaman Arsip Transport"
+msgstr ""
+
+#: includes/class-settings-page.php:71
+msgid "Travel Core Settings"
+msgstr ""
+
+#: includes/class-settings-page.php:72
+msgid "Travel Core"
+msgstr ""
+
+#: includes/class-settings-page.php:82
+#: includes/class-settings-page.php:92
+msgid "Pengaturan Travel Core"
+msgstr ""
+
+#: includes/class-settings-page.php:83
+msgid "Pengaturan"
+msgstr ""
+
+#: includes/class-settings-page.php:93
+msgid "Pengaturan Travel"
+msgstr ""
+
+#: includes/class-settings-page.php:233
+msgid "Pengaturan Travel Core berhasil disimpan."
+msgstr ""
+
+#: includes/class-settings-page.php:239
+msgid "TRAVEL CORE"
+msgstr ""
+
+#: includes/class-settings-page.php:241
+msgid "Travel Core & Elementor Addons"
+msgstr ""
+
+#: includes/class-settings-page.php:244
+msgid "Mesin inti katalog Paket Tour & Sewa Mobil. Kelola kontak booking, template WhatsApp, warna brand, dan hero arsip dari satu tempat."
+msgstr ""
+
+#: includes/class-settings-page.php:247
+msgid "Plugin aktif"
+msgstr ""
+
+#: includes/class-settings-page.php:251
+msgid "Katalog Paket"
+msgstr ""
+
+#: includes/class-settings-page.php:255
+msgid "Katalog Transport"
+msgstr ""
+
+#: includes/class-settings-page.php:260
+msgid "Cek Pembaruan"
+msgstr ""
+
+#: includes/class-settings-page.php:271
+msgid "Bagian pengaturan Travel Core"
+msgstr ""
+
+#: includes/class-settings-page.php:272
+msgid "WhatsApp & Kontak"
+msgstr ""
+
+#: includes/class-settings-page.php:273
+msgid "Arsip & Warna"
+msgstr ""
+
+#: includes/class-settings-page.php:274
+msgid "Modul & Menu Admin"
+msgstr ""
+
+#: includes/class-settings-page.php:280
+msgid "Identitas & Booking WhatsApp"
+msgstr ""
+
+#: includes/class-settings-page.php:281
+msgid "Nomor dan identitas agensi dipakai otomatis pada tombol booking paket, sewa mobil, dan kalkulator."
+msgstr ""
+
+#: includes/class-settings-page.php:287
+msgid "Nomor WhatsApp Utama"
+msgstr ""
+
+#: includes/class-settings-page.php:288
+msgid "Format internasional 62… tanpa tanda +."
+msgstr ""
+
+#: includes/class-settings-page.php:294
+msgid "Nama Brand / Travel Agency"
+msgstr ""
+
+#: includes/class-settings-page.php:295
+msgid "Ditampilkan pada elemen identitas dan pesan otomatis."
+msgstr ""
+
+#: includes/class-settings-page.php:303
+msgid "Telepon Tampil"
+msgstr ""
+
+#: includes/class-settings-page.php:307
+msgid "Email Resmi"
+msgstr ""
+
+#: includes/class-settings-page.php:311
+msgid "Alamat Kantor"
+msgstr ""
+
+#: includes/class-settings-page.php:319
+msgid "Template Pesan WhatsApp"
+msgstr ""
+
+#: includes/class-settings-page.php:320
+msgid "Pesan otomatis saat pengunjung menekan tombol booking. Variabel akan diganti sesuai item yang dibuka."
+msgstr ""
+
+#: includes/class-settings-page.php:326
+msgid "Pesan Paket Tour"
+msgstr ""
+
+#: includes/class-settings-page.php:327
+msgid "Variabel: {title}, {url}, {harga}, {durasi}"
+msgstr ""
+
+#: includes/class-settings-page.php:333
+msgid "Pesan Sewa Mobil"
+msgstr ""
+
+#: includes/class-settings-page.php:334
+msgid "Variabel: {title}, {url}"
+msgstr ""
+
+#: includes/class-settings-page.php:345
+msgid "Warna Brand & Jumlah Item"
+msgstr ""
+
+#: includes/class-settings-page.php:346
+msgid "Warna disinkronkan dengan tema dan Elementor. Jumlah item mengatur banyaknya kartu pada halaman arsip."
+msgstr ""
+
+#: includes/class-settings-page.php:351
+msgid "Warna Utama"
+msgstr ""
+
+#: includes/class-settings-page.php:351
+msgid "Primary accent"
+msgstr ""
+
+#: includes/class-settings-page.php:358
+msgid "Warna Sekunder"
+msgstr ""
+
+#: includes/class-settings-page.php:358
+msgid "Badge & highlight"
+msgstr ""
+
+#: includes/class-settings-page.php:366
+msgid "Item per Halaman"
+msgstr ""
+
+#: includes/class-settings-page.php:367
+msgid "Berlaku untuk arsip paket dan transport."
+msgstr ""
+
+#: includes/class-settings-page.php:376
+msgid "Model Desain Arsip Paket Tour"
+msgstr ""
+
+#: includes/class-settings-page.php:377
+msgid "Pilih tampilan kartu pada arsip /packages/ dan halaman kategori tour."
+msgstr ""
+
+#: includes/class-settings-page.php:388
+msgid "Grid Minimalis"
+msgstr ""
+
+#: includes/class-settings-page.php:389
+msgid "Kartu bersih dengan durasi, lokasi, dan harga. Cocok untuk katalog padat."
+msgstr ""
+
+#: includes/class-settings-page.php:400
+msgid "Overlay Foto"
+msgstr ""
+
+#: includes/class-settings-page.php:401
+msgid "Foto penuh dengan teks dan harga di atasnya. Paling menonjol secara visual."
+msgstr ""
+
+#: includes/class-settings-page.php:412
+msgid "Daftar Horizontal"
+msgstr ""
+
+#: includes/class-settings-page.php:413
+msgid "Satu kartu per baris dengan foto di kiri dan ringkasan paket di kanan."
+msgstr ""
+
+#: includes/class-settings-page.php:421
+msgid "Model Desain Arsip Transport"
+msgstr ""
+
+#: includes/class-settings-page.php:422
+msgid "Pilih tampilan kartu armada pada arsip /transport/ maupun default widget Elementor."
+msgstr ""
+
+#: includes/class-settings-page.php:426
+msgid "Gaya Lengkap (Detail Langsung di Kartu)"
+msgstr ""
+
+#: includes/class-settings-page.php:435
+msgid "Akordeon Spesifikasi"
+msgstr ""
+
+#: includes/class-settings-page.php:436
+msgid "Harga dan fasilitas dibuka-tutup. Ringkas saat banyak unit."
+msgstr ""
+
+#: includes/class-settings-page.php:447
+msgid "Tab Harga & Fasilitas"
+msgstr ""
+
+#: includes/class-settings-page.php:448
+msgid "Panel tab untuk berpindah antara tarif sewa dan fasilitas unit."
+msgstr ""
+
+#: includes/class-settings-page.php:459
+msgid "Harga Langsung"
+msgstr ""
+
+#: includes/class-settings-page.php:460
+msgid "Tarif dan fasilitas langsung terlihat tanpa klik tambahan."
+msgstr ""
+
+#: includes/class-settings-page.php:467
+msgid "Gaya Simpel + Popup Detail (Quick View)"
+msgstr ""
+
+#: includes/class-settings-page.php:476
+msgid "Simple Clean"
+msgstr ""
+
+#: includes/class-settings-page.php:476
+#: includes/class-settings-page.php:488
+#: includes/class-settings-page.php:501
+#: includes/class-settings-page.php:513
+msgid "Popup"
+msgstr ""
+
+#: includes/class-settings-page.php:477
+msgid "Kartu bersih dengan 3 spek inti, baris harga rapi, dan tombol Detail Popup + WA sejajar."
+msgstr ""
+
+#: includes/class-settings-page.php:488
+msgid "Compact Quick-View"
+msgstr ""
+
+#: includes/class-settings-page.php:489
+msgid "Paling ringkas untuk grid 3–4 kolom atau slider, lengkap ikon intip cepat & tombol WA."
+msgstr ""
+
+#: includes/class-settings-page.php:501
+msgid "Daftar Horizontal OTA"
+msgstr ""
+
+#: includes/class-settings-page.php:502
+msgid "3 zona ala OTA (foto kiri, spek tengah, harga & CTA kanan + Popup Detail)."
+msgstr ""
+
+#: includes/class-settings-page.php:513
+msgid "Visual Overlay"
+msgstr ""
+
+#: includes/class-settings-page.php:514
+msgid "Foto armada penuh dengan pill kapasitas, harga kontras & tombol Popup."
+msgstr ""
+
+#: includes/class-settings-page.php:522
+msgid "Pengaturan Default Arsip Transport"
+msgstr ""
+
+#: includes/class-settings-page.php:523
+msgid "Atur halaman katalog default, jumlah kolom, urutan armada, aksi detail, dan elemen tampilan bawaan untuk Arsip Transport."
+msgstr ""
+
+#: includes/class-settings-page.php:529
+msgid "Halaman Arsip Transport Default"
+msgstr ""
+
+#: includes/class-settings-page.php:530
+msgid "Memilih halaman WordPress otomatis menjadikannya URL katalog & template Arsip Transport default."
+msgstr ""
+
+#: includes/class-settings-page.php:539
+msgid "— Arsip Bawaan Plugin (/transport/) —"
+msgstr ""
+
+#: includes/class-settings-page.php:548
+msgid "Jumlah Kolom Default"
+msgstr ""
+
+#: includes/class-settings-page.php:549
+msgid "Atur jumlah kartu armada per baris pada tampilan desktop."
+msgstr ""
+
+#: includes/class-settings-page.php:552
+msgid "Otomatis (3 tanpa sidebar / 2 dengan sidebar)"
+msgstr ""
+
+#: includes/class-settings-page.php:561
+msgid "Urutan Default Armada"
+msgstr ""
+
+#: includes/class-settings-page.php:562
+msgid "Berlaku saat pengunjung membuka Arsip Transport tanpa filter sort."
+msgstr ""
+
+#: includes/class-settings-page.php:565
+msgid "Urutan Katalog (Menu Order)"
+msgstr ""
+
+#: includes/class-settings-page.php:566
+msgid "Terbaru Ditambahkan"
+msgstr ""
+
+#: includes/class-settings-page.php:567
+msgid "Nama Armada (A – Z)"
+msgstr ""
+
+#: includes/class-settings-page.php:568
+msgid "Nama Armada (Z – A)"
+msgstr ""
+
+#: includes/class-settings-page.php:574
+msgid "Aksi Tombol Detail"
+msgstr ""
+
+#: includes/class-settings-page.php:575
+msgid "Tentukan apakah klik Detail Unit membuka Popup Quick View atau halaman unit penuh."
+msgstr ""
+
+#: includes/class-settings-page.php:578
+msgid "Otomatis (Popup pada Style 4–7)"
+msgstr ""
+
+#: includes/class-settings-page.php:579
+msgid "Selalu Buka Popup Detail"
+msgstr ""
+
+#: includes/class-settings-page.php:580
+msgid "Selalu Buka Halaman Detail Unit"
+msgstr ""
+
+#: includes/class-settings-page.php:590
+msgid "Tampilkan Kotak Pencarian & Filter"
+msgstr ""
+
+#: includes/class-settings-page.php:591
+msgid "Menampilkan filter kapasitas seat, transmisi, dan pencarian armada di atas katalog."
+msgstr ""
+
+#: includes/class-settings-page.php:600
+msgid "Menyertakan tombol menuju halaman detail spesifikasi unit di sebelah tombol WhatsApp."
+msgstr ""
+
+#: includes/class-settings-page.php:608
+msgid "Buka Akordeon Harga Otomatis (Khusus Style 1)"
+msgstr ""
+
+#: includes/class-settings-page.php:609
+msgid "Membuka otomatis panel rincian tarif pada model kartu Akordeon Spesifikasi."
+msgstr ""
+
+#: includes/class-settings-page.php:618
+msgid "Hero Arsip Paket Tour"
+msgstr ""
+
+#: includes/class-settings-page.php:619
+msgid "Judul, deskripsi, dan gambar latar halaman /packages/."
+msgstr ""
+
+#: includes/class-settings-page.php:624
+#: includes/class-settings-page.php:650
+msgid "Judul Hero"
+msgstr ""
+
+#: includes/class-settings-page.php:626
+#: includes/class-settings-page.php:652
+msgid "Subjudul Hero"
+msgstr ""
+
+#: includes/class-settings-page.php:631
+#: includes/class-settings-page.php:657
+msgid "Gambar Background Hero"
+msgstr ""
+
+#: includes/class-settings-page.php:632
+#: includes/class-settings-page.php:658
+msgid "Opsional. Kosongkan untuk memakai warna brand."
+msgstr ""
+
+#: includes/class-settings-page.php:636
+msgid "Pratinjau hero paket"
+msgstr ""
+
+#: includes/class-settings-page.php:644
+msgid "Hero Arsip Transport"
+msgstr ""
+
+#: includes/class-settings-page.php:645
+msgid "Judul, deskripsi, dan gambar latar halaman /transport/."
+msgstr ""
+
+#: includes/class-settings-page.php:662
+msgid "Pratinjau hero transport"
+msgstr ""
+
+#: includes/class-settings-page.php:672
+msgid "Tampilan Menu Post Type di Admin Area"
+msgstr ""
+
+#: includes/class-settings-page.php:673
+msgid "Pilih modul / post type mana saja yang ingin ditampilkan di menu sidebar admin WordPress. Menyembunyikan menu tidak akan menghapus data yang sudah tersimpan."
+msgstr ""
+
+#: includes/class-settings-page.php:690
+msgid "%d aktif"
+msgstr ""
+
+#: includes/class-settings-page.php:701
+msgid "Simpan Pengaturan"
+msgstr ""
+
+#: includes/class-settings-page.php:702
+msgid "Perubahan langsung dipakai pada katalog, tombol booking, dan warna tema."
+msgstr ""
+
+#: includes/class-settings-page.php:708
+msgid "Ringkasan Katalog"
+msgstr ""
+
+#: includes/class-settings-page.php:711
+msgid "Paket Tour aktif"
+msgstr ""
+
+#: includes/class-settings-page.php:715
+msgid "Unit Transport aktif"
+msgstr ""
+
+#: includes/class-settings-page.php:719
+msgid "Armada Fastboat aktif"
+msgstr ""
+
+#: includes/class-settings-page.php:728
+msgid "Pintasan"
+msgstr ""
+
+#: includes/class-settings-page.php:731
+msgid "Kelola Paket Tour"
+msgstr ""
+
+#: includes/class-settings-page.php:736
+msgid "Kelola Transport"
+msgstr ""
+
+#: includes/class-settings-page.php:741
+msgid "Kelola Fastboat"
+msgstr ""
+
+#: includes/class-settings-page.php:750
+msgid "Layout & Desain Tema"
+msgstr ""
+
+#: includes/class-settings-page.php:755
+msgid "Tips"
+msgstr ""
+
+#: includes/class-settings-page.php:756
+msgid "Gunakan PNG transparan untuk logo dan konsisten memakai palet warna yang sama agar katalog terlihat menyatu dengan tema."
+msgstr ""
+
+#: includes/class-widgets.php:89
+msgid "Travel Core: Tour Populer"
+msgstr ""
+
+#: includes/class-widgets.php:92
+msgid "Daftar paket tour populer dengan thumbnail dan harga."
+msgstr ""
+
+#: includes/class-widgets.php:105
+#: includes/class-widgets.php:160
+msgid "Paket Tour Populer"
+msgstr ""
+
+#: includes/class-widgets.php:164
+#: includes/class-widgets.php:288
+msgid "Judul"
+msgstr ""
+
+#: includes/class-widgets.php:168
+#: includes/class-widgets.php:303
+msgid "Jumlah tour"
+msgstr ""
+
+#: includes/class-widgets.php:196
+msgid "Travel Core: Tour per Kategori"
+msgstr ""
+
+#: includes/class-widgets.php:199
+msgid "Menampilkan paket tour dari kategori tertentu."
+msgstr ""
+
+#: includes/class-widgets.php:292
+msgid "Kategori"
+msgstr ""
+
+#: includes/class-widgets.php:294
+msgid "Semua kategori"
+msgstr ""
+
+#: includes/fastboat-renderers.php:242
+msgid "Spesifikasi"
+msgstr ""
+
+#: includes/fastboat-renderers.php:245
+msgid "Deskripsi"
+msgstr ""
+
+#: includes/fastboat-renderers.php:272
+msgid "Spesifikasi teknis kapal tersedia pada halaman detail."
+msgstr ""
+
+#: includes/fastboat-renderers.php:278
+msgid "Armada fastboat modern dengan kenyamanan kabin dan standar keselamatan maritim."
+msgstr ""
+
+#: includes/helper-functions.php:590
+msgid "Panjang (LOA)"
+msgstr ""
+
+#: includes/helper-functions.php:594
+msgid "Lebar (Beam)"
+msgstr ""
+
+#: includes/helper-functions.php:606
+msgid "Pelabuhan"
+msgstr ""
+
+#: includes/helper-functions.php:610
+msgid "Jadwal"
+msgstr ""
+
+#: includes/helper-functions.php:614
+msgid "Keselamatan"
+msgstr ""
+
+#: includes/helper-functions.php:673
+msgid "Packages (Paket Tour)"
+msgstr ""
+
+#: includes/helper-functions.php:674
+msgid "Katalog paket wisata, itinerary, galeri, dan taksonomi Tour Categories."
+msgstr ""
+
+#: includes/helper-functions.php:679
+msgid "Transport (Sewa Mobil)"
+msgstr ""
+
+#: includes/helper-functions.php:680
+msgid "Katalog armada sewa mobil, spesifikasi seat/CC/transmisi, tarif, dan popup detail."
+msgstr ""
+
+#: includes/helper-functions.php:685
+#: templates/single-fastboat.php:77
+msgid "Fastboat"
+msgstr ""
+
+#: includes/helper-functions.php:686
+msgid "Katalog armada fastboat, spesifikasi teknis kapal, jadwal, dan taksonomi Rute Fastboat."
+msgstr ""
+
+#: templates/archive-fastboat.php:23
+msgid "Pilihan armada fastboat berstandar keselamatan tinggi dengan spesifikasi lengkap, jadwal pasti, dan pemesanan cepat."
+msgstr ""
+
+#: templates/archive-fastboat.php:39
+msgid "Fastboat Fleet"
+msgstr ""
+
+#: templates/archive-fastboat.php:88
+msgid "Belum ada armada fastboat tersedia"
+msgstr ""
+
+#: templates/archive-fastboat.php:89
+msgid "Silakan tambahkan data kapal pada menu Fastboat di dashboard WordPress."
+msgstr ""
+
+#: templates/archive-packages.php:19
+msgid "Temukan pilihan paket wisata terbaik dengan layanan profesional, itinerary fleksibel, dan harga transparan."
+msgstr ""
+
+#: templates/archive-packages.php:68
+#: templates/archive-transport.php:139
+#: templates/single-fastboat.php:74
+#: templates/single-packages.php:46
+#: templates/single-transport.php:43
+msgid "Breadcrumb"
+msgstr ""
+
+#: templates/archive-packages.php:69
+#: templates/archive-transport.php:140
+#: templates/single-fastboat.php:75
+#: templates/single-packages.php:47
+#: templates/single-transport.php:44
+msgid "Beranda"
+msgstr ""
+
+#: templates/archive-packages.php:101
+msgid "Terapkan Filter"
+msgstr ""
+
+#: templates/archive-packages.php:121
+msgid "Menampilkan <strong>%d</strong> paket wisata pilihan"
+msgstr ""
+
+#: templates/archive-packages.php:130
+#: templates/archive-transport.php:196
+msgid "Filter Aktif:"
+msgstr ""
+
+#: templates/archive-packages.php:157
+#: templates/archive-transport.php:217
+msgid "Reset Semua"
+msgstr ""
+
+#: templates/archive-packages.php:186
+#: templates/archive-transport.php:261
+#: templates/archive-transport.php:273
+#: templates/single-packages.php:472
+msgid "Sebelumnya"
+msgstr ""
+
+#: templates/archive-packages.php:187
+#: templates/archive-transport.php:262
+#: templates/archive-transport.php:274
+#: templates/single-packages.php:477
+msgid "Selanjutnya"
+msgstr ""
+
+#: templates/archive-packages.php:196
+msgid "Paket Tour Tidak Ditemukan"
+msgstr ""
+
+#: templates/archive-packages.php:197
+msgid "Maaf, belum ada paket wisata yang sesuai dengan kriteria pencarian Anda. Silakan reset filter atau hubungi tim kami untuk request Custom Tour."
+msgstr ""
+
+#: templates/archive-packages.php:200
+#: templates/archive-transport.php:288
+msgid "Reset Filter Pencarian"
+msgstr ""
+
+#: templates/archive-packages.php:202
+msgid "Halo Admin, saya ingin konsultasi paket tour custom."
+msgstr ""
+
+#: templates/archive-packages.php:203
+msgid "Konsultasi Custom Tour"
+msgstr ""
+
+#: templates/archive-transport.php:16
+msgid "Pilihan armada terawat, bersih, dan nyaman dengan layanan sopir berpengalaman maupun lepas kunci."
+msgstr ""
+
+#: templates/archive-transport.php:166
+msgid "Cari Armada"
+msgstr ""
+
+#: templates/archive-transport.php:187
+msgid "Menampilkan <strong>%d</strong> unit kendaraan tersedia"
+msgstr ""
+
+#: templates/archive-transport.php:284
+msgid "Unit Kendaraan Tidak Ditemukan"
+msgstr ""
+
+#: templates/archive-transport.php:285
+msgid "Maaf, belum ada unit kendaraan yang sesuai dengan filter Anda. Silakan reset filter atau hubungi WhatsApp kami untuk menanyakan ketersediaan unit."
+msgstr ""
+
+#: templates/archive-transport.php:290
+msgid "Halo Admin, saya ingin menanyakan ketersediaan unit sewa mobil."
+msgstr ""
+
+#: templates/archive-transport.php:291
+msgid "Hubungi Admin via WhatsApp"
+msgstr ""
+
+#: templates/single-fastboat.php:214
+msgid "Jadwal & Tarif Rute"
+msgstr ""
+
+#: templates/single-fastboat.php:228
+msgid "Kebijakan Bagasi & Check-in"
+msgstr ""
+
+#: templates/single-fastboat.php:240
+msgid "Harga Tiket Mulai Dari"
+msgstr ""
+
+#: templates/single-fastboat.php:247
+msgid "Pulang-Pergi (PP): %s"
+msgstr ""
+
+#: templates/single-fastboat.php:254
+msgid "Rute:"
+msgstr ""
+
+#: templates/single-fastboat.php:257
+msgid "Pelabuhan:"
+msgstr ""
+
+#: templates/single-fastboat.php:260
+msgid "Jadwal:"
+msgstr ""
+
+#: templates/single-fastboat.php:263
+#: templates/single-packages.php:89
+msgid "Durasi:"
+msgstr ""
+
+#: templates/single-fastboat.php:269
+msgid "Pesan Tiket via WhatsApp"
+msgstr ""
+
+#: templates/single-fastboat.php:274
+msgid "Konfirmasi instan, e-ticket resmi, dan bantuan penjemputan pelabuhan."
+msgstr ""
+
+#: templates/single-fastboat.php:298
+msgid "Armada Fastboat Lainnya"
+msgstr ""
+
+#: templates/single-packages.php:81
+msgid "Destinasi:"
+msgstr ""
+
+#: templates/single-packages.php:147
+msgid "Lihat Galeri (%d Foto)"
+msgstr ""
+
+#: templates/single-packages.php:149
+msgid "Perbesar Foto"
+msgstr ""
+
+#: templates/single-packages.php:190
+#: templates/single-transport.php:131
+msgid "Fleksibel"
+msgstr ""
+
+#: templates/single-packages.php:197
+msgid "Destinasi"
+msgstr ""
+
+#: templates/single-packages.php:198
+msgid "Sesuai Rute"
+msgstr ""
+
+#: templates/single-packages.php:205
+msgid "Tipe / Peserta"
+msgstr ""
+
+#: templates/single-packages.php:206
+msgid "Private Tour"
+msgstr ""
+
+#: templates/single-packages.php:213
+msgid "Penjemputan"
+msgstr ""
+
+#: templates/single-packages.php:214
+msgid "Bandara / Hotel"
+msgstr ""
+
+#: templates/single-packages.php:223
+msgid "Detail & Informasi Paket Tour"
+msgstr ""
+
+#: templates/single-packages.php:236
+msgid "Rencana Perjalanan (Itinerary)"
+msgstr ""
+
+#: templates/single-packages.php:239
+msgid "Buka Semua"
+msgstr ""
+
+#: templates/single-packages.php:257
+msgid "Hari %d"
+msgstr ""
+
+#: templates/single-packages.php:286
+msgid "Fasilitas & Ketentuan Paket"
+msgstr ""
+
+#: templates/single-packages.php:326
+msgid "Peta Lokasi & Rute Destinasi"
+msgstr ""
+
+#: templates/single-packages.php:343
+msgid "Reservasi & Konsultasi Instan"
+msgstr ""
+
+#: templates/single-packages.php:346
+msgid "Harga Mulai Dari"
+msgstr ""
+
+#: templates/single-packages.php:363
+msgid "Nama Lengkap"
+msgstr ""
+
+#: templates/single-packages.php:364
+msgid "Masukkan nama Anda"
+msgstr ""
+
+#: templates/single-packages.php:369
+msgid "Tanggal Tour"
+msgstr ""
+
+#: templates/single-packages.php:374
+msgid "Peserta (Pax)"
+msgstr ""
+
+#: templates/single-packages.php:380
+msgid "Lokasi Jemput (Hotel / Bandara)"
+msgstr ""
+
+#: templates/single-packages.php:381
+msgid "Contoh: Bandara LOP / Hotel Senggigi"
+msgstr ""
+
+#: templates/single-packages.php:386
+msgid "Pilihan hotel, request khusus, dll..."
+msgstr ""
+
+#: templates/single-packages.php:391
+msgid "Pesan Sekarang via WhatsApp"
+msgstr ""
+
+#: templates/single-packages.php:396
+msgid "atau tanya admin langsung"
+msgstr ""
+
+#: templates/single-packages.php:401
+msgid "Konsultasi Itinerary Gratis"
+msgstr ""
+
+#: templates/single-packages.php:405
+msgid "Harga Transparan Tanpa Biaya Tersembunyi"
+msgstr ""
+
+#: templates/single-packages.php:406
+msgid "Jadwal Fleksibel & Private Tour"
+msgstr ""
+
+#: templates/single-packages.php:407
+msgid "Layanan Support 24/7 Selama Tour"
+msgstr ""
+
+#: templates/single-packages.php:442
+msgid "Paket Tour Pilihan Lainnya"
+msgstr ""
+
+#: templates/single-packages.php:445
+msgid "Lihat Semua Paket"
+msgstr ""
+
+#: templates/single-packages.php:471
+msgid "Tutup Galeri"
+msgstr ""
+
+#: templates/single-transport.php:46
+msgid "Sewa Mobil & Transport"
+msgstr ""
+
+#: templates/single-transport.php:52
+msgid "Armada Transport"
+msgstr ""
+
+#: templates/single-transport.php:125
+msgid "Standar"
+msgstr ""
+
+#: templates/single-transport.php:171
+msgid "Informasi & Ketentuan Sewa Kendaraan"
+msgstr ""
+
+#: templates/single-transport.php:186
+msgid "Formulir Pemesanan Unit"
+msgstr ""
+
+#: templates/single-transport.php:225
+msgid "Lokasi Pengantaran / Jemput"
+msgstr ""
+
+#: templates/single-transport.php:231
+msgid "Jam kedatangan pesawat, rute tujuan, dll..."
+msgstr ""
+
+#: templates/single-transport.php:236
+msgid "Cek Ketersediaan & Booking WA"
+msgstr ""
+
+#: templates/single-transport.php:241
+msgid "atau hubungi langsung"
+msgstr ""
+
+#: templates/single-transport.php:246
+msgid "Tanya Tarif via WhatsApp"
+msgstr ""
+
+#: templates/single-transport.php:250
+msgid "Armada Bersih, Wangi & Terawat Berkala"
+msgstr ""
+
+#: templates/single-transport.php:251
+msgid "Driver Ramah, Sopan & Hafal Rute Wisata"
+msgstr ""
+
+#: templates/single-transport.php:252
+msgid "Jaminan Tepat Waktu Jemput Bandara/Hotel"
+msgstr ""
+
+#: templates/single-transport.php:277
+msgid "Pilihan Armada Transport Lainnya"
+msgstr ""
+
+#: templates/single-transport.php:280
+msgid "Lihat Semua Unit"
+msgstr ""
+
+#: travel-core.php:119
+msgid "Settings"
+msgstr ""
+
