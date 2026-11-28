@@ -56,6 +56,9 @@ class Travel_Core_CPT_Manager {
 
 		add_filter( 'manage_transport_posts_columns', array( $this, 'transport_columns' ) );
 		add_action( 'manage_transport_posts_custom_column', array( $this, 'transport_column_content' ), 10, 2 );
+
+		add_filter( 'manage_fastboat_posts_columns', array( $this, 'fastboat_columns' ) );
+		add_action( 'manage_fastboat_posts_custom_column', array( $this, 'fastboat_column_content' ), 10, 2 );
 	}
 
 	/**
@@ -149,6 +152,50 @@ class Travel_Core_CPT_Manager {
 		);
 
 		register_post_type( 'transport', $transport_args );
+
+		// 3. Fastboat CPT.
+		$fastboat_labels = array(
+			'name'                  => _x( 'Fastboat', 'Post type general name', 'travel-core' ),
+			'singular_name'         => _x( 'Fastboat', 'Post type singular name', 'travel-core' ),
+			'menu_name'             => _x( 'Fastboat', 'Admin Menu text', 'travel-core' ),
+			'name_admin_bar'        => _x( 'Fastboat', 'Add New on Toolbar', 'travel-core' ),
+			'archives'              => __( 'Armada & Tiket Fastboat', 'travel-core' ),
+			'add_new'               => __( 'Tambah Fastboat', 'travel-core' ),
+			'add_new_item'          => __( 'Tambah Armada Fastboat Baru', 'travel-core' ),
+			'new_item'              => __( 'Armada Fastboat Baru', 'travel-core' ),
+			'edit_item'             => __( 'Edit Armada Fastboat', 'travel-core' ),
+			'view_item'             => __( 'Lihat Fastboat', 'travel-core' ),
+			'all_items'             => __( 'Semua Fastboat', 'travel-core' ),
+			'search_items'          => __( 'Cari Fastboat', 'travel-core' ),
+			'not_found'             => __( 'Armada fastboat tidak ditemukan.', 'travel-core' ),
+			'not_found_in_trash'    => __( 'Tidak ada fastboat di tong sampah.', 'travel-core' ),
+			'featured_image'        => __( 'Foto Utama Kapal', 'travel-core' ),
+			'set_featured_image'    => __( 'Pilih Foto Utama Kapal', 'travel-core' ),
+			'remove_featured_image' => __( 'Hapus Foto Kapal', 'travel-core' ),
+		);
+
+		$fastboat_args = array(
+			'labels'             => $fastboat_labels,
+			'public'             => true,
+			'publicly_queryable' => true,
+			'show_ui'            => true,
+			'show_in_menu'       => true,
+			'show_in_nav_menus'  => true,
+			'show_in_rest'       => true,
+			'query_var'          => true,
+			'rewrite'            => array(
+				'slug'       => 'fastboat',
+				'with_front' => false,
+			),
+			'capability_type'    => 'post',
+			'has_archive'        => true,
+			'hierarchical'       => false,
+			'menu_position'      => 22,
+			'menu_icon'          => 'data:image/svg+xml;base64,' . base64_encode( '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="black"><path d="M20 21c-1.39 0-2.78-.47-4-1.32-2.44 1.71-5.56 1.71-8 0C6.78 20.53 5.39 21 4 21H2v2h2c1.38 0 2.74-.35 4-.99 2.52 1.29 5.48 1.29 8 0 1.26.65 2.62.99 4 .99h2v-2h-2zM3.95 19H4c1.6 0 3.02-.88 4-2 .98 1.12 2.4 2 4 2s3.02-.88 4-2c.98 1.12 2.4 2 4 2h.05l1.89-6.68c.08-.26.06-.54-.06-.78s-.34-.42-.6-.5L20 10.62V6c0-1.1-.9-2-2-2h-3V1H9v3H6c-1.1 0-2 .9-2 2v4.62l-1.29.42c-.26.08-.48.26-.6.5s-.15.52-.06.78L3.95 19zM6 6h12v3.97L12 8 6 9.97V6z"/></svg>' ),
+			'supports'           => array( 'title', 'editor', 'thumbnail', 'excerpt', 'page-attributes' ),
+		);
+
+		register_post_type( 'fastboat', $fastboat_args );
 	}
 
 	/**
@@ -187,6 +234,40 @@ class Travel_Core_CPT_Manager {
 		);
 
 		register_taxonomy( 'tour-categories', array( 'packages' ), $args );
+
+		// 2. Fastboat Routes Taxonomy (`fastboat-routes`).
+		$fb_route_labels = array(
+			'name'              => _x( 'Rute Fastboat', 'taxonomy general name', 'travel-core' ),
+			'singular_name'     => _x( 'Rute Fastboat', 'taxonomy singular name', 'travel-core' ),
+			'search_items'      => __( 'Cari Rute Fastboat', 'travel-core' ),
+			'all_items'         => __( 'Semua Rute Fastboat', 'travel-core' ),
+			'parent_item'       => __( 'Rute Induk', 'travel-core' ),
+			'parent_item_colon' => __( 'Rute Induk:', 'travel-core' ),
+			'edit_item'         => __( 'Edit Rute Fastboat', 'travel-core' ),
+			'update_item'       => __( 'Update Rute Fastboat', 'travel-core' ),
+			'add_new_item'      => __( 'Tambah Rute Baru', 'travel-core' ),
+			'new_item_name'     => __( 'Nama Rute Baru', 'travel-core' ),
+			'menu_name'         => __( 'Rute Fastboat', 'travel-core' ),
+		);
+
+		$fb_route_args = array(
+			'labels'             => $fb_route_labels,
+			'public'             => true,
+			'publicly_queryable' => true,
+			'show_ui'            => true,
+			'show_in_menu'       => true,
+			'show_in_nav_menus'  => true,
+			'show_in_rest'       => true,
+			'hierarchical'       => true,
+			'show_admin_column'  => true,
+			'query_var'          => true,
+			'rewrite'            => array(
+				'slug'       => 'fastboat-routes',
+				'with_front' => false,
+			),
+		);
+
+		register_taxonomy( 'fastboat-routes', array( 'fastboat' ), $fb_route_args );
 	}
 
 	/**
@@ -202,7 +283,10 @@ class Travel_Core_CPT_Manager {
 		if ( is_post_type_archive( 'transport' ) ) {
 			return travel_core_get_setting( 'transport_archive_title', __( 'Katalog Sewa Mobil & Transport', 'travel-core' ) );
 		}
-		if ( is_tax( 'tour-categories' ) ) {
+		if ( is_post_type_archive( 'fastboat' ) ) {
+			return travel_core_get_setting( 'fastboat_archive_title', __( 'Armada & Tiket Fastboat', 'travel-core' ) );
+		}
+		if ( is_tax( 'tour-categories' ) || is_tax( 'fastboat-routes' ) ) {
 			return single_term_title( '', false );
 		}
 		return $title;
@@ -464,6 +548,68 @@ class Travel_Core_CPT_Manager {
 			case 'tc_badge':
 				$badge = get_post_meta( $post_id, 'badge_transport', true );
 				echo $badge ? '<span class="tc-admin-badge">' . esc_html( $badge ) . '</span>' : '<span style="color:#999;">—</span>';
+				break;
+		}
+	}
+
+	/**
+	 * Custom columns for `fastboat` CPT list table.
+	 *
+	 * @param array $columns Columns.
+	 * @return array
+	 */
+	public function fastboat_columns( $columns ) {
+		$new = array();
+		foreach ( $columns as $key => $title ) {
+			if ( 'title' === $key ) {
+				$new['tc_thumb'] = __( 'Kapal', 'travel-core' );
+			}
+			$new[ $key ] = $title;
+			if ( 'title' === $key ) {
+				$new['tc_fb_operator']  = __( 'Operator', 'travel-core' );
+				$new['tc_fb_kapasitas'] = __( 'Kapasitas', 'travel-core' );
+				$new['tc_fb_kecepatan'] = __( 'Kecepatan', 'travel-core' );
+				$new['tc_fb_harga']     = __( 'Harga Mulai', 'travel-core' );
+				$new['tc_fb_badge']     = __( 'Badge', 'travel-core' );
+			}
+		}
+		return $new;
+	}
+
+	/**
+	 * Populate custom columns for `fastboat` CPT list table.
+	 *
+	 * @param string $column  Column slug.
+	 * @param int    $post_id Post ID.
+	 */
+	public function fastboat_column_content( $column, $post_id ) {
+		switch ( $column ) {
+			case 'tc_thumb':
+				if ( has_post_thumbnail( $post_id ) ) {
+					echo get_the_post_thumbnail( $post_id, array( 64, 48 ), array( 'style' => 'width:64px;height:48px;object-fit:cover;border-radius:6px;' ) );
+				} else {
+					echo '<span class="dashicons dashicons-location-alt" style="color:#c3c4c7;font-size:26px;"></span>';
+				}
+				break;
+			case 'tc_fb_operator':
+				$val = get_post_meta( $post_id, 'fb_operator', true );
+				echo $val ? esc_html( $val ) : '<span style="color:#999;">—</span>';
+				break;
+			case 'tc_fb_kapasitas':
+				$val = get_post_meta( $post_id, 'fb_kapasitas', true );
+				echo $val ? esc_html( $val ) : '<span style="color:#999;">—</span>';
+				break;
+			case 'tc_fb_kecepatan':
+				$val = get_post_meta( $post_id, 'fb_kecepatan', true );
+				echo $val ? esc_html( $val ) : '<span style="color:#999;">—</span>';
+				break;
+			case 'tc_fb_harga':
+				$val = get_post_meta( $post_id, 'fb_harga_mulai', true );
+				echo $val ? '<strong>' . esc_html( $val ) . '</strong>' : '<span style="color:#999;">—</span>';
+				break;
+			case 'tc_fb_badge':
+				$val = get_post_meta( $post_id, 'fb_badge', true );
+				echo $val ? '<span class="tc-admin-badge">' . esc_html( $val ) . '</span>' : '<span style="color:#999;">—</span>';
 				break;
 		}
 	}

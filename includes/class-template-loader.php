@@ -73,15 +73,18 @@ class Travel_Core_Template_Loader {
 		return (
 			is_singular( 'packages' ) ||
 			is_singular( 'transport' ) ||
+			is_singular( 'fastboat' ) ||
 			is_post_type_archive( 'packages' ) ||
 			is_post_type_archive( 'transport' ) ||
+			is_post_type_archive( 'fastboat' ) ||
 			is_tax( 'tour-categories' ) ||
+			is_tax( 'fastboat-routes' ) ||
 			self::is_selected_transport_archive_page()
 		);
 	}
 
 	/**
-	 * Load plugin templates for `packages`, `transport`, and `tour-categories`.
+	 * Load plugin templates for `packages`, `transport`, `fastboat`, and related taxonomies.
 	 *
 	 * @param string $template Default template path.
 	 * @return string
@@ -93,10 +96,14 @@ class Travel_Core_Template_Loader {
 			$file = 'single-packages.php';
 		} elseif ( is_singular( 'transport' ) ) {
 			$file = 'single-transport.php';
+		} elseif ( is_singular( 'fastboat' ) ) {
+			$file = 'single-fastboat.php';
 		} elseif ( is_post_type_archive( 'packages' ) || is_tax( 'tour-categories' ) ) {
 			$file = 'archive-packages.php';
 		} elseif ( is_post_type_archive( 'transport' ) || self::is_selected_transport_archive_page() ) {
 			$file = 'archive-transport.php';
+		} elseif ( is_post_type_archive( 'fastboat' ) || is_tax( 'fastboat-routes' ) ) {
+			$file = 'archive-fastboat.php';
 		}
 
 		if ( ! empty( $file ) ) {

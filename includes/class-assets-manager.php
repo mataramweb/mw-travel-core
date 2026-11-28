@@ -154,8 +154,8 @@ class Travel_Core_Assets_Manager {
 		}
 
 		$is_tc_screen = (
-			in_array( $screen->post_type, array( 'packages', 'transport' ), true ) ||
-			'tour-categories' === $screen->taxonomy
+			in_array( $screen->post_type, array( 'packages', 'transport', 'fastboat' ), true ) ||
+			in_array( $screen->taxonomy, array( 'tour-categories', 'fastboat-routes' ), true )
 		);
 
 		if ( ! $is_tc_screen ) {

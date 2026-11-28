@@ -63,10 +63,13 @@ class Travel_Core_Elementor_Init {
 	 */
 	public function register_widgets( $widgets_manager ) {
 		$widget_files = array(
-			'class-travel-search-widget.php'    => 'Travel_Search_Filter_Widget',
-			'class-packages-grid-widget.php'    => 'Packages_Grid_Widget',
-			'class-transport-grid-widget.php'   => 'Transport_Grid_Widget',
-			'class-tour-categories-widget.php'  => 'Tour_Categories_Grid_Widget',
+			'class-travel-search-widget.php'       => 'Travel_Search_Filter_Widget',
+			'class-packages-grid-widget.php'       => 'Packages_Grid_Widget',
+			'class-transport-grid-widget.php'      => 'Transport_Grid_Widget',
+			'class-tour-categories-widget.php'     => 'Tour_Categories_Grid_Widget',
+			'class-fastboat-grid-widget.php'       => 'Fastboat_Grid_Widget',
+			'class-fastboat-spotlight-widget.php'  => 'Fastboat_Spotlight_Widget',
+			'class-fastboat-comparison-widget.php' => 'Fastboat_Comparison_Widget',
 		);
 
 		foreach ( $widget_files as $file => $class_name ) {

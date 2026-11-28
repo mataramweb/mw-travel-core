@@ -19,6 +19,7 @@ function travel_core_get_default_settings() {
 		'whatsapp_number'        => '6281234567890',
 		'whatsapp_greeting_pkg'  => 'Halo Admin, saya tertarik memesan Paket Tour: *{title}* ({url}). Mohon informasi ketersediaan dan detailnya.',
 		'whatsapp_greeting_trn'  => 'Halo Admin, saya ingin menyewa unit transport: *{title}* ({url}). Mohon info ketersediaan dan tarifnya.',
+		'whatsapp_greeting_fb'   => 'Halo Admin, saya tertarik memesan tiket Fastboat *{title}* ({url}). Mohon info jadwal dan ketersediaan kursinya.',
 		'agency_name'            => get_bloginfo( 'name' ),
 		'agency_phone'           => '+62 812-3456-7890',
 		'agency_email'           => get_option( 'admin_email' ),
@@ -40,6 +41,10 @@ function travel_core_get_default_settings() {
 		'transport_archive_show_search'=> 1,
 		'transport_archive_show_detail'=> 1,
 		'transport_archive_detail_action' => 'auto',
+		'fastboat_archive_title'      => 'Armada & Tiket Fastboat',
+		'fastboat_archive_desc'       => 'Pilihan armada fastboat berstandar keselamatan tinggi dengan spesifikasi lengkap, jadwal pasti, dan pemesanan cepat.',
+		'fastboat_hero_bg'            => '',
+		'fastboat_archive_style'      => 'style-1',
 		'archive_posts_per_page'      => 9,
 	);
 }
@@ -504,4 +509,147 @@ function travel_core_kses_iframe( $html ) {
 	);
 
 	return wp_kses( $html, $allowed_tags );
+}
+
+/**
+ * Retrieve all supported Fastboat card style slugs.
+ *
+ * @return string[]
+ */
+function travel_core_get_fastboat_card_styles() {
+	return array( 'style-1', 'style-2', 'style-3', 'style-4', 'style-5' );
+}
+
+/**
+ * Retrieve the Fastboat archive URL.
+ *
+ * @return string
+ */
+function travel_core_get_fastboat_archive_url() {
+	$archive_url = get_post_type_archive_link( 'fastboat' );
+	return $archive_url ? $archive_url : home_url( '/fastboat/' );
+}
+
+/**
+ * Build a WhatsApp booking URL for a Fastboat item.
+ *
+ * @param int    $post_id        Fastboat post ID.
+ * @param string $custom_message Optional custom message.
+ * @return string
+ */
+function travel_core_get_fastboat_whatsapp_url( $post_id, $custom_message = '' ) {
+	$phone = travel_core_format_whatsapp_phone();
+	if ( '' === $custom_message ) {
+		$template = travel_core_get_setting(
+			'whatsapp_greeting_fb',
+			'Halo Admin, saya tertarik memesan tiket Fastboat *{title}* ({url}). Mohon info jadwal dan ketersediaan kursinya.'
+		);
+		$message = str_replace(
+			array( '{title}', '{url}' ),
+			array( get_the_title( $post_id ), get_permalink( $post_id ) ),
+			$template
+		);
+	} else {
+		$message = $custom_message;
+	}
+
+	return 'https://wa.me/' . rawurlencode( $phone ) . '?text=' . rawurlencode( $message );
+}
+
+/**
+ * Retrieve structured technical specifications for a Fastboat post.
+ *
+ * @param int  $post_id       Fastboat post ID.
+ * @param bool $include_empty Whether to include empty specs.
+ * @return array[]
+ */
+function travel_core_get_fastboat_specs( $post_id, $include_empty = false ) {
+	$spec_defs = array(
+		'fb_kapasitas'      => array(
+			'label' => __( 'Kapasitas', 'travel-core' ),
+			'icon'  => 'fa-solid fa-users',
+		),
+		'fb_mesin'          => array(
+			'label' => __( 'Mesin', 'travel-core' ),
+			'icon'  => 'fa-solid fa-gears',
+		),
+		'fb_kecepatan'      => array(
+			'label' => __( 'Kecepatan', 'travel-core' ),
+			'icon'  => 'fa-solid fa-gauge-high',
+		),
+		'fb_durasi'         => array(
+			'label' => __( 'Waktu Tempuh', 'travel-core' ),
+			'icon'  => 'fa-regular fa-clock',
+		),
+		'fb_panjang'        => array(
+			'label' => __( 'Panjang (LOA)', 'travel-core' ),
+			'icon'  => 'fa-solid fa-ruler-horizontal',
+		),
+		'fb_lebar'          => array(
+			'label' => __( 'Lebar (Beam)', 'travel-core' ),
+			'icon'  => 'fa-solid fa-arrows-left-right',
+		),
+		'fb_material'       => array(
+			'label' => __( 'Material Lambung', 'travel-core' ),
+			'icon'  => 'fa-solid fa-shield-halved',
+		),
+		'fb_tahun'          => array(
+			'label' => __( 'Tahun Pembuatan', 'travel-core' ),
+			'icon'  => 'fa-regular fa-calendar',
+		),
+		'fb_pelabuhan'      => array(
+			'label' => __( 'Pelabuhan', 'travel-core' ),
+			'icon'  => 'fa-solid fa-anchor',
+		),
+		'fb_jadwal_ringkas' => array(
+			'label' => __( 'Jadwal', 'travel-core' ),
+			'icon'  => 'fa-solid fa-calendar-day',
+		),
+		'fb_keselamatan'    => array(
+			'label' => __( 'Keselamatan', 'travel-core' ),
+			'icon'  => 'fa-solid fa-life-ring',
+		),
+	);
+
+	$specs = array();
+	foreach ( $spec_defs as $meta_key => $meta ) {
+		$val = trim( (string) get_post_meta( $post_id, $meta_key, true ) );
+		if ( '' === $val && ! $include_empty ) {
+			continue;
+		}
+		$specs[ $meta_key ] = array(
+			'key'   => $meta_key,
+			'label' => $meta['label'],
+			'icon'  => $meta['icon'],
+			'value' => $val,
+		);
+	}
+
+	return $specs;
+}
+
+/**
+ * Get short description / summary for a Fastboat post with graceful fallback.
+ *
+ * @param int $post_id    Fastboat post ID.
+ * @param int $word_limit Word limit.
+ * @return string
+ */
+function travel_core_get_fastboat_excerpt( $post_id, $word_limit = 26 ) {
+	$short = trim( (string) get_post_meta( $post_id, 'fb_deskripsi_singkat', true ) );
+	if ( '' !== $short ) {
+		return wp_trim_words( wp_strip_all_tags( $short ), absint( $word_limit ) );
+	}
+
+	$excerpt = get_post_field( 'post_excerpt', $post_id );
+	if ( ! empty( $excerpt ) ) {
+		return wp_trim_words( wp_strip_all_tags( (string) $excerpt ), absint( $word_limit ) );
+	}
+
+	$content = get_post_field( 'post_content', $post_id );
+	if ( ! empty( $content ) ) {
+		return wp_trim_words( wp_strip_all_tags( strip_shortcodes( (string) $content ) ), absint( $word_limit ) );
+	}
+
+	return '';
 }

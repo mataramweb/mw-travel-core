@@ -55,6 +55,29 @@
 			return;
 		}
 
+		// B2. Fastboat Grid Front-End Route Filter Tabs
+		var fbRouteBtn = e.target.closest('[data-tc-fb-filter-route]');
+		if (fbRouteBtn) {
+			e.preventDefault();
+			var routeSlug = fbRouteBtn.getAttribute('data-tc-fb-filter-route');
+			var fbGridWrap = fbRouteBtn.closest('[data-tc-fb-filterable-grid]');
+			if (!fbGridWrap) return;
+
+			fbGridWrap.querySelectorAll('[data-tc-fb-filter-route]').forEach(function (btn) {
+				btn.classList.toggle('is-active', btn === fbRouteBtn);
+			});
+
+			fbGridWrap.querySelectorAll('.tc-fb-card').forEach(function (card) {
+				if (routeSlug === '*') {
+					card.style.display = '';
+				} else {
+					var cardRoutes = (card.getAttribute('data-routes') || '').split(/\s+/);
+					card.style.display = cardRoutes.indexOf(routeSlug) !== -1 ? '' : 'none';
+				}
+			});
+			return;
+		}
+
 		// C. Transport Card Style 1: Interactive Accordion Spec Card
 		var accTrigger = e.target.closest('[data-tc-accordion-trigger]');
 		if (accTrigger) {
