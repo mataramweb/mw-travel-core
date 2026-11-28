@@ -86,14 +86,16 @@ class Travel_Core_Settings_Page {
 			array( $this, 'render_settings_page' )
 		);
 
-		add_submenu_page(
-			'edit.php?post_type=packages',
-			__( 'Pengaturan Travel Core', 'travel-core' ),
-			__( 'Pengaturan Travel', 'travel-core' ),
-			'manage_options',
-			'travel-core-settings',
-			array( $this, 'render_settings_page' )
-		);
+		if ( travel_core_is_post_type_menu_visible( 'packages' ) ) {
+			add_submenu_page(
+				'edit.php?post_type=packages',
+				__( 'Pengaturan Travel Core', 'travel-core' ),
+				__( 'Pengaturan Travel', 'travel-core' ),
+				'manage_options',
+				'travel-core-settings',
+				array( $this, 'render_settings_page' )
+			);
+		}
 	}
 
 	/**
@@ -153,6 +155,24 @@ class Travel_Core_Settings_Page {
 		$output['transport_archive_show_detail'] = ! empty( $input['transport_archive_show_detail'] ) ? 1 : 0;
 		$output['archive_posts_per_page']        = isset( $input['archive_posts_per_page'] ) ? max( 1, absint( $input['archive_posts_per_page'] ) ) : 9;
 
+		// Preserve Fastboat settings & sanitize visible post types menu toggles.
+		$existing_opts = get_option( 'travel_core_settings', array() );
+		foreach ( array( 'whatsapp_greeting_fb', 'fastboat_archive_title', 'fastboat_archive_desc', 'fastboat_hero_bg', 'fastboat_archive_style' ) as $fb_key ) {
+			if ( isset( $input[ $fb_key ] ) ) {
+				$output[ $fb_key ] = sanitize_text_field( $input[ $fb_key ] );
+			} elseif ( is_array( $existing_opts ) && isset( $existing_opts[ $fb_key ] ) ) {
+				$output[ $fb_key ] = $existing_opts[ $fb_key ];
+			}
+		}
+
+		$managed_cpts        = function_exists( 'travel_core_get_managed_post_types' ) ? travel_core_get_managed_post_types() : array();
+		$visible_post_types  = array();
+		$raw_visible         = isset( $input['visible_post_types'] ) && is_array( $input['visible_post_types'] ) ? $input['visible_post_types'] : array();
+		foreach ( $managed_cpts as $pt_slug => $pt_meta ) {
+			$visible_post_types[ $pt_slug ] = ! empty( $raw_visible[ $pt_slug ] ) ? 1 : 0;
+		}
+		$output['visible_post_types'] = $visible_post_types;
+
 		if ( empty( $output['primary_color'] ) ) {
 			$output['primary_color'] = $defaults['primary_color'];
 		}
@@ -186,11 +206,14 @@ class Travel_Core_Settings_Page {
 
 		$pkg_counts  = wp_count_posts( 'packages' );
 		$trn_counts  = wp_count_posts( 'transport' );
+		$fb_counts   = wp_count_posts( 'fastboat' );
 		$term_counts = wp_count_terms( array( 'taxonomy' => 'tour-categories', 'hide_empty' => false ) );
 
 		$published_pkg  = isset( $pkg_counts->publish ) ? absint( $pkg_counts->publish ) : 0;
 		$published_trn  = isset( $trn_counts->publish ) ? absint( $trn_counts->publish ) : 0;
+		$published_fb   = isset( $fb_counts->publish ) ? absint( $fb_counts->publish ) : 0;
 		$total_terms    = ! is_wp_error( $term_counts ) ? absint( $term_counts ) : 0;
+		$managed_cpts   = travel_core_get_managed_post_types();
 
 		$pkg_style         = travel_core_get_setting( 'packages_archive_style', 'style-2' );
 		$trn_style         = travel_core_get_setting( 'transport_archive_style', 'style-1' );
@@ -248,6 +271,7 @@ class Travel_Core_Settings_Page {
 					<nav class="tc-tabs" role="tablist" aria-label="<?php esc_attr_e( 'Bagian pengaturan Travel Core', 'travel-core' ); ?>">
 						<button type="button" class="tc-tab is-active" role="tab" aria-selected="true" data-tc-tab="kontak"><?php esc_html_e( 'WhatsApp & Kontak', 'travel-core' ); ?></button>
 						<button type="button" class="tc-tab" role="tab" aria-selected="false" data-tc-tab="arsip"><?php esc_html_e( 'Arsip & Warna', 'travel-core' ); ?></button>
+						<button type="button" class="tc-tab" role="tab" aria-selected="false" data-tc-tab="modul"><?php esc_html_e( 'Modul & Menu Admin', 'travel-core' ); ?></button>
 					</nav>
 
 					<section class="tc-tab-panel is-active" role="tabpanel" data-tc-panel="kontak">
@@ -642,6 +666,37 @@ class Travel_Core_Settings_Page {
 						</div>
 					</section>
 
+					<section class="tc-tab-panel" role="tabpanel" data-tc-panel="modul">
+						<div class="tc-card">
+							<div class="tc-card-head">
+								<h2><?php esc_html_e( 'Tampilan Menu Post Type di Admin Area', 'travel-core' ); ?></h2>
+								<p><?php esc_html_e( 'Pilih modul / post type mana saja yang ingin ditampilkan di menu sidebar admin WordPress. Menyembunyikan menu tidak akan menghapus data yang sudah tersimpan.', 'travel-core' ); ?></p>
+							</div>
+
+							<div class="tc-check-list">
+								<?php foreach ( $managed_cpts as $pt_slug => $pt_meta ) : ?>
+									<?php
+									$is_visible = travel_core_is_post_type_menu_visible( $pt_slug );
+									$pt_counts  = wp_count_posts( $pt_slug );
+									$pt_pub     = isset( $pt_counts->publish ) ? absint( $pt_counts->publish ) : 0;
+									?>
+									<label class="tc-check-item">
+										<input type="hidden" name="travel_core_settings[visible_post_types][<?php echo esc_attr( $pt_slug ); ?>]" value="0" />
+										<input type="checkbox" name="travel_core_settings[visible_post_types][<?php echo esc_attr( $pt_slug ); ?>]" value="1" <?php checked( $is_visible ); ?> />
+										<span>
+											<strong>
+												<?php echo esc_html( $pt_meta['label'] ); ?>
+												<code style="font-size:11px;font-weight:500;margin-left:6px;"><?php echo esc_html( $pt_slug ); ?></code>
+												<small style="display:inline;margin-left:6px;color:#64748b;">(<?php printf( esc_html__( '%d aktif', 'travel-core' ), (int) $pt_pub ); ?>)</small>
+											</strong>
+											<small><?php echo esc_html( $pt_meta['description'] ); ?></small>
+										</span>
+									</label>
+								<?php endforeach; ?>
+							</div>
+						</div>
+					</section>
+
 					<div class="tc-savebar">
 						<button type="submit" class="tc-save-btn"><?php esc_html_e( 'Simpan Pengaturan', 'travel-core' ); ?></button>
 						<span><?php esc_html_e( 'Perubahan langsung dipakai pada katalog, tombol booking, dan warna tema.', 'travel-core' ); ?></span>
@@ -660,6 +715,10 @@ class Travel_Core_Settings_Page {
 							<div><strong><?php echo esc_html( $published_trn ); ?></strong><span><?php esc_html_e( 'Unit Transport aktif', 'travel-core' ); ?></span></div>
 						</div>
 						<div class="tc-side-stat">
+							<span class="dashicons dashicons-location-alt"></span>
+							<div><strong><?php echo esc_html( $published_fb ); ?></strong><span><?php esc_html_e( 'Armada Fastboat aktif', 'travel-core' ); ?></span></div>
+						</div>
+						<div class="tc-side-stat">
 							<span class="dashicons dashicons-category"></span>
 							<div><strong><?php echo esc_html( $total_terms ); ?></strong><span><?php esc_html_e( 'Kategori Tour', 'travel-core' ); ?></span></div>
 						</div>
@@ -667,15 +726,26 @@ class Travel_Core_Settings_Page {
 
 					<div class="tc-side-card">
 						<h2><?php esc_html_e( 'Pintasan', 'travel-core' ); ?></h2>
-						<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit.php?post_type=packages' ) ); ?>">
-							<span class="dashicons dashicons-palmtree"></span><?php esc_html_e( 'Kelola Paket Tour', 'travel-core' ); ?>
-						</a>
-						<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit.php?post_type=transport' ) ); ?>">
-							<span class="dashicons dashicons-car"></span><?php esc_html_e( 'Kelola Transport', 'travel-core' ); ?>
-						</a>
-						<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit-tags.php?taxonomy=tour-categories&post_type=packages' ) ); ?>">
-							<span class="dashicons dashicons-category"></span><?php esc_html_e( 'Kategori Tour', 'travel-core' ); ?>
-						</a>
+						<?php if ( travel_core_is_post_type_menu_visible( 'packages' ) ) : ?>
+							<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit.php?post_type=packages' ) ); ?>">
+								<span class="dashicons dashicons-palmtree"></span><?php esc_html_e( 'Kelola Paket Tour', 'travel-core' ); ?>
+							</a>
+						<?php endif; ?>
+						<?php if ( travel_core_is_post_type_menu_visible( 'transport' ) ) : ?>
+							<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit.php?post_type=transport' ) ); ?>">
+								<span class="dashicons dashicons-car"></span><?php esc_html_e( 'Kelola Transport', 'travel-core' ); ?>
+							</a>
+						<?php endif; ?>
+						<?php if ( travel_core_is_post_type_menu_visible( 'fastboat' ) ) : ?>
+							<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit.php?post_type=fastboat' ) ); ?>">
+								<span class="dashicons dashicons-location-alt"></span><?php esc_html_e( 'Kelola Fastboat', 'travel-core' ); ?>
+							</a>
+						<?php endif; ?>
+						<?php if ( travel_core_is_post_type_menu_visible( 'packages' ) ) : ?>
+							<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'edit-tags.php?taxonomy=tour-categories&post_type=packages' ) ); ?>">
+								<span class="dashicons dashicons-category"></span><?php esc_html_e( 'Kategori Tour', 'travel-core' ); ?>
+							</a>
+						<?php endif; ?>
 						<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'admin.php?page=mw-engine-layout' ) ); ?>">
 							<span class="dashicons dashicons-admin-appearance"></span><?php esc_html_e( 'Layout & Desain Tema', 'travel-core' ); ?>
 						</a>

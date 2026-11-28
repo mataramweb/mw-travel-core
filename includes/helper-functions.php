@@ -45,6 +45,11 @@ function travel_core_get_default_settings() {
 		'fastboat_archive_desc'       => 'Pilihan armada fastboat berstandar keselamatan tinggi dengan spesifikasi lengkap, jadwal pasti, dan pemesanan cepat.',
 		'fastboat_hero_bg'            => '',
 		'fastboat_archive_style'      => 'style-1',
+		'visible_post_types'          => array(
+			'packages'  => 1,
+			'transport' => 1,
+			'fastboat'  => 1,
+		),
 		'archive_posts_per_page'      => 9,
 	);
 }
@@ -652,4 +657,58 @@ function travel_core_get_fastboat_excerpt( $post_id, $word_limit = 26 ) {
 	}
 
 	return '';
+}
+
+
+/**
+ * Return registry of Travel Core custom post types whose admin menu visibility
+ * can be toggled from Plugin Options. Future post types (e.g. rental motor, hotel)
+ * can be registered here or via the `travel_core_managed_post_types` filter.
+ *
+ * @return array<string, array<string, mixed>>
+ */
+function travel_core_get_managed_post_types() {
+	$post_types = array(
+		'packages'  => array(
+			'label'       => __( 'Packages (Paket Tour)', 'travel-core' ),
+			'description' => __( 'Katalog paket wisata, itinerary, galeri, dan taksonomi Tour Categories.', 'travel-core' ),
+			'icon'        => 'dashicons-palmtree',
+			'default'     => true,
+		),
+		'transport' => array(
+			'label'       => __( 'Transport (Sewa Mobil)', 'travel-core' ),
+			'description' => __( 'Katalog armada sewa mobil, spesifikasi seat/CC/transmisi, tarif, dan popup detail.', 'travel-core' ),
+			'icon'        => 'dashicons-car',
+			'default'     => true,
+		),
+		'fastboat'  => array(
+			'label'       => __( 'Fastboat', 'travel-core' ),
+			'description' => __( 'Katalog armada fastboat, spesifikasi teknis kapal, jadwal, dan taksonomi Rute Fastboat.', 'travel-core' ),
+			'icon'        => 'dashicons-location-alt',
+			'default'     => true,
+		),
+	);
+
+	return apply_filters( 'travel_core_managed_post_types', $post_types );
+}
+
+/**
+ * Determine whether a managed Travel Core post type should appear in the WP Admin menu.
+ *
+ * @param string $post_type Post type slug.
+ * @return bool
+ */
+function travel_core_is_post_type_menu_visible( $post_type ) {
+	$post_type = sanitize_key( (string) $post_type );
+	$registry  = travel_core_get_managed_post_types();
+	$default   = isset( $registry[ $post_type ]['default'] ) ? (bool) $registry[ $post_type ]['default'] : true;
+
+	$options = get_option( 'travel_core_settings', array() );
+	if ( is_array( $options ) && isset( $options['visible_post_types'] ) && is_array( $options['visible_post_types'] ) ) {
+		if ( array_key_exists( $post_type, $options['visible_post_types'] ) ) {
+			return ! empty( $options['visible_post_types'][ $post_type ] );
+		}
+	}
+
+	return $default;
 }

@@ -3,7 +3,7 @@
  * Plugin Name:       MW Travel Core — GitHub Auto-Updater (MU)
  * Plugin URI:        https://github.com/mataramweb/mw-travel-core
  * Description:       Must-Use loader untuk menjaga auto-updater GitHub Releases bagi plugin MW Travel Core tetap aktif meskipun plugin utama sedang nonaktif.
- * Version:           1.2.12
+ * Version:           1.2.13
  * Author:            Mataram Web
  * Author URI:        https://mataramweb.com
  *
