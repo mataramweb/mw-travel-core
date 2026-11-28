@@ -231,6 +231,12 @@ class Travel_Core_Settings_Page {
 							<span class="dashicons dashicons-external"></span>
 							<?php esc_html_e( 'Katalog Transport', 'travel-core' ); ?>
 						</a>
+						<?php if ( current_user_can( 'update_plugins' ) ) : ?>
+							<a class="tc-hero-btn" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=travel_core_check_update' ), 'travel_core_check_update' ) ); ?>">
+								<span class="dashicons dashicons-update"></span>
+								<?php esc_html_e( 'Cek Pembaruan', 'travel-core' ); ?>
+							</a>
+						<?php endif; ?>
 					</div>
 				</div>
 			</header>
