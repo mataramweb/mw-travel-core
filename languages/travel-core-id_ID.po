@@ -2,20 +2,19 @@
 # This file is distributed under the same license as the MW Travel Core plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: MW Travel Core 1.2.13\n"
+"Project-Id-Version: MW Travel Core 1.2.14\n"
 "Report-Msgid-Bugs-To: https://github.com/mataramweb/mw-travel-core/issues\n"
-"POT-Creation-Date: 2026-11-28 13:29+0000\n"
-"PO-Revision-Date: 2026-11-28 13:29+0000\n"
+"POT-Creation-Date: 2026-11-29 01:20+0000\n"
+"PO-Revision-Date: 2026-11-29 01:20+0000\n"
 "Last-Translator: Mataram Web <support@mataramweb.com>\n"
 "Language-Team: id_ID\n"
 "Language: id_ID\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: MW Travel Core i18n Compiler\n"
+"X-Generator: MW Travel Core Admin Translation Editor\n"
 "X-Domain: travel-core\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-""
 
 #: elementor/class-elementor-init.php:53
 msgid "Travel & Tour Addons"
@@ -54,7 +53,7 @@ msgstr "Filter Rute"
 
 #: elementor/widgets/class-fastboat-comparison-widget.php:87
 msgid "Jumlah Kapal Dibandingkan"
-msgstr "Jumlah Kapal Dibandingkan"
+msgstr "Jumlah Boat Dibandingkan"
 
 #: elementor/widgets/class-fastboat-comparison-widget.php:98
 #: elementor/widgets/class-fastboat-grid-widget.php:293
@@ -72,7 +71,7 @@ msgstr "Urutan Menu"
 #: elementor/widgets/class-fastboat-comparison-widget.php:103
 #: elementor/widgets/class-fastboat-grid-widget.php:299
 msgid "Nama Kapal"
-msgstr "Nama Kapal"
+msgstr "Nama Fastboat"
 
 #: elementor/widgets/class-fastboat-comparison-widget.php:104
 #: elementor/widgets/class-fastboat-grid-widget.php:298
@@ -189,7 +188,7 @@ msgstr "Waktu Tempuh"
 #: elementor/widgets/class-fastboat-grid-widget.php:482
 #: includes/fastboat-renderers.php:26
 msgid "Detail Kapal"
-msgstr "Detail Kapal"
+msgstr "Detail Boat"
 
 #: elementor/widgets/class-fastboat-comparison-widget.php:310
 #: templates/single-fastboat.php:83
@@ -334,7 +333,7 @@ msgstr "Tampilkan Deskripsi Singkat"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:212
 msgid "Tampilkan Spesifikasi Kapal"
-msgstr "Tampilkan Spesifikasi Kapal"
+msgstr "Tampilkan Spesifikasi Speedboat"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:222
 msgid "Tampilkan Harga Tiket"
@@ -342,7 +341,7 @@ msgstr "Tampilkan Harga Tiket"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:232
 msgid "Tampilkan Tombol Detail Kapal"
-msgstr "Tampilkan Tombol Detail Kapal"
+msgstr "Tampilkan Tombol Detail Speedboat"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:242
 #: elementor/widgets/class-packages-grid-widget.php:251
@@ -376,7 +375,7 @@ msgstr "Filter Rute Fastboat"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:282
 msgid "Jumlah Kapal Ditampilkan"
-msgstr "Jumlah Kapal Ditampilkan"
+msgstr "Jumlah Speedboat Ditampilkan"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:300
 #: elementor/widgets/class-packages-grid-widget.php:322
@@ -415,7 +414,7 @@ msgstr "Warna Background Kartu"
 #: elementor/widgets/class-fastboat-grid-widget.php:353
 #: elementor/widgets/class-fastboat-spotlight-widget.php:185
 msgid "Warna Judul Kapal"
-msgstr "Warna Judul Kapal"
+msgstr "Warna Judul Speedboat"
 
 #: elementor/widgets/class-fastboat-grid-widget.php:364
 msgid "Warna Harga Tiket"
@@ -457,11 +456,11 @@ msgstr "Showcase Detail & Spesifikasi Fastboat"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:48
 msgid "Otomatis (Kapal Terbaru / Post Saat Ini)"
-msgstr "Otomatis (Kapal Terbaru / Post Saat Ini)"
+msgstr "Otomatis (Speedboat Terbaru / Post Saat Ini)"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:69
 msgid "Pilih Kapal & Model Tampilan"
-msgstr "Pilih Kapal & Model Tampilan"
+msgstr "Pilih Speedboat & Model Tampilan"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:77
 msgid "Pilih Armada Fastboat"
@@ -481,7 +480,7 @@ msgstr "Model 2: Marine Spec Sheet (Tabel Spesifikasi + Tab Deskripsi/Fasilitas)
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:93
 msgid "Model 3: Editorial Feature Card (Highlight Kapal + CTA)"
-msgstr "Model 3: Editorial Feature Card (Highlight Kapal + CTA)"
+msgstr "Model 3: Editorial Feature Card (Highlight Speedboat + CTA)"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:101
 msgid "Sumber Deskripsi"
@@ -521,7 +520,7 @@ msgstr "Teks Tombol Detail Lengkap"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:156
 msgid "Lihat Halaman Kapal"
-msgstr "Lihat Halaman Kapal"
+msgstr "Lihat Halaman Speedboat"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:166
 msgid "Gaya & Warna Showcase"
@@ -537,7 +536,7 @@ msgstr "Background Item Spesifikasi"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:259
 msgid "Belum ada data Fastboat. Tambahkan kapal terlebih dahulu di menu Fastboat."
-msgstr "Belum ada data Fastboat. Tambahkan kapal terlebih dahulu di menu Fastboat."
+msgstr "Belum ada data Fastboat. Tambahkan Speedboat terlebih dahulu di menu Fastboat."
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:335
 #: elementor/widgets/class-fastboat-spotlight-widget.php:495
@@ -554,12 +553,12 @@ msgstr "PP: %s"
 #: elementor/widgets/class-fastboat-spotlight-widget.php:377
 #: templates/single-fastboat.php:164
 msgid "Spesifikasi Teknis Kapal"
-msgstr "Spesifikasi Teknis Kapal"
+msgstr "Spesifikasi Teknis Speedboat"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:395
 #: templates/single-fastboat.php:184
 msgid "Deskripsi Kapal"
-msgstr "Deskripsi Kapal"
+msgstr "Deskripsi Speedboat"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:399
 #: includes/card-renderers.php:717
@@ -573,7 +572,7 @@ msgstr "Jadwal & Tarif"
 
 #: elementor/widgets/class-fastboat-spotlight-widget.php:487
 msgid "Fasilitas Kapal"
-msgstr "Fasilitas Kapal"
+msgstr "Fasilitas Speedboat"
 
 #: elementor/widgets/class-packages-grid-widget.php:35
 msgid "Tour Packages Grid"
@@ -1754,15 +1753,15 @@ msgstr "Tidak ada fastboat di tong sampah."
 
 #: includes/class-cpt-manager.php:172
 msgid "Foto Utama Kapal"
-msgstr "Foto Utama Kapal"
+msgstr "Foto Utama Speedboat"
 
 #: includes/class-cpt-manager.php:173
 msgid "Pilih Foto Utama Kapal"
-msgstr "Pilih Foto Utama Kapal"
+msgstr "Pilih Foto Utama Speedboat"
 
 #: includes/class-cpt-manager.php:174
 msgid "Hapus Foto Kapal"
-msgstr "Hapus Foto Kapal"
+msgstr "Hapus Foto Speedboat"
 
 #: includes/class-cpt-manager.php:206
 msgctxt "taxonomy general name"
@@ -1922,7 +1921,7 @@ msgstr "Badge"
 
 #: includes/class-cpt-manager.php:565
 msgid "Kapal"
-msgstr "Kapal"
+msgstr "Speedboat"
 
 #: includes/class-cpt-manager.php:569
 msgid "Operator"
@@ -2221,7 +2220,7 @@ msgstr "Baris 3: Detail Harga Sewa & Fasilitas Unit (Legacy JetEngine WYSIWYG Ke
 
 #: includes/class-metabox-manager.php:828
 msgid "Baris 1: Identitas Kapal & Tarif Tiket"
-msgstr "Baris 1: Identitas Kapal & Tarif Tiket"
+msgstr "Baris 1: Identitas Speedboat& Tarif Tiket"
 
 #: includes/class-metabox-manager.php:834
 msgid "Operator / Perusahaan"
@@ -2289,7 +2288,7 @@ msgstr "Contoh: 09:00 & 13:00 WITA"
 
 #: includes/class-metabox-manager.php:904
 msgid "Baris 3: Spesifikasi Teknis Kapal (Marine Specifications)"
-msgstr "Baris 3: Spesifikasi Teknis Kapal (Marine Specifications)"
+msgstr "Baris 3: Spesifikasi Teknis Speedboat (Marine Specifications)"
 
 #: includes/class-metabox-manager.php:913
 msgid "Contoh: 210 Penumpang"
@@ -2322,7 +2321,7 @@ msgstr "Contoh: Aluminium Alloy"
 
 #: includes/class-metabox-manager.php:941
 msgid "Panjang Kapal (LOA)"
-msgstr "Panjang Kapal (LOA)"
+msgstr "Panjang Speedboat (LOA)"
 
 #: includes/class-metabox-manager.php:944
 msgid "Contoh: 34 Meter"
@@ -2330,7 +2329,7 @@ msgstr "Contoh: 34 Meter"
 
 #: includes/class-metabox-manager.php:948
 msgid "Lebar Kapal (Beam)"
-msgstr "Lebar Kapal (Beam)"
+msgstr "Lebar Speedboat (Beam)"
 
 #: includes/class-metabox-manager.php:951
 msgid "Contoh: 5.5 Meter"
@@ -2355,32 +2354,32 @@ msgstr "Contoh: Life Jacket, Life Raft, GPS, Radar"
 
 #: includes/class-metabox-manager.php:989
 msgid "Ringkasan Deskripsi Kapal (Tampil di Kartu & Highlight Widget)"
-msgstr "Ringkasan Deskripsi Kapal (Tampil di Kartu & Highlight Widget)"
+msgstr "Ringkasan Deskripsi Speedboat (Tampil di Kartu & Highlight Widget)"
 
 #: includes/class-metabox-manager.php:995
 msgid "Deskripsi Singkat Kapal"
-msgstr "Deskripsi Singkat Kapal"
+msgstr "Deskripsi Singkat Speedboat"
 
 #: includes/class-metabox-manager.php:998
 msgid "Tulis ringkasan keunggulan kapal (2-3 kalimat). Deskripsi lengkap dapat ditulis di editor utama di atas."
-msgstr "Tulis ringkasan keunggulan kapal (2-3 kalimat). Deskripsi lengkap dapat ditulis di editor utama di atas."
+msgstr "Tulis ringkasan keunggulan Speedboat (2-3 kalimat). Deskripsi lengkap dapat ditulis di editor utama di atas."
 
 #: includes/class-metabox-manager.php:1006
 msgid "Galeri Foto Kapal (Kabin, Sundeck, Eksterior)"
-msgstr "Galeri Foto Kapal (Kabin, Sundeck, Eksterior)"
+msgstr "Galeri Foto Speedboat (Kabin, Sundeck, Eksterior)"
 
 #: includes/class-metabox-manager.php:1025
 msgid "Pilih / Tambah Foto Kapal"
-msgstr "Pilih / Tambah Foto Kapal"
+msgstr "Pilih / Tambah Foto Speedboat"
 
 #: includes/class-metabox-manager.php:1037
 msgid "Fasilitas di Atas Kapal & Detail Jadwal"
-msgstr "Fasilitas di Atas Kapal & Detail Jadwal"
+msgstr "Fasilitas di Atas Speedboat & Detail Jadwal"
 
 #: includes/class-metabox-manager.php:1043
 #: templates/single-fastboat.php:202
 msgid "Fasilitas di Atas Kapal"
-msgstr "Fasilitas di Atas Kapal"
+msgstr "Fasilitas di Atas Speedboat"
 
 #: includes/class-metabox-manager.php:1062
 msgid "Detail Jadwal & Tarif Rute"
@@ -2979,7 +2978,7 @@ msgstr "Deskripsi"
 
 #: includes/fastboat-renderers.php:272
 msgid "Spesifikasi teknis kapal tersedia pada halaman detail."
-msgstr "Spesifikasi teknis kapal tersedia pada halaman detail."
+msgstr "Spesifikasi teknis Speedboat tersedia pada halaman detail."
 
 #: includes/fastboat-renderers.php:278
 msgid "Armada fastboat modern dengan kenyamanan kabin dan standar keselamatan maritim."
@@ -3028,7 +3027,7 @@ msgstr "Fastboat"
 
 #: includes/helper-functions.php:686
 msgid "Katalog armada fastboat, spesifikasi teknis kapal, jadwal, dan taksonomi Rute Fastboat."
-msgstr "Katalog armada fastboat, spesifikasi teknis kapal, jadwal, dan taksonomi Rute Fastboat."
+msgstr "Katalog armada fastboat, spesifikasi teknis Speedboat, jadwal, dan taksonomi Rute Fastboat."
 
 #: templates/archive-fastboat.php:23
 msgid "Pilihan armada fastboat berstandar keselamatan tinggi dengan spesifikasi lengkap, jadwal pasti, dan pemesanan cepat."
@@ -3044,7 +3043,7 @@ msgstr "Belum ada armada fastboat tersedia"
 
 #: templates/archive-fastboat.php:89
 msgid "Silakan tambahkan data kapal pada menu Fastboat di dashboard WordPress."
-msgstr "Silakan tambahkan data kapal pada menu Fastboat di dashboard WordPress."
+msgstr "Silakan tambahkan data Speedboat pada menu Fastboat di dashboard WordPress."
 
 #: templates/archive-packages.php:19
 msgid "Temukan pilihan paket wisata terbaik dengan layanan profesional, itinerary fleksibel, dan harga transparan."

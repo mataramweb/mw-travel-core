@@ -260,6 +260,10 @@ class Travel_Core_Settings_Page {
 								<?php esc_html_e( 'Cek Pembaruan', 'travel-core' ); ?>
 							</a>
 						<?php endif; ?>
+						<a class="tc-hero-btn" href="<?php echo esc_url( admin_url( 'admin.php?page=travel-core-translations' ) ); ?>">
+							<span class="dashicons dashicons-translation"></span>
+							<?php esc_html_e( 'Editor Bahasa (.po/.mo)', 'travel-core' ); ?>
+						</a>
 					</div>
 				</div>
 			</header>
@@ -746,6 +750,9 @@ class Travel_Core_Settings_Page {
 								<span class="dashicons dashicons-category"></span><?php esc_html_e( 'Kategori Tour', 'travel-core' ); ?>
 							</a>
 						<?php endif; ?>
+						<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'admin.php?page=travel-core-translations' ) ); ?>">
+							<span class="dashicons dashicons-translation"></span><?php esc_html_e( 'Editor Bahasa (.po/.mo)', 'travel-core' ); ?>
+						</a>
 						<a class="tc-side-link" href="<?php echo esc_url( admin_url( 'admin.php?page=mw-engine-layout' ) ); ?>">
 							<span class="dashicons dashicons-admin-appearance"></span><?php esc_html_e( 'Layout & Desain Tema', 'travel-core' ); ?>
 						</a>
