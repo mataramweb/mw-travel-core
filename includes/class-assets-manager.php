@@ -78,12 +78,15 @@ class Travel_Core_Assets_Manager {
 			$style_deps[] = 'astra-theme-css';
 		}
 
+		$css_file = TRAVEL_CORE_PATH . 'assets/css/travel-core-frontend.css';
+		$css_ver  = file_exists( $css_file ) ? TRAVEL_CORE_VERSION . '.' . filemtime( $css_file ) : TRAVEL_CORE_VERSION;
+
 		// Main Frontend Stylesheet (MW Engine Theme & Elementor Free integrated).
 		wp_enqueue_style(
 			'travel-core-frontend',
 			TRAVEL_CORE_URL . 'assets/css/travel-core-frontend.css',
 			$style_deps,
-			TRAVEL_CORE_VERSION
+			$css_ver
 		);
 
 		// Inject custom colors only if explicitly saved in Travel Core Settings and MW Engine theme variables aren't overriding.
