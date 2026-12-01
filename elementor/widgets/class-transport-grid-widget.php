@@ -228,6 +228,18 @@ class Transport_Grid_Widget extends Widget_Base {
 		);
 
 		$this->add_control(
+			'short_price',
+			array(
+				'label'        => __( 'Ringkas Harga (1,5Jt / 750rb)', 'travel-core' ),
+				'type'         => Controls_Manager::SWITCHER,
+				'label_on'     => __( 'Ya', 'travel-core' ),
+				'label_off'    => __( 'Tidak', 'travel-core' ),
+				'return_value' => 'yes',
+				'default'      => 'yes',
+			)
+		);
+
+		$this->add_control(
 			'detail_text',
 			array(
 				'label'     => __( 'Teks Tombol Detail', 'travel-core' ),
@@ -484,6 +496,7 @@ class Transport_Grid_Widget extends Widget_Base {
 								'show_detail_btn'       => ( 'yes' === $s['show_detail_btn'] ),
 								'detail_text'           => ! empty( $s['detail_text'] ) ? $s['detail_text'] : __( 'Detail Unit', 'travel-core' ),
 								'detail_action'         => $detail_action,
+								'short_price'           => ( ! isset( $s['short_price'] ) || 'yes' === $s['short_price'] ),
 							)
 						);
 						if ( $is_slider ) {

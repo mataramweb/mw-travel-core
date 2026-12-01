@@ -22,6 +22,7 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 		'show_description'  => true,
 		'show_specs'        => true,
 		'show_price'        => true,
+		'short_price'       => true,
 		'show_detail_btn'   => true,
 		'detail_text'       => __( 'Detail Kapal', 'travel-core' ),
 		'wa_text'           => __( 'Booking WA', 'travel-core' ),
@@ -39,6 +40,9 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 	$operator        = trim( (string) get_post_meta( $post_id, 'fb_operator', true ) );
 	$harga_mulai     = trim( (string) get_post_meta( $post_id, 'fb_harga_mulai', true ) );
 	$harga_pp        = trim( (string) get_post_meta( $post_id, 'fb_harga_pp', true ) );
+	$use_short       = ! empty( $s['short_price'] ) && function_exists( 'travel_core_format_short_price' );
+	$harga_display   = ( $use_short && '' !== $harga_mulai ) ? travel_core_format_short_price( $harga_mulai ) : $harga_mulai;
+	$harga_pp_disp   = ( $use_short && '' !== $harga_pp ) ? travel_core_format_short_price( $harga_pp ) : $harga_pp;
 	$badge           = trim( (string) get_post_meta( $post_id, 'fb_badge', true ) );
 	$rute_ringkas    = trim( (string) get_post_meta( $post_id, 'fb_rute_ringkas', true ) );
 	$durasi          = trim( (string) get_post_meta( $post_id, 'fb_durasi', true ) );
@@ -116,7 +120,7 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 						<?php if ( ! empty( $s['show_price'] ) ) : ?>
 							<div class="tc-fb-price-wrap">
 								<span class="tc-fb-price-caption"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
-								<strong class="tc-fb-price-value"><?php echo '' !== $harga_mulai ? esc_html( $harga_mulai ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
+								<strong class="tc-fb-price-value"<?php echo '' !== $harga_mulai ? ' title="' . esc_attr( $harga_mulai ) . '" aria-label="' . esc_attr( $harga_mulai ) . '"' : ''; ?>><?php echo '' !== $harga_display ? esc_html( $harga_display ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
 							</div>
 						<?php endif; ?>
 
@@ -188,9 +192,9 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 				<?php if ( ! empty( $s['show_price'] ) ) : ?>
 					<div class="tc-fb-price-box">
 						<span class="tc-fb-price-caption"><?php esc_html_e( 'Tiket Mulai Dari', 'travel-core' ); ?></span>
-						<strong class="tc-fb-price-value"><?php echo '' !== $harga_mulai ? esc_html( $harga_mulai ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
+						<strong class="tc-fb-price-value"<?php echo '' !== $harga_mulai ? ' title="' . esc_attr( $harga_mulai ) . '" aria-label="' . esc_attr( $harga_mulai ) . '"' : ''; ?>><?php echo '' !== $harga_display ? esc_html( $harga_display ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
 						<?php if ( '' !== $harga_pp ) : ?>
-							<small class="tc-fb-price-pp"><?php printf( esc_html__( 'PP: %s', 'travel-core' ), esc_html( $harga_pp ) ); ?></small>
+							<small class="tc-fb-price-pp" title="<?php echo esc_attr( sprintf( __( 'PP: %s', 'travel-core' ), $harga_pp ) ); ?>"><?php printf( esc_html__( 'PP: %s', 'travel-core' ), esc_html( $harga_pp_disp ) ); ?></small>
 						<?php endif; ?>
 					</div>
 				<?php endif; ?>
@@ -290,7 +294,7 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 					<?php if ( ! empty( $s['show_price'] ) ) : ?>
 						<div class="tc-fb-price-wrap">
 							<span class="tc-fb-price-caption"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
-							<strong class="tc-fb-price-value"><?php echo '' !== $harga_mulai ? esc_html( $harga_mulai ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
+							<strong class="tc-fb-price-value"<?php echo '' !== $harga_mulai ? ' title="' . esc_attr( $harga_mulai ) . '" aria-label="' . esc_attr( $harga_mulai ) . '"' : ''; ?>><?php echo '' !== $harga_display ? esc_html( $harga_display ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
 						</div>
 					<?php endif; ?>
 
@@ -350,7 +354,7 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 				<div class="tc-fb-footer">
 					<?php if ( ! empty( $s['show_price'] ) ) : ?>
 						<div class="tc-fb-price-wrap">
-							<strong class="tc-fb-price-value"><?php echo '' !== $harga_mulai ? esc_html( $harga_mulai ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
+							<strong class="tc-fb-price-value"<?php echo '' !== $harga_mulai ? ' title="' . esc_attr( $harga_mulai ) . '" aria-label="' . esc_attr( $harga_mulai ) . '"' : ''; ?>><?php echo '' !== $harga_display ? esc_html( $harga_display ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
 						</div>
 					<?php endif; ?>
 					<div class="tc-fb-actions">
@@ -442,7 +446,7 @@ function travel_core_render_fastboat_card( $post_id, $args = array() ) {
 					<?php if ( ! empty( $s['show_price'] ) ) : ?>
 						<div class="tc-fb-price-wrap">
 							<span class="tc-fb-price-caption"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
-							<strong class="tc-fb-price-value"><?php echo '' !== $harga_mulai ? esc_html( $harga_mulai ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
+							<strong class="tc-fb-price-value"<?php echo '' !== $harga_mulai ? ' title="' . esc_attr( $harga_mulai ) . '" aria-label="' . esc_attr( $harga_mulai ) . '"' : ''; ?>><?php echo '' !== $harga_display ? esc_html( $harga_display ) : esc_html__( 'Hubungi Kami', 'travel-core' ); ?></strong>
 						</div>
 					<?php endif; ?>
 

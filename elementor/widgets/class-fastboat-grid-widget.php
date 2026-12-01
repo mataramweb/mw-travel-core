@@ -227,6 +227,19 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		);
 
 		$this->add_control(
+			'short_price',
+			array(
+				'label'        => __( 'Ringkas Harga (1,5Jt / 750rb)', 'travel-core' ),
+				'type'         => Controls_Manager::SWITCHER,
+				'label_on'     => __( 'Ya', 'travel-core' ),
+				'label_off'    => __( 'Tidak', 'travel-core' ),
+				'return_value' => 'yes',
+				'default'      => 'yes',
+				'condition'    => array( 'show_price' => 'yes' ),
+			)
+		);
+
+		$this->add_control(
 			'show_detail_btn',
 			array(
 				'label'        => __( 'Tampilkan Tombol Detail Kapal', 'travel-core' ),
@@ -478,6 +491,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 								'show_description' => ( 'yes' === $s['show_description'] ),
 								'show_specs'       => ( 'yes' === $s['show_specs'] ),
 								'show_price'       => ( 'yes' === $s['show_price'] ),
+								'short_price'      => ( ! isset( $s['short_price'] ) || 'yes' === $s['short_price'] ),
 								'show_detail_btn'  => ( 'yes' === $s['show_detail_btn'] ),
 								'detail_text'      => ! empty( $s['detail_text'] ) ? $s['detail_text'] : __( 'Detail Kapal', 'travel-core' ),
 								'wa_text'          => ! empty( $s['wa_text'] ) ? $s['wa_text'] : __( 'Booking WA', 'travel-core' ),

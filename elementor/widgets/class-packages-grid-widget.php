@@ -275,6 +275,18 @@ class Packages_Grid_Widget extends Widget_Base {
 			)
 		);
 
+		$this->add_control(
+			'short_price',
+			array(
+				'label'        => __( 'Ringkas Harga (1,5Jt / 750rb)', 'travel-core' ),
+				'type'         => Controls_Manager::SWITCHER,
+				'label_on'     => __( 'Ya', 'travel-core' ),
+				'label_off'    => __( 'Tidak', 'travel-core' ),
+				'return_value' => 'yes',
+				'default'      => 'yes',
+			)
+		);
+
 		$this->end_controls_section();
 
 		// Section 2: Query Controls.
@@ -535,6 +547,7 @@ class Packages_Grid_Widget extends Widget_Base {
 								'button_text'   => ! empty( $s['button_text'] ) ? $s['button_text'] : __( 'Lihat Detail', 'travel-core' ),
 								'wa_text'       => ! empty( $s['wa_text'] ) ? $s['wa_text'] : __( 'Booking WA', 'travel-core' ),
 								'show_excerpt'  => ( 'yes' === $s['show_excerpt'] ),
+								'short_price'   => ( ! isset( $s['short_price'] ) || 'yes' === $s['short_price'] ),
 							)
 						);
 						if ( $is_slider ) {

@@ -712,3 +712,58 @@ function travel_core_is_post_type_menu_visible( $post_type ) {
 
 	return $default;
 }
+
+/**
+ * Format Rupiah/IDR price strings into compact Indonesian notation for Grid cards
+ * (e.g. "Rp 1.500.000" -> "Rp 1,5Jt", "Rp 1.250.000" -> "Rp 1,25Jt", "Rp 750.000" -> "Rp 750rb").
+ *
+ * Keeps foreign currency strings (USD/$, EUR/€, SGD, etc.), already-shortened prices,
+ * numbers under 10.000, and non-numeric labels ("Hubungi Kami") untouched.
+ *
+ * @param string $raw Raw price text.
+ * @return string Compact price text.
+ */
+function travel_core_format_short_price( $raw ) {
+	$text = trim( (string) $raw );
+	if ( '' === $text ) {
+		return '';
+	}
+
+	// Do not shorten foreign currency prices.
+	if ( preg_match( '/(?:\$|€|£|¥|\b(?:USD|EUR|SGD|AUD|GBP|MYR|RM|JPY)\b)/i', $text ) ) {
+		return $text;
+	}
+
+	$formatted = preg_replace_callback(
+		'/(?<![0-9,\.])(\d{1,3}(?:\.\d{3})+(?:,00)?|\d{5,})(?![0-9,\.]|\s*(?:rb|ribu|jt|juta|m|miliar|k)\b)/i',
+		static function ( $matches ) {
+			$token  = (string) $matches[1];
+			$clean  = preg_replace( '/,00$/', '', $token );
+			$digits = str_replace( '.', '', (string) $clean );
+			if ( ! ctype_digit( $digits ) ) {
+				return $token;
+			}
+
+			$num = (float) $digits;
+			if ( $num < 10000 ) {
+				return $token;
+			}
+
+			if ( $num >= 1000000000 ) {
+				$val = rtrim( rtrim( number_format( $num / 1000000000, 2, ',', '' ), '0' ), ',' );
+				return $val . 'M';
+			}
+
+			if ( $num >= 1000000 ) {
+				$val = rtrim( rtrim( number_format( $num / 1000000, 2, ',', '' ), '0' ), ',' );
+				return $val . 'Jt';
+			}
+
+			$val = rtrim( rtrim( number_format( $num / 1000, 1, ',', '' ), '0' ), ',' );
+			return $val . 'rb';
+		},
+		$text
+	);
+
+	return is_string( $formatted ) ? $formatted : $text;
+}

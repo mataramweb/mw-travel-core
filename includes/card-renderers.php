@@ -24,6 +24,7 @@ function travel_core_render_package_card( $post_id, $args = array() ) {
 		'button_text'   => __( 'Lihat Detail', 'travel-core' ),
 		'wa_text'       => __( 'Booking WA', 'travel-core' ),
 		'show_excerpt'  => false,
+		'short_price'   => true,
 	);
 
 	$settings = wp_parse_args( $args, $defaults );
@@ -32,8 +33,11 @@ function travel_core_render_package_card( $post_id, $args = array() ) {
 	$permalink     = get_permalink( $post_id );
 	$wa_url        = travel_core_get_package_whatsapp_url( $post_id );
 	$thumb_url     = get_the_post_thumbnail_url( $post_id, 'large' );
-	$harga         = get_post_meta( $post_id, 'harga', true );
-	$harga_coret   = get_post_meta( $post_id, 'harga_coret', true );
+	$harga         = trim( (string) get_post_meta( $post_id, 'harga', true ) );
+	$harga_coret   = trim( (string) get_post_meta( $post_id, 'harga_coret', true ) );
+	$use_short     = ! empty( $settings['short_price'] ) && function_exists( 'travel_core_format_short_price' );
+	$harga_display = ( $use_short && '' !== $harga ) ? travel_core_format_short_price( $harga ) : $harga;
+	$coret_display = ( $use_short && '' !== $harga_coret ) ? travel_core_format_short_price( $harga_coret ) : $harga_coret;
 	$lokasi        = get_post_meta( $post_id, 'lokasi', true );
 	$durasi        = get_post_meta( $post_id, 'durasi', true );
 	$min_pax       = get_post_meta( $post_id, 'min_pax', true );
@@ -107,11 +111,11 @@ function travel_core_render_package_card( $post_id, $args = array() ) {
 					<div class="tc-pkg-overlay-footer">
 						<div class="tc-pkg-price-wrap">
 							<span class="tc-price-caption"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
-							<?php if ( ! empty( $harga_coret ) ) : ?>
-								<span class="tc-price-strike"><?php echo esc_html( $harga_coret ); ?></span>
+							<?php if ( '' !== $harga_coret ) : ?>
+								<span class="tc-price-strike" title="<?php echo esc_attr( $harga_coret ); ?>" aria-label="<?php echo esc_attr( $harga_coret ); ?>"><?php echo esc_html( $coret_display ); ?></span>
 							<?php endif; ?>
-							<?php if ( ! empty( $harga ) ) : ?>
-								<span class="tc-price-main"><?php echo esc_html( $harga ); ?></span>
+							<?php if ( '' !== $harga ) : ?>
+								<span class="tc-price-main" title="<?php echo esc_attr( $harga ); ?>" aria-label="<?php echo esc_attr( $harga ); ?>"><?php echo esc_html( $harga_display ); ?></span>
 							<?php else : ?>
 								<span class="tc-price-main"><?php esc_html_e( 'Hubungi Kami', 'travel-core' ); ?></span>
 							<?php endif; ?>
@@ -198,11 +202,11 @@ function travel_core_render_package_card( $post_id, $args = array() ) {
 				<div class="tc-pkg-footer">
 					<div class="tc-pkg-price-wrap">
 						<span class="tc-price-caption"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
-						<?php if ( ! empty( $harga_coret ) ) : ?>
-							<span class="tc-price-strike"><?php echo esc_html( $harga_coret ); ?></span>
+						<?php if ( '' !== $harga_coret ) : ?>
+							<span class="tc-price-strike" title="<?php echo esc_attr( $harga_coret ); ?>" aria-label="<?php echo esc_attr( $harga_coret ); ?>"><?php echo esc_html( $coret_display ); ?></span>
 						<?php endif; ?>
-						<?php if ( ! empty( $harga ) ) : ?>
-							<span class="tc-price-main"><?php echo esc_html( $harga ); ?></span>
+						<?php if ( '' !== $harga ) : ?>
+							<span class="tc-price-main" title="<?php echo esc_attr( $harga ); ?>" aria-label="<?php echo esc_attr( $harga ); ?>"><?php echo esc_html( $harga_display ); ?></span>
 						<?php else : ?>
 							<span class="tc-price-main"><?php esc_html_e( 'Hubungi Kami', 'travel-core' ); ?></span>
 						<?php endif; ?>
@@ -502,6 +506,7 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 		'detail_text'          => __( 'Detail Unit', 'travel-core' ),
 		'show_detail_btn'      => true,
 		'detail_action'        => 'auto', // 'auto' | 'popup' | 'permalink'.
+		'short_price'          => true,
 	);
 
 	$settings = wp_parse_args( $args, $defaults );
@@ -543,6 +548,9 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 	$harga_html      = get_post_meta( $post_id, 'harga', true );
 	$fasilitas_html  = get_post_meta( $post_id, 'fasilitas', true );
 	$start_price     = travel_core_get_transport_start_price( $post_id );
+	$start_price_raw = isset( $start_price['price'] ) ? trim( (string) $start_price['price'] ) : '';
+	$use_short_price = ! empty( $settings['short_price'] ) && function_exists( 'travel_core_format_short_price' );
+	$start_price_dsp = ( $use_short_price && '' !== $start_price_raw ) ? travel_core_format_short_price( $start_price_raw ) : $start_price_raw;
 
 	$spec_items = array();
 	if ( ! empty( $seat ) ) {
@@ -650,7 +658,7 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 					<div class="tc-trn-start-price">
 						<span class="tc-trn-price-label"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
 						<div class="tc-trn-price-amount">
-							<strong class="tc-trn-price-value"><?php echo esc_html( $start_price['price'] ); ?></strong>
+							<strong class="tc-trn-price-value" title="<?php echo esc_attr( $start_price_raw ); ?>" aria-label="<?php echo esc_attr( $start_price_raw ); ?>"><?php echo esc_html( $start_price_dsp ); ?></strong>
 							<?php if ( ! empty( $start_price['unit'] ) ) : ?>
 								<span class="tc-trn-price-unit"><?php echo esc_html( $start_price['unit'] ); ?></span>
 							<?php endif; ?>
@@ -819,7 +827,7 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 						<span class="tc-trn-price-label"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
 						<div class="tc-trn-price-amount">
 							<?php if ( ! empty( $start_price['price'] ) ) : ?>
-								<strong class="tc-trn-price-value"><?php echo esc_html( $start_price['price'] ); ?></strong>
+								<strong class="tc-trn-price-value" title="<?php echo esc_attr( $start_price_raw ); ?>" aria-label="<?php echo esc_attr( $start_price_raw ); ?>"><?php echo esc_html( $start_price_dsp ); ?></strong>
 								<?php if ( ! empty( $start_price['unit'] ) ) : ?>
 									<span class="tc-trn-price-unit"><?php echo esc_html( $start_price['unit'] ); ?></span>
 								<?php endif; ?>
@@ -897,7 +905,7 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 
 				<div class="tc-trn-s5-price">
 					<?php if ( ! empty( $start_price['price'] ) ) : ?>
-						<strong class="tc-trn-price-value"><?php echo esc_html( $start_price['price'] ); ?></strong>
+						<strong class="tc-trn-price-value" title="<?php echo esc_attr( $start_price_raw ); ?>" aria-label="<?php echo esc_attr( $start_price_raw ); ?>"><?php echo esc_html( $start_price_dsp ); ?></strong>
 						<?php if ( ! empty( $start_price['unit'] ) ) : ?>
 							<span class="tc-trn-price-unit"><?php echo esc_html( $start_price['unit'] ); ?></span>
 						<?php endif; ?>
@@ -1002,7 +1010,7 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 						<span class="tc-trn-price-label"><?php esc_html_e( 'Mulai dari', 'travel-core' ); ?></span>
 						<div class="tc-trn-price-amount">
 							<?php if ( ! empty( $start_price['price'] ) ) : ?>
-								<strong class="tc-trn-price-value"><?php echo esc_html( $start_price['price'] ); ?></strong>
+								<strong class="tc-trn-price-value" title="<?php echo esc_attr( $start_price_raw ); ?>" aria-label="<?php echo esc_attr( $start_price_raw ); ?>"><?php echo esc_html( $start_price_dsp ); ?></strong>
 								<?php if ( ! empty( $start_price['unit'] ) ) : ?>
 									<span class="tc-trn-price-unit"><?php echo esc_html( $start_price['unit'] ); ?></span>
 								<?php endif; ?>
@@ -1083,7 +1091,7 @@ function travel_core_render_transport_card( $post_id, $args = array() ) {
 
 					<div class="tc-trn-overlay-price-row">
 						<?php if ( ! empty( $start_price['price'] ) ) : ?>
-							<strong class="tc-trn-price-value"><?php echo esc_html( $start_price['price'] ); ?></strong>
+							<strong class="tc-trn-price-value" title="<?php echo esc_attr( $start_price_raw ); ?>" aria-label="<?php echo esc_attr( $start_price_raw ); ?>"><?php echo esc_html( $start_price_dsp ); ?></strong>
 							<?php if ( ! empty( $start_price['unit'] ) ) : ?>
 								<span class="tc-trn-price-unit"><?php echo esc_html( $start_price['unit'] ); ?></span>
 							<?php endif; ?>
