@@ -1,3 +1,4 @@
+# Secrets — ATURAN KERAS: .env dilarang masuk commit & rilis GitHub
 # Build & Release artifacts (upload to GitHub Releases instead)
 /dist/
 /releases/
@@ -20,3 +21,5 @@ scratch/
 .DS_Store
 Thumbs.db
 desktop.ini
+!.env.example
+.deploy.env
