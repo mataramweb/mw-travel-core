@@ -70,7 +70,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_content',
 			array(
-				'label' => __( 'Pengaturan Kategori Destinasi', 'travel-core' ),
+				'label' => __( 'Kategori & Query', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -78,12 +78,12 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_style',
 			array(
-				'label'   => __( 'Desain Kartu Kategori', 'travel-core' ),
+				'label'   => __( 'Card Skin', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'style-1',
 				'options' => array(
-					'style-1' => __( 'Style 1: Destination Overlay Card', 'travel-core' ),
-					'style-2' => __( 'Style 2: Clean Boxed Card', 'travel-core' ),
+					'style-1' => __( 'Style 1: Overlay', 'travel-core' ),
+					'style-2' => __( 'Style 2: Boxed', 'travel-core' ),
 				),
 			)
 		);
@@ -91,7 +91,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'columns',
 			array(
-				'label'   => __( 'Jumlah Kolom (Desktop)', 'travel-core' ),
+				'label'   => __( 'Kolom', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => '4',
 				'options' => array(
@@ -105,7 +105,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'number',
 			array(
-				'label'   => __( 'Jumlah Maksimal Kategori', 'travel-core' ),
+				'label'   => __( 'Max Kategori', 'travel-core' ),
 				'type'    => Controls_Manager::NUMBER,
 				'default' => 8,
 				'min'     => 1,
@@ -116,7 +116,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'orderby',
 			array(
-				'label'   => __( 'Urutkan Berdasarkan', 'travel-core' ),
+				'label'   => __( 'Order By', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'name',
 				'options' => array(
@@ -130,12 +130,12 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'order',
 			array(
-				'label'   => __( 'Arah Urutan', 'travel-core' ),
+				'label'   => __( 'Order', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'ASC',
 				'options' => array(
-					'ASC'  => __( 'Menaik (A-Z / Terkecil)', 'travel-core' ),
-					'DESC' => __( 'Menurun (Z-A / Terbanyak)', 'travel-core' ),
+					'ASC'  => __( 'ASC (A–Z)', 'travel-core' ),
+					'DESC' => __( 'DESC (Z–A)', 'travel-core' ),
 				),
 			)
 		);
@@ -143,7 +143,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'hide_empty',
 			array(
-				'label'        => __( 'Sembunyikan Kategori Kosong', 'travel-core' ),
+				'label'        => __( 'Hide Empty', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -155,7 +155,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_count',
 			array(
-				'label'        => __( 'Tampilkan Badge Jumlah Paket', 'travel-core' ),
+				'label'        => __( 'Show Count Badge', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -167,7 +167,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'count_suffix',
 			array(
-				'label'     => __( 'Label Satuan Jumlah', 'travel-core' ),
+				'label'     => __( 'Count Unit', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Paket Tour', 'travel-core' ),
 				'condition' => array(
@@ -179,7 +179,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_description',
 			array(
-				'label'        => __( 'Tampilkan Deskripsi Singkat', 'travel-core' ),
+				'label'        => __( 'Show Desc', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -191,7 +191,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'explore_text',
 			array(
-				'label'       => __( 'Teks Tautan Jelajahi', 'travel-core' ),
+				'label'       => __( 'Link Text', 'travel-core' ),
 				'type'        => Controls_Manager::TEXT,
 				'default'     => __( 'Jelajahi Paket', 'travel-core' ),
 				'placeholder' => __( 'Kosongkan untuk menyembunyikan', 'travel-core' ),
@@ -204,7 +204,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style',
 			array(
-				'label' => __( 'Gaya Kartu Kategori', 'travel-core' ),
+				'label' => __( 'Card Style', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -212,7 +212,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'card_height',
 			array(
-				'label'      => __( 'Tinggi Kartu (px)', 'travel-core' ),
+				'label'      => __( 'Card Height (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -233,7 +233,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'image_height',
 			array(
-				'label'      => __( 'Tinggi Gambar (px)', 'travel-core' ),
+				'label'      => __( 'Image Height (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -254,12 +254,12 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'image_position',
 			array(
-				'label'     => __( 'Posisi Fokus Gambar (Cover)', 'travel-core' ),
+				'label'     => __( 'Image Focus', 'travel-core' ),
 				'type'      => Controls_Manager::SELECT,
 				'default'   => 'center center',
 				'options'   => array(
-					'center center' => __( 'Tengah (Default)', 'travel-core' ),
-					'center top'    => __( 'Atas (Cocok untuk Potret)', 'travel-core' ),
+					'center center' => __( 'Center', 'travel-core' ),
+					'center top'    => __( 'Top', 'travel-core' ),
 					'center bottom' => __( 'Bawah', 'travel-core' ),
 					'left center'   => __( 'Kiri', 'travel-core' ),
 					'right center'  => __( 'Kanan', 'travel-core' ),
@@ -273,7 +273,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'card_gap',
 			array(
-				'label'      => __( 'Jarak Antar Kartu (px)', 'travel-core' ),
+				'label'      => __( 'Card Gap (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -303,7 +303,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_top',
 			array(
-				'label'      => __( 'Jarak Atas Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Top (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -321,7 +321,7 @@ class Tour_Categories_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_bottom',
 			array(
-				'label'      => __( 'Jarak Bawah Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Bottom (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(

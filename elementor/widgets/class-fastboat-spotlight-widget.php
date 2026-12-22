@@ -45,7 +45,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 	 */
 	private function get_fastboat_options() {
 		$options = array(
-			'0' => __( 'Otomatis (Kapal Terbaru / Post Saat Ini)', 'travel-core' ),
+			'0' => __( 'Auto (Terbaru)', 'travel-core' ),
 		);
 		$posts = get_posts(
 			array(
@@ -66,7 +66,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_content',
 			array(
-				'label' => __( 'Pilih Kapal & Model Tampilan', 'travel-core' ),
+				'label' => __( 'Fastboat & Layout', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -74,7 +74,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'fastboat_id',
 			array(
-				'label'   => __( 'Pilih Armada Fastboat', 'travel-core' ),
+				'label'   => __( 'Pilih Kapal', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => '0',
 				'options' => $this->get_fastboat_options(),
@@ -84,13 +84,13 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'layout_model',
 			array(
-				'label'   => __( 'Model Layout Showcase', 'travel-core' ),
+				'label'   => __( 'Layout', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'model-1',
 				'options' => array(
-					'model-1' => __( 'Model 1: Split Showcase (Foto & Galeri + Deskripsi & Spec Grid)', 'travel-core' ),
-					'model-2' => __( 'Model 2: Marine Spec Sheet (Tabel Spesifikasi + Tab Deskripsi/Fasilitas)', 'travel-core' ),
-					'model-3' => __( 'Model 3: Editorial Feature Card (Highlight Kapal + CTA)', 'travel-core' ),
+					'model-1' => __( 'Model 1: Split', 'travel-core' ),
+					'model-2' => __( 'Model 2: Spec Sheet', 'travel-core' ),
+					'model-3' => __( 'Model 3: Feature Card', 'travel-core' ),
 				),
 			)
 		);
@@ -102,9 +102,9 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'auto',
 				'options' => array(
-					'auto'  => __( 'Ringkasan + Deskripsi Utama', 'travel-core' ),
-					'short' => __( 'Hanya Deskripsi Singkat', 'travel-core' ),
-					'full'  => __( 'Deskripsi Lengkap (Editor Utama)', 'travel-core' ),
+					'auto'  => __( 'Excerpt + Full', 'travel-core' ),
+					'short' => __( 'Excerpt Only', 'travel-core' ),
+					'full'  => __( 'Full Desc', 'travel-core' ),
 				),
 			)
 		);
@@ -112,7 +112,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'show_gallery',
 			array(
-				'label'        => __( 'Tampilkan Galeri Mini', 'travel-core' ),
+				'label'        => __( 'Show Gallery', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -122,7 +122,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'show_specs',
 			array(
-				'label'        => __( 'Tampilkan Spesifikasi Teknis', 'travel-core' ),
+				'label'        => __( 'Show Tech Specs', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -132,7 +132,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'show_facilities',
 			array(
-				'label'        => __( 'Tampilkan Fasilitas & Jadwal', 'travel-core' ),
+				'label'        => __( 'Show Facilities', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -142,7 +142,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_text',
 			array(
-				'label'   => __( 'Teks Tombol WhatsApp', 'travel-core' ),
+				'label'   => __( 'Text WhatsApp', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Booking Tiket via WhatsApp', 'travel-core' ),
 			)
@@ -151,7 +151,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'detail_text',
 			array(
-				'label'   => __( 'Teks Tombol Detail Lengkap', 'travel-core' ),
+				'label'   => __( 'Text Detail', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Lihat Halaman Kapal', 'travel-core' ),
 			)
@@ -163,7 +163,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style',
 			array(
-				'label' => __( 'Gaya & Warna Showcase', 'travel-core' ),
+				'label' => __( 'Showcase Style', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -171,7 +171,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'box_bg_color',
 			array(
-				'label'     => __( 'Warna Background Container', 'travel-core' ),
+				'label'     => __( 'Container BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-spotlight' => 'background-color: {{VALUE}};',
@@ -182,7 +182,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'heading_color',
 			array(
-				'label'     => __( 'Warna Judul Kapal', 'travel-core' ),
+				'label'     => __( 'Title Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-spot-title' => 'color: {{VALUE}};',
@@ -193,7 +193,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'price_color',
 			array(
-				'label'     => __( 'Warna Harga', 'travel-core' ),
+				'label'     => __( 'Price Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-price-value' => 'color: {{VALUE}};',
@@ -204,7 +204,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'spec_bg_color',
 			array(
-				'label'     => __( 'Background Item Spesifikasi', 'travel-core' ),
+				'label'     => __( 'Spec Item BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-spec-card' => 'background-color: {{VALUE}};',
@@ -215,7 +215,7 @@ class Fastboat_Spotlight_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_btn_color',
 			array(
-				'label'     => __( 'Warna Tombol WhatsApp', 'travel-core' ),
+				'label'     => __( 'WA Button Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-btn-wa' => 'background-color: {{VALUE}}; border-color: {{VALUE}};',

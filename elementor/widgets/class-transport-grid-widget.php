@@ -71,7 +71,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_layout',
 			array(
-				'label' => __( 'Gaya Kartu & Layout Grid', 'travel-core' ),
+				'label' => __( 'Card & Layout', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -79,18 +79,18 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_style',
 			array(
-				'label'   => __( 'Desain Kartu (Card Skin)', 'travel-core' ),
+				'label'   => __( 'Card Skin', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'default',
 				'options' => array(
-					'default' => __( 'Default (Ikuti Pengaturan Arsip Transport Travel Core)', 'travel-core' ),
-					'style-1' => __( 'Style 1: Akordeon Spesifikasi (Accordion)', 'travel-core' ),
-					'style-2' => __( 'Style 2: Tab Harga & Fasilitas (Showroom)', 'travel-core' ),
-					'style-3' => __( 'Style 3: Harga Langsung (Direct Pricing)', 'travel-core' ),
-					'style-4' => __( 'Style 4: Simple Clean + Popup Detail', 'travel-core' ),
-					'style-5' => __( 'Style 5: Compact Quick-View + Popup Detail', 'travel-core' ),
-					'style-6' => __( 'Style 6: Daftar Horizontal OTA + Popup Detail', 'travel-core' ),
-					'style-7' => __( 'Style 7: Visual Overlay + Popup Detail', 'travel-core' ),
+					'default' => __( 'Default', 'travel-core' ),
+					'style-1' => __( 'Style 1: Accordion', 'travel-core' ),
+					'style-2' => __( 'Style 2: Showroom', 'travel-core' ),
+					'style-3' => __( 'Style 3: Direct Price', 'travel-core' ),
+					'style-4' => __( 'Style 4: Simple Clean', 'travel-core' ),
+					'style-5' => __( 'Style 5: Compact', 'travel-core' ),
+					'style-6' => __( 'Style 6: Horizontal', 'travel-core' ),
+					'style-7' => __( 'Style 7: Overlay', 'travel-core' ),
 				),
 			)
 		);
@@ -98,12 +98,12 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'layout_mode',
 			array(
-				'label'   => __( 'Mode Tampilan', 'travel-core' ),
+				'label'   => __( 'Mode', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'grid',
 				'options' => array(
 					'grid'   => __( 'Grid (default)', 'travel-core' ),
-					'slider' => __( 'Slider / Carousel Horizontal', 'travel-core' ),
+					'slider' => __( 'Slider', 'travel-core' ),
 				),
 			)
 		);
@@ -111,14 +111,14 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'columns',
 			array(
-				'label'   => __( 'Jumlah Kolom / Slide Tampil (Desktop)', 'travel-core' ),
+				'label'   => __( 'Kolom', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => '3',
 				'options' => array(
-					'1' => __( '1 Kolom / Slide', 'travel-core' ),
-					'2' => __( '2 Kolom / Slide', 'travel-core' ),
-					'3' => __( '3 Kolom / Slide', 'travel-core' ),
-					'4' => __( '4 Kolom / Slide', 'travel-core' ),
+					'1' => __( '1 Kolom', 'travel-core' ),
+					'2' => __( '2 Kolom', 'travel-core' ),
+					'3' => __( '3 Kolom', 'travel-core' ),
+					'4' => __( '4 Kolom', 'travel-core' ),
 				),
 			)
 		);
@@ -126,7 +126,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_arrows',
 			array(
-				'label'        => __( 'Tampilkan Panah Navigasi', 'travel-core' ),
+				'label'        => __( 'Show Arrows', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -139,7 +139,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_dots',
 			array(
-				'label'        => __( 'Tampilkan Dot Navigasi', 'travel-core' ),
+				'label'        => __( 'Show Dots', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -165,7 +165,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_autoplay_speed',
 			array(
-				'label'     => __( 'Jeda Autoplay (ms)', 'travel-core' ),
+				'label'     => __( 'Autoplay (ms)', 'travel-core' ),
 				'type'      => Controls_Manager::NUMBER,
 				'default'   => 5000,
 				'min'       => 2000,
@@ -181,7 +181,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_loop',
 			array(
-				'label'        => __( 'Loop (Kembali ke Slide Pertama)', 'travel-core' ),
+				'label'        => __( 'Loop', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -194,7 +194,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'open_first_accordion',
 			array(
-				'label'        => __( 'Buka Accordion "Harga" Secara Default', 'travel-core' ),
+				'label'        => __( 'Auto-Open Harga', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -209,7 +209,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_text',
 			array(
-				'label'   => __( 'Teks Tombol WhatsApp', 'travel-core' ),
+				'label'   => __( 'Text WhatsApp', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Sewa via WhatsApp', 'travel-core' ),
 			)
@@ -218,7 +218,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_detail_btn',
 			array(
-				'label'        => __( 'Tampilkan Tombol Detail Unit', 'travel-core' ),
+				'label'        => __( 'Show Detail Unit', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -230,7 +230,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'short_price',
 			array(
-				'label'        => __( 'Ringkas Harga (1,5Jt / 750rb)', 'travel-core' ),
+				'label'        => __( 'Ringkas Harga', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -242,7 +242,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'detail_text',
 			array(
-				'label'     => __( 'Teks Tombol Detail', 'travel-core' ),
+				'label'     => __( 'Text Tombol', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Detail Unit', 'travel-core' ),
 				'condition' => array(
@@ -254,13 +254,13 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'detail_action',
 			array(
-				'label'   => __( 'Aksi Klik Detail / Kartu', 'travel-core' ),
+				'label'   => __( 'Aksi', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'auto',
 				'options' => array(
-					'auto'      => __( 'Otomatis (Popup untuk Style 4–7, Halaman untuk Style 1–3)', 'travel-core' ),
-					'popup'     => __( 'Selalu Buka Popup Detail (Quick View)', 'travel-core' ),
-					'permalink' => __( 'Buka Halaman Detail Unit', 'travel-core' ),
+					'auto'      => __( 'Auto (Popup / Page)', 'travel-core' ),
+					'popup'     => __( 'Popup', 'travel-core' ),
+					'permalink' => __( 'Detail Page', 'travel-core' ),
 				),
 			)
 		);
@@ -271,7 +271,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_query',
 			array(
-				'label' => __( 'Query Unit Transport', 'travel-core' ),
+				'label' => __( 'Query Transport', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -279,7 +279,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'posts_per_page',
 			array(
-				'label'   => __( 'Jumlah Unit Ditampilkan', 'travel-core' ),
+				'label'   => __( 'Jumlah Unit', 'travel-core' ),
 				'type'    => Controls_Manager::NUMBER,
 				'default' => 6,
 				'min'     => 1,
@@ -290,11 +290,11 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'orderby',
 			array(
-				'label'   => __( 'Urutkan Berdasarkan (Order By)', 'travel-core' ),
+				'label'   => __( 'Order By', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'date',
 				'options' => array(
-					'date'       => __( 'Tanggal Publikasi', 'travel-core' ),
+					'date'       => __( 'Tanggal', 'travel-core' ),
 					'title'      => __( 'Nama Kendaraan', 'travel-core' ),
 					'menu_order' => __( 'Menu Order', 'travel-core' ),
 					'rand'       => __( 'Acak (Random)', 'travel-core' ),
@@ -305,12 +305,12 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'order',
 			array(
-				'label'   => __( 'Arah Urutan (Order)', 'travel-core' ),
+				'label'   => __( 'Order', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'DESC',
 				'options' => array(
-					'DESC' => __( 'Terbaru / Menurun (DESC)', 'travel-core' ),
-					'ASC'  => __( 'Terlama / Menaik (ASC)', 'travel-core' ),
+					'DESC' => __( 'DESC (Terbaru)', 'travel-core' ),
+					'ASC'  => __( 'ASC (Terlama)', 'travel-core' ),
 				),
 			)
 		);
@@ -331,7 +331,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style_cards',
 			array(
-				'label' => __( 'Desain & Warna Kartu', 'travel-core' ),
+				'label' => __( 'Card Style', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -339,7 +339,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_bg_color',
 			array(
-				'label'     => __( 'Warna Background Kartu', 'travel-core' ),
+				'label'     => __( 'Card BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-trn-card' => 'background-color: {{VALUE}};',
@@ -350,7 +350,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'title_color',
 			array(
-				'label'     => __( 'Warna Nama Kendaraan', 'travel-core' ),
+				'label'     => __( 'Title Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-trn-title a' => 'color: {{VALUE}};',
@@ -361,7 +361,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'price_color',
 			array(
-				'label'     => __( 'Warna Harga Mulai Dari', 'travel-core' ),
+				'label'     => __( 'Price Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-trn-price-value' => 'color: {{VALUE}};',
@@ -372,7 +372,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'spec_pill_bg',
 			array(
-				'label'     => __( 'Background Pill Spesifikasi (Seat/CC/MTAT)', 'travel-core' ),
+				'label'     => __( 'Spec Pill BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-trn-spec-pill' => 'background-color: {{VALUE}};',
@@ -383,7 +383,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_btn_bg',
 			array(
-				'label'     => __( 'Warna Tombol WhatsApp', 'travel-core' ),
+				'label'     => __( 'WA Button Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-btn-wa' => 'background-color: {{VALUE}}; border-color: {{VALUE}};',
@@ -394,7 +394,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_top',
 			array(
-				'label'      => __( 'Jarak Atas Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Top (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -412,7 +412,7 @@ class Transport_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_bottom',
 			array(
-				'label'      => __( 'Jarak Bawah Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Bottom (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(

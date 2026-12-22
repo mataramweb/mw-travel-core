@@ -53,7 +53,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_layout',
 			array(
-				'label' => __( 'Model Perbandingan & Query', 'travel-core' ),
+				'label' => __( 'Layout & Query', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -61,12 +61,12 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'display_model',
 			array(
-				'label'   => __( 'Model Tampilan', 'travel-core' ),
+				'label'   => __( 'Mode', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'table',
 				'options' => array(
-					'table' => __( 'Model 1: Tabel Perbandingan Horizontal', 'travel-core' ),
-					'cards' => __( 'Model 2: Kolom Perbandingan Berdampingan', 'travel-core' ),
+					'table' => __( 'Model 1: Table', 'travel-core' ),
+					'cards' => __( 'Model 2: Columns', 'travel-core' ),
 				),
 			)
 		);
@@ -84,7 +84,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'posts_per_page',
 			array(
-				'label'   => __( 'Jumlah Kapal Dibandingkan', 'travel-core' ),
+				'label'   => __( 'Jumlah Kapal', 'travel-core' ),
 				'type'    => Controls_Manager::NUMBER,
 				'default' => 4,
 				'min'     => 2,
@@ -95,13 +95,13 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'orderby',
 			array(
-				'label'   => __( 'Urutkan Berdasarkan', 'travel-core' ),
+				'label'   => __( 'Order By', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'menu_order',
 				'options' => array(
 					'menu_order' => __( 'Menu Order', 'travel-core' ),
 					'title'      => __( 'Nama Kapal', 'travel-core' ),
-					'date'       => __( 'Tanggal Publikasi', 'travel-core' ),
+					'date'       => __( 'Tanggal', 'travel-core' ),
 				),
 			)
 		);
@@ -109,7 +109,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_text',
 			array(
-				'label'   => __( 'Teks Tombol Booking', 'travel-core' ),
+				'label'   => __( 'Text Booking', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Booking', 'travel-core' ),
 			)
@@ -121,7 +121,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_columns',
 			array(
-				'label' => __( 'Kolom Spesifikasi Ditampilkan', 'travel-core' ),
+				'label' => __( 'Visible Specs', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -153,7 +153,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style',
 			array(
-				'label' => __( 'Warna & Gaya Tabel', 'travel-core' ),
+				'label' => __( 'Table Style', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -161,7 +161,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'header_bg',
 			array(
-				'label'     => __( 'Background Header Tabel', 'travel-core' ),
+				'label'     => __( 'Header BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-cmp-table thead th' => 'background-color: {{VALUE}};',
@@ -172,7 +172,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'header_color',
 			array(
-				'label'     => __( 'Warna Teks Header', 'travel-core' ),
+				'label'     => __( 'Header Text', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-cmp-table thead th' => 'color: {{VALUE}};',
@@ -183,7 +183,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'price_color',
 			array(
-				'label'     => __( 'Warna Harga', 'travel-core' ),
+				'label'     => __( 'Price Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-price-value' => 'color: {{VALUE}};',
@@ -194,7 +194,7 @@ class Fastboat_Comparison_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_btn_color',
 			array(
-				'label'     => __( 'Warna Tombol WhatsApp', 'travel-core' ),
+				'label'     => __( 'WA Button Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-btn-wa' => 'background-color: {{VALUE}}; border-color: {{VALUE}};',

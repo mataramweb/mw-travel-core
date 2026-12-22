@@ -63,7 +63,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_layout',
 			array(
-				'label' => __( 'Model Kartu & Layout', 'travel-core' ),
+				'label' => __( 'Card & Layout', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -71,15 +71,15 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_style',
 			array(
-				'label'   => __( 'Desain Kartu (Card Skin)', 'travel-core' ),
+				'label'   => __( 'Card Skin', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'style-1',
 				'options' => array(
-					'style-1' => __( 'Style 1: Modern Maritime (Spec Grid + Deskripsi)', 'travel-core' ),
-					'style-2' => __( 'Style 2: Tabbed Showroom (Spesifikasi / Deskripsi / Fasilitas)', 'travel-core' ),
-					'style-3' => __( 'Style 3: Horizontal OTA List', 'travel-core' ),
-					'style-4' => __( 'Style 4: Visual Overlay Showcase', 'travel-core' ),
-					'style-5' => __( 'Style 5: Compact Quick-Book', 'travel-core' ),
+					'style-1' => __( 'Style 1: Maritime', 'travel-core' ),
+					'style-2' => __( 'Style 2: Showroom', 'travel-core' ),
+					'style-3' => __( 'Style 3: Horizontal', 'travel-core' ),
+					'style-4' => __( 'Style 4: Overlay', 'travel-core' ),
+					'style-5' => __( 'Style 5: Compact', 'travel-core' ),
 				),
 			)
 		);
@@ -87,12 +87,12 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'layout_mode',
 			array(
-				'label'   => __( 'Mode Tampilan', 'travel-core' ),
+				'label'   => __( 'Mode', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'grid',
 				'options' => array(
 					'grid'   => __( 'Grid', 'travel-core' ),
-					'slider' => __( 'Slider / Carousel Horizontal', 'travel-core' ),
+					'slider' => __( 'Slider', 'travel-core' ),
 				),
 			)
 		);
@@ -100,7 +100,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'columns',
 			array(
-				'label'   => __( 'Jumlah Kolom / Slide (Desktop)', 'travel-core' ),
+				'label'   => __( 'Kolom', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => '3',
 				'options' => array(
@@ -115,7 +115,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_route_tabs',
 			array(
-				'label'        => __( 'Tampilkan Tab Filter Rute', 'travel-core' ),
+				'label'        => __( 'Show Route Filter', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'no',
@@ -128,7 +128,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_arrows',
 			array(
-				'label'        => __( 'Panah Navigasi Slider', 'travel-core' ),
+				'label'        => __( 'Show Arrows', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -139,7 +139,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_dots',
 			array(
-				'label'        => __( 'Dot Navigasi Slider', 'travel-core' ),
+				'label'        => __( 'Show Dots', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -161,7 +161,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_autoplay_speed',
 			array(
-				'label'     => __( 'Jeda Autoplay (ms)', 'travel-core' ),
+				'label'     => __( 'Autoplay (ms)', 'travel-core' ),
 				'type'      => Controls_Manager::NUMBER,
 				'default'   => 5000,
 				'min'       => 2000,
@@ -177,7 +177,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_loop',
 			array(
-				'label'        => __( 'Loop Slider', 'travel-core' ),
+				'label'        => __( 'Loop', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -191,7 +191,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_elements',
 			array(
-				'label' => __( 'Elemen Kartu & Tombol', 'travel-core' ),
+				'label' => __( 'Card Elements', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -199,7 +199,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_description',
 			array(
-				'label'        => __( 'Tampilkan Deskripsi Singkat', 'travel-core' ),
+				'label'        => __( 'Show Desc', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -209,7 +209,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_specs',
 			array(
-				'label'        => __( 'Tampilkan Spesifikasi Kapal', 'travel-core' ),
+				'label'        => __( 'Show Specs', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -219,7 +219,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_price',
 			array(
-				'label'        => __( 'Tampilkan Harga Tiket', 'travel-core' ),
+				'label'        => __( 'Show Price', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -229,7 +229,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'short_price',
 			array(
-				'label'        => __( 'Ringkas Harga (1,5Jt / 750rb)', 'travel-core' ),
+				'label'        => __( 'Ringkas Harga', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -242,7 +242,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_detail_btn',
 			array(
-				'label'        => __( 'Tampilkan Tombol Detail Kapal', 'travel-core' ),
+				'label'        => __( 'Show Detail', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -252,7 +252,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'detail_text',
 			array(
-				'label'     => __( 'Teks Tombol Detail', 'travel-core' ),
+				'label'     => __( 'Text Tombol', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Detail Kapal', 'travel-core' ),
 				'condition' => array( 'show_detail_btn' => 'yes' ),
@@ -262,7 +262,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_text',
 			array(
-				'label'   => __( 'Teks Tombol WhatsApp', 'travel-core' ),
+				'label'   => __( 'Text WhatsApp', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Booking WA', 'travel-core' ),
 			)
@@ -274,7 +274,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_query',
 			array(
-				'label' => __( 'Query Armada Fastboat', 'travel-core' ),
+				'label' => __( 'Query Fastboat', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -282,7 +282,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'route_slug',
 			array(
-				'label'   => __( 'Filter Rute Fastboat', 'travel-core' ),
+				'label'   => __( 'Filter Rute', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => '',
 				'options' => $this->get_route_options(),
@@ -292,7 +292,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'posts_per_page',
 			array(
-				'label'   => __( 'Jumlah Kapal Ditampilkan', 'travel-core' ),
+				'label'   => __( 'Jumlah Kapal', 'travel-core' ),
 				'type'    => Controls_Manager::NUMBER,
 				'default' => 6,
 				'min'     => 1,
@@ -303,12 +303,12 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'orderby',
 			array(
-				'label'   => __( 'Urutkan Berdasarkan', 'travel-core' ),
+				'label'   => __( 'Order By', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'menu_order',
 				'options' => array(
 					'menu_order' => __( 'Menu Order', 'travel-core' ),
-					'date'       => __( 'Tanggal Publikasi', 'travel-core' ),
+					'date'       => __( 'Tanggal', 'travel-core' ),
 					'title'      => __( 'Nama Kapal', 'travel-core' ),
 					'rand'       => __( 'Acak (Random)', 'travel-core' ),
 				),
@@ -318,7 +318,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'order',
 			array(
-				'label'   => __( 'Arah Urutan', 'travel-core' ),
+				'label'   => __( 'Order', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'ASC',
 				'options' => array(
@@ -344,7 +344,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style',
 			array(
-				'label' => __( 'Gaya & Warna Kartu', 'travel-core' ),
+				'label' => __( 'Card Style', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -352,7 +352,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_bg_color',
 			array(
-				'label'     => __( 'Warna Background Kartu', 'travel-core' ),
+				'label'     => __( 'Card BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-card' => 'background-color: {{VALUE}};',
@@ -363,7 +363,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'title_color',
 			array(
-				'label'     => __( 'Warna Judul Kapal', 'travel-core' ),
+				'label'     => __( 'Title Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-title a' => 'color: {{VALUE}};',
@@ -374,7 +374,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'price_color',
 			array(
-				'label'     => __( 'Warna Harga Tiket', 'travel-core' ),
+				'label'     => __( 'Price Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-price-value' => 'color: {{VALUE}};',
@@ -385,7 +385,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'spec_tile_bg',
 			array(
-				'label'     => __( 'Background Kotak Spesifikasi', 'travel-core' ),
+				'label'     => __( 'Spec Box BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-fb-spec-tile, {{WRAPPER}} .tc-fb-spec-chip' => 'background-color: {{VALUE}};',
@@ -396,7 +396,7 @@ class Fastboat_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_btn_bg',
 			array(
-				'label'     => __( 'Warna Tombol WhatsApp', 'travel-core' ),
+				'label'     => __( 'WA Button Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-btn-wa' => 'background-color: {{VALUE}}; border-color: {{VALUE}};',

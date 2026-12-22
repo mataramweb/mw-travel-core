@@ -73,7 +73,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_mode_layout',
 			array(
-				'label' => __( 'Mode & Layout Pencarian', 'travel-core' ),
+				'label' => __( 'Search Layout', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -81,13 +81,13 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'search_mode',
 			array(
-				'label'   => __( 'Mode Pencarian', 'travel-core' ),
+				'label'   => __( 'Search Mode', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'dual',
 				'options' => array(
-					'dual'      => __( 'Mode 1: Dual-Tab OTA Search Bar (Tour + Transport)', 'travel-core' ),
-					'packages'  => __( 'Mode 2: Tour Packages Search Only', 'travel-core' ),
-					'transport' => __( 'Mode 3: Transport / Car Rental Search Only', 'travel-core' ),
+					'dual'      => __( 'Dual Tab (Tour + Car)', 'travel-core' ),
+					'packages'  => __( 'Tour Only', 'travel-core' ),
+					'transport' => __( 'Transport Only', 'travel-core' ),
 				),
 			)
 		);
@@ -95,13 +95,13 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'layout_style',
 			array(
-				'label'   => __( 'Gaya Tampilan (Layout Style)', 'travel-core' ),
+				'label'   => __( 'Layout Style', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'style-1',
 				'options' => array(
-					'style-1' => __( 'Style 1: Horizontal Floating Bar', 'travel-core' ),
-					'style-2' => __( 'Style 2: Glassmorphism Hero Card', 'travel-core' ),
-					'style-3' => __( 'Style 3: Vertical Sidebar Filter Box', 'travel-core' ),
+					'style-1' => __( 'Style 1: Floating Bar', 'travel-core' ),
+					'style-2' => __( 'Style 2: Glass Card', 'travel-core' ),
+					'style-3' => __( 'Style 3: Vertical', 'travel-core' ),
 				),
 			)
 		);
@@ -109,7 +109,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'active_tab',
 			array(
-				'label'     => __( 'Tab Aktif Default', 'travel-core' ),
+				'label'     => __( 'Default Tab', 'travel-core' ),
 				'type'      => Controls_Manager::SELECT,
 				'default'   => 'packages',
 				'options'   => array(
@@ -125,7 +125,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tab_tour_label',
 			array(
-				'label'     => __( 'Label Tab Paket Tour', 'travel-core' ),
+				'label'     => __( 'Tab Tour', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( '🏝️ Cari Paket Tour', 'travel-core' ),
 				'condition' => array(
@@ -137,7 +137,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tab_transport_label',
 			array(
-				'label'     => __( 'Label Tab Sewa Mobil', 'travel-core' ),
+				'label'     => __( 'Tab Transport', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( '🚗 Cari Sewa Mobil', 'travel-core' ),
 				'condition' => array(
@@ -152,7 +152,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_tour_fields',
 			array(
-				'label'     => __( 'Field Pencarian Paket Tour', 'travel-core' ),
+				'label'     => __( 'Fields: Tour', 'travel-core' ),
 				'tab'       => Controls_Manager::TAB_CONTENT,
 				'condition' => array(
 					'search_mode' => array( 'dual', 'packages' ),
@@ -163,7 +163,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_tour_keyword',
 			array(
-				'label'        => __( 'Tampilkan Input Kata Kunci', 'travel-core' ),
+				'label'        => __( 'Show Keyword', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -175,7 +175,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tour_keyword_label',
 			array(
-				'label'     => __( 'Label Kata Kunci', 'travel-core' ),
+				'label'     => __( 'Keyword Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Kata Kunci', 'travel-core' ),
 				'condition' => array(
@@ -187,7 +187,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tour_keyword_placeholder',
 			array(
-				'label'     => __( 'Placeholder Kata Kunci', 'travel-core' ),
+				'label'     => __( 'Keyword Placeholder', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Mau liburan ke mana?', 'travel-core' ),
 				'condition' => array(
@@ -199,7 +199,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_tour_category',
 			array(
-				'label'        => __( 'Tampilkan Pilihan Kategori (tour-categories)', 'travel-core' ),
+				'label'        => __( 'Show Kategori', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -211,7 +211,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tour_category_label',
 			array(
-				'label'     => __( 'Label Kategori', 'travel-core' ),
+				'label'     => __( 'Kategori Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Kategori Tour', 'travel-core' ),
 				'condition' => array(
@@ -223,7 +223,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_tour_lokasi',
 			array(
-				'label'        => __( 'Tampilkan Pilihan Lokasi (Meta: lokasi)', 'travel-core' ),
+				'label'        => __( 'Show Lokasi', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -235,7 +235,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tour_lokasi_label',
 			array(
-				'label'     => __( 'Label Lokasi', 'travel-core' ),
+				'label'     => __( 'Lokasi Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Destinasi / Lokasi', 'travel-core' ),
 				'condition' => array(
@@ -247,7 +247,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_tour_durasi',
 			array(
-				'label'        => __( 'Tampilkan Pilihan Durasi (Meta: durasi)', 'travel-core' ),
+				'label'        => __( 'Show Durasi', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -259,7 +259,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tour_durasi_label',
 			array(
-				'label'     => __( 'Label Durasi', 'travel-core' ),
+				'label'     => __( 'Durasi Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Durasi Tour', 'travel-core' ),
 				'condition' => array(
@@ -271,7 +271,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tour_btn_text',
 			array(
-				'label'   => __( 'Teks Tombol Submit Tour', 'travel-core' ),
+				'label'   => __( 'Submit Text', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Cari Paket', 'travel-core' ),
 			)
@@ -283,7 +283,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_transport_fields',
 			array(
-				'label'     => __( 'Field Pencarian Transport / Mobil', 'travel-core' ),
+				'label'     => __( 'Fields: Transport', 'travel-core' ),
 				'tab'       => Controls_Manager::TAB_CONTENT,
 				'condition' => array(
 					'search_mode' => array( 'dual', 'transport' ),
@@ -294,7 +294,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_trn_keyword',
 			array(
-				'label'        => __( 'Tampilkan Input Nama Kendaraan', 'travel-core' ),
+				'label'        => __( 'Show Kendaraan', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -306,7 +306,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'trn_keyword_label',
 			array(
-				'label'     => __( 'Label Nama Kendaraan', 'travel-core' ),
+				'label'     => __( 'Kendaraan Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Nama Kendaraan', 'travel-core' ),
 				'condition' => array(
@@ -318,7 +318,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'trn_keyword_placeholder',
 			array(
-				'label'     => __( 'Placeholder Nama Kendaraan', 'travel-core' ),
+				'label'     => __( 'Kendaraan Placeholder', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Cari nama mobil, misal: Avanza, Hiace...', 'travel-core' ),
 				'condition' => array(
@@ -330,7 +330,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_trn_seat',
 			array(
-				'label'        => __( 'Tampilkan Pilihan Kapasitas (Meta: seat)', 'travel-core' ),
+				'label'        => __( 'Show Seat', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -342,7 +342,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'trn_seat_label',
 			array(
-				'label'     => __( 'Label Kapasitas Seat', 'travel-core' ),
+				'label'     => __( 'Seat Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Kapasitas Seat', 'travel-core' ),
 				'condition' => array(
@@ -354,7 +354,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'show_trn_mtat',
 			array(
-				'label'        => __( 'Tampilkan Pilihan Transmisi (Meta: mtat)', 'travel-core' ),
+				'label'        => __( 'Show Transmisi', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -366,7 +366,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'trn_mtat_label',
 			array(
-				'label'     => __( 'Label Transmisi', 'travel-core' ),
+				'label'     => __( 'Transmisi Label', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Transmisi', 'travel-core' ),
 				'condition' => array(
@@ -378,7 +378,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'trn_btn_text',
 			array(
-				'label'   => __( 'Teks Tombol Submit Transport', 'travel-core' ),
+				'label'   => __( 'Submit Text', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Cari Mobil', 'travel-core' ),
 			)
@@ -398,7 +398,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'surface_bg_color',
 			array(
-				'label'     => __( 'Warna Background Kotak', 'travel-core' ),
+				'label'     => __( 'Box BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-box-surface' => 'background-color: {{VALUE}};',
@@ -409,7 +409,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'surface_border_radius',
 			array(
-				'label'      => __( 'Border Radius Kotak', 'travel-core' ),
+				'label'      => __( 'Box Radius', 'travel-core' ),
 				'type'       => Controls_Manager::DIMENSIONS,
 				'size_units' => array( 'px', '%' ),
 				'selectors'  => array(
@@ -429,7 +429,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_top',
 			array(
-				'label'      => __( 'Jarak Atas Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Top (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -447,7 +447,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_bottom',
 			array(
-				'label'      => __( 'Jarak Bawah Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Bottom (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -478,7 +478,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tab_active_bg',
 			array(
-				'label'     => __( 'Background Tab Aktif', 'travel-core' ),
+				'label'     => __( 'Active Tab BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-tab-btn.is-active' => 'background-color: {{VALUE}}; border-color: {{VALUE}};',
@@ -489,7 +489,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tab_active_color',
 			array(
-				'label'     => __( 'Warna Teks Tab Aktif', 'travel-core' ),
+				'label'     => __( 'Active Tab Text', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-tab-btn.is-active' => 'color: {{VALUE}};',
@@ -500,7 +500,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tab_inactive_bg',
 			array(
-				'label'     => __( 'Background Tab Non-Aktif', 'travel-core' ),
+				'label'     => __( 'Inactive Tab BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-tab-btn:not(.is-active)' => 'background-color: {{VALUE}};',
@@ -511,7 +511,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'tab_inactive_color',
 			array(
-				'label'     => __( 'Warna Teks Tab Non-Aktif', 'travel-core' ),
+				'label'     => __( 'Inactive Tab Text', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-tab-btn:not(.is-active)' => 'color: {{VALUE}};',
@@ -524,7 +524,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style_inputs_btn',
 			array(
-				'label' => __( 'Input Fields & Tombol Cari', 'travel-core' ),
+				'label' => __( 'Inputs & Button', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -532,7 +532,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'label_color',
 			array(
-				'label'     => __( 'Warna Label Field', 'travel-core' ),
+				'label'     => __( 'Field Label', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-field-label' => 'color: {{VALUE}};',
@@ -543,7 +543,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'input_bg_color',
 			array(
-				'label'     => __( 'Background Input / Select', 'travel-core' ),
+				'label'     => __( 'Input BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-control' => 'background-color: {{VALUE}};',
@@ -554,7 +554,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'input_text_color',
 			array(
-				'label'     => __( 'Warna Teks Input / Select', 'travel-core' ),
+				'label'     => __( 'Input Text', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-control' => 'color: {{VALUE}};',
@@ -565,7 +565,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'submit_btn_bg',
 			array(
-				'label'     => __( 'Warna Tombol Submit', 'travel-core' ),
+				'label'     => __( 'Submit BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-submit-btn' => 'background-color: {{VALUE}};',
@@ -576,7 +576,7 @@ class Travel_Search_Filter_Widget extends Widget_Base {
 		$this->add_control(
 			'submit_btn_text_color',
 			array(
-				'label'     => __( 'Warna Teks Tombol Submit', 'travel-core' ),
+				'label'     => __( 'Submit Text', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-search-submit-btn' => 'color: {{VALUE}};',

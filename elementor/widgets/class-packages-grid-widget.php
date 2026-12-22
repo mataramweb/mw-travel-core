@@ -92,7 +92,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_layout',
 			array(
-				'label' => __( 'Gaya Kartu & Layout Grid', 'travel-core' ),
+				'label' => __( 'Card & Layout', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -100,13 +100,13 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_style',
 			array(
-				'label'   => __( 'Desain Kartu (Card Skin)', 'travel-core' ),
+				'label'   => __( 'Card Skin', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'style-2',
 				'options' => array(
-					'style-1' => __( 'Style 1: Modern Overlay Card (Cover Card)', 'travel-core' ),
-					'style-2' => __( 'Style 2: Clean Minimalist Card', 'travel-core' ),
-					'style-3' => __( 'Style 3: Horizontal List Card', 'travel-core' ),
+					'style-1' => __( 'Style 1: Overlay', 'travel-core' ),
+					'style-2' => __( 'Style 2: Clean', 'travel-core' ),
+					'style-3' => __( 'Style 3: Horizontal', 'travel-core' ),
 				),
 			)
 		);
@@ -114,12 +114,12 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'layout_mode',
 			array(
-				'label'   => __( 'Mode Tampilan', 'travel-core' ),
+				'label'   => __( 'Mode', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'grid',
 				'options' => array(
 					'grid'   => __( 'Grid (default)', 'travel-core' ),
-					'slider' => __( 'Slider / Carousel Horizontal', 'travel-core' ),
+					'slider' => __( 'Slider', 'travel-core' ),
 				),
 			)
 		);
@@ -127,14 +127,14 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'columns',
 			array(
-				'label'   => __( 'Jumlah Kolom / Slide Tampil (Desktop)', 'travel-core' ),
+				'label'   => __( 'Kolom', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => '3',
 				'options' => array(
-					'1' => __( '1 Kolom / Slide', 'travel-core' ),
-					'2' => __( '2 Kolom / Slide', 'travel-core' ),
-					'3' => __( '3 Kolom / Slide', 'travel-core' ),
-					'4' => __( '4 Kolom / Slide', 'travel-core' ),
+					'1' => __( '1 Kolom', 'travel-core' ),
+					'2' => __( '2 Kolom', 'travel-core' ),
+					'3' => __( '3 Kolom', 'travel-core' ),
+					'4' => __( '4 Kolom', 'travel-core' ),
 				),
 			)
 		);
@@ -142,7 +142,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_arrows',
 			array(
-				'label'        => __( 'Tampilkan Panah Navigasi', 'travel-core' ),
+				'label'        => __( 'Show Arrows', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -155,7 +155,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_dots',
 			array(
-				'label'        => __( 'Tampilkan Dot Navigasi', 'travel-core' ),
+				'label'        => __( 'Show Dots', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -181,7 +181,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_autoplay_speed',
 			array(
-				'label'     => __( 'Jeda Autoplay (ms)', 'travel-core' ),
+				'label'     => __( 'Autoplay (ms)', 'travel-core' ),
 				'type'      => Controls_Manager::NUMBER,
 				'default'   => 5000,
 				'min'       => 2000,
@@ -197,7 +197,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'slider_loop',
 			array(
-				'label'        => __( 'Loop (Kembali ke Slide Pertama)', 'travel-core' ),
+				'label'        => __( 'Loop', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'return_value' => 'yes',
 				'default'      => 'yes',
@@ -210,7 +210,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_filter_tabs',
 			array(
-				'label'        => __( 'Tampilkan Filter Tab Kategori di Atas Grid', 'travel-core' ),
+				'label'        => __( 'Show Filter Tabs', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -222,7 +222,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'all_tab_label',
 			array(
-				'label'     => __( 'Label Tab "Semua"', 'travel-core' ),
+				'label'     => __( 'Tab "Semua"', 'travel-core' ),
 				'type'      => Controls_Manager::TEXT,
 				'default'   => __( 'Semua Paket', 'travel-core' ),
 				'condition' => array(
@@ -234,13 +234,13 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'button_action',
 			array(
-				'label'   => __( 'Aksi Tombol Kartu', 'travel-core' ),
+				'label'   => __( 'Aksi', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'both',
 				'options' => array(
-					'permalink' => __( 'Halaman Detail Paket (Single Page)', 'travel-core' ),
-					'whatsapp'  => __( 'Booking Langsung via WhatsApp', 'travel-core' ),
-					'both'      => __( 'Tombol Detail + Ikon WhatsApp', 'travel-core' ),
+					'permalink' => __( 'Detail Page', 'travel-core' ),
+					'whatsapp'  => __( 'WhatsApp', 'travel-core' ),
+					'both'      => __( 'Detail + WA', 'travel-core' ),
 				),
 			)
 		);
@@ -248,7 +248,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'button_text',
 			array(
-				'label'   => __( 'Teks Tombol Detail', 'travel-core' ),
+				'label'   => __( 'Text Tombol', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Lihat Detail', 'travel-core' ),
 			)
@@ -257,7 +257,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'wa_text',
 			array(
-				'label'   => __( 'Teks Tombol WhatsApp', 'travel-core' ),
+				'label'   => __( 'Text WhatsApp', 'travel-core' ),
 				'type'    => Controls_Manager::TEXT,
 				'default' => __( 'Booking WA', 'travel-core' ),
 			)
@@ -266,7 +266,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'show_excerpt',
 			array(
-				'label'        => __( 'Tampilkan Kutipan Singkat (Excerpt)', 'travel-core' ),
+				'label'        => __( 'Show Excerpt', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -278,7 +278,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'short_price',
 			array(
-				'label'        => __( 'Ringkas Harga (1,5Jt / 750rb)', 'travel-core' ),
+				'label'        => __( 'Ringkas Harga', 'travel-core' ),
 				'type'         => Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Ya', 'travel-core' ),
 				'label_off'    => __( 'Tidak', 'travel-core' ),
@@ -293,7 +293,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_query',
 			array(
-				'label' => __( 'Query Paket Tour', 'travel-core' ),
+				'label' => __( 'Query Paket', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -301,7 +301,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'posts_per_page',
 			array(
-				'label'   => __( 'Jumlah Paket Ditampilkan', 'travel-core' ),
+				'label'   => __( 'Jumlah Paket', 'travel-core' ),
 				'type'    => Controls_Manager::NUMBER,
 				'default' => 6,
 				'min'     => 1,
@@ -312,7 +312,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'selected_categories',
 			array(
-				'label'       => __( 'Filter Kategori (tour-categories)', 'travel-core' ),
+				'label'       => __( 'Kategori', 'travel-core' ),
 				'type'        => Controls_Manager::SELECT2,
 				'multiple'    => true,
 				'options'     => $this->get_tour_categories_options(),
@@ -324,11 +324,11 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'orderby',
 			array(
-				'label'   => __( 'Urutkan Berdasarkan (Order By)', 'travel-core' ),
+				'label'   => __( 'Order By', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'date',
 				'options' => array(
-					'date'       => __( 'Tanggal Publikasi', 'travel-core' ),
+					'date'       => __( 'Tanggal', 'travel-core' ),
 					'title'      => __( 'Judul Paket', 'travel-core' ),
 					'menu_order' => __( 'Menu Order', 'travel-core' ),
 					'rand'       => __( 'Acak (Random)', 'travel-core' ),
@@ -339,12 +339,12 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'order',
 			array(
-				'label'   => __( 'Arah Urutan (Order)', 'travel-core' ),
+				'label'   => __( 'Order', 'travel-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'DESC',
 				'options' => array(
-					'DESC' => __( 'Terbaru / Menurun (DESC)', 'travel-core' ),
-					'ASC'  => __( 'Terlama / Menaik (ASC)', 'travel-core' ),
+					'DESC' => __( 'DESC (Terbaru)', 'travel-core' ),
+					'ASC'  => __( 'ASC (Terlama)', 'travel-core' ),
 				),
 			)
 		);
@@ -352,7 +352,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'offset',
 			array(
-				'label'   => __( 'Offset (Lewati X Post Pertama)', 'travel-core' ),
+				'label'   => __( 'Offset', 'travel-core' ),
 				'type'    => Controls_Manager::NUMBER,
 				'default' => 0,
 				'min'     => 0,
@@ -365,7 +365,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style_cards',
 			array(
-				'label' => __( 'Desain & Warna Kartu', 'travel-core' ),
+				'label' => __( 'Card Style', 'travel-core' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -373,7 +373,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'card_bg_color',
 			array(
-				'label'     => __( 'Warna Background Kartu', 'travel-core' ),
+				'label'     => __( 'Card BG', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-pkg-card' => 'background-color: {{VALUE}};',
@@ -384,7 +384,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'title_color',
 			array(
-				'label'     => __( 'Warna Judul Paket', 'travel-core' ),
+				'label'     => __( 'Title Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-pkg-title a' => 'color: {{VALUE}};',
@@ -395,7 +395,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'price_color',
 			array(
-				'label'     => __( 'Warna Harga Utama', 'travel-core' ),
+				'label'     => __( 'Price Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-price-main' => 'color: {{VALUE}};',
@@ -406,7 +406,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_control(
 			'btn_bg_color',
 			array(
-				'label'     => __( 'Warna Tombol Utama', 'travel-core' ),
+				'label'     => __( 'Button Color', 'travel-core' ),
 				'type'      => Controls_Manager::COLOR,
 				'selectors' => array(
 					'{{WRAPPER}} .tc-btn-primary' => 'background-color: {{VALUE}}; border-color: {{VALUE}};',
@@ -417,7 +417,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_top',
 			array(
-				'label'      => __( 'Jarak Atas Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Top (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
@@ -435,7 +435,7 @@ class Packages_Grid_Widget extends Widget_Base {
 		$this->add_responsive_control(
 			'widget_padding_bottom',
 			array(
-				'label'      => __( 'Jarak Bawah Widget (px)', 'travel-core' ),
+				'label'      => __( 'Margin Bottom (px)', 'travel-core' ),
 				'type'       => Controls_Manager::SLIDER,
 				'size_units' => array( 'px' ),
 				'range'      => array(
